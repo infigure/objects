@@ -27,7 +27,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/table-with-sparklines",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "canvas": {
         "entry": "index.tsx",
         "definition": {

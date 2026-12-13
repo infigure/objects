@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/actual-and-projected-bars",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
