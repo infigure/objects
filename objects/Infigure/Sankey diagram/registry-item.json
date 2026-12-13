@@ -1,0 +1,167 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sankey-diagram",
+  "type": "registry:component",
+  "title": "Sankey diagram",
+  "description": "Flows between stages, each node as tall as what passes through it.",
+  "categories": [
+    "Charts",
+    "Flow and ranking"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/sankey-diagram",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 720,
+          "height": 420,
+          "minWidth": 320,
+          "minHeight": 220,
+          "controls": {
+            "colors": {
+              "label": "Colours",
+              "group": "Colour"
+            },
+            "linkColor": {
+              "label": "Link colour",
+              "group": "Colour"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "nodeWidth": {
+              "label": "Node width",
+              "group": "Layout",
+              "kind": "number",
+              "min": 2,
+              "max": 40,
+              "step": 1
+            },
+            "nodeGap": {
+              "label": "Node gap",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 40,
+              "step": 1
+            },
+            "showValues": {
+              "label": "Values",
+              "group": "Labels"
+            }
+          },
+          "bindings": {
+            "source": {
+              "label": "Source",
+              "path": "data.source",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Where a flow starts."
+            },
+            "target": {
+              "label": "Target",
+              "path": "data.target",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Where it goes."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "How much flows."
+            }
+          }
+        },
+        "catalogBlockId": "d6d881f2-0b10-5ea2-9c38-021b241cc866",
+        "initial": {
+          "layout": {
+            "w": 720,
+            "h": 420
+          },
+          "bindings": {
+            "source": {
+              "field": "source",
+              "source": {
+                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "target": {
+              "field": "target",
+              "source": {
+                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "source": "Visits",
+              "target": "Sign-ups",
+              "value": 4200
+            },
+            {
+              "source": "Visits",
+              "target": "Bounced",
+              "value": 5800
+            },
+            {
+              "source": "Sign-ups",
+              "target": "Trials",
+              "value": 2600
+            },
+            {
+              "source": "Sign-ups",
+              "target": "Dropped",
+              "value": 1600
+            },
+            {
+              "source": "Trials",
+              "target": "Paid",
+              "value": 1100
+            },
+            {
+              "source": "Trials",
+              "target": "Churned",
+              "value": 1500
+            }
+          ]
+        }
+      }
+    }
+  }
+}

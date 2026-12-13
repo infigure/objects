@@ -1,0 +1,110 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "data-table",
+  "type": "registry:component",
+  "title": "Data table",
+  "description": "Browse any bound table with sortable columns, search, and pagination.",
+  "categories": [
+    "Tables",
+    "Data Table"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/data-table",
+      "version": "1.0.2",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 760,
+          "height": 520,
+          "minWidth": 480,
+          "minHeight": 320,
+          "controls": {
+            "hidden": {
+              "label": "Hidden columns",
+              "group": "Columns",
+              "default": ""
+            },
+            "barColumn": {
+              "label": "Column with bars",
+              "group": "Columns",
+              "default": ""
+            },
+            "pageSize": {
+              "label": "Rows per page",
+              "min": 5,
+              "max": 50,
+              "step": 1,
+              "group": "Columns"
+            },
+            "accent": {
+              "label": "Accent",
+              "group": "Colour"
+            }
+          },
+          "bindings": {
+            "rows": {
+              "label": "Table",
+              "path": "data",
+              "required": true,
+              "kind": "table",
+              "cardinality": "many"
+            },
+            "parameter": {
+              "label": "Search",
+              "path": "parameter",
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "3a8b7c7b-e31b-5e0c-9155-191c9bec9bd4",
+        "initial": {
+          "layout": {
+            "w": 760,
+            "h": 520,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "rows": {
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "style": {
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "fill": "#F3F4F6"
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Countries"
+        }
+      }
+    }
+  }
+}

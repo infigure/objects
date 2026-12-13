@@ -1,0 +1,114 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stacked-columns",
+  "type": "registry:component",
+  "title": "Stacked columns",
+  "description": "Compare category values with an optional reference segment.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/stacked-columns",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "primary": {
+              "label": "Primary colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "secondary": {
+              "label": "Secondary colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.secondary"
+              },
+              "group": "Colour"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "secondary": {
+              "label": "Reference",
+              "path": "data.secondary",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "30275572-3c2f-5afa-b2b8-be341bd01e1f",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "secondary": {
+              "field": "secondary",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stacked-area",
+  "type": "registry:component",
+  "title": "Stacked area",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/stacked-area",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "minWidth": 360,
+          "minHeight": 280,
+          "controls": {
+            "unit": {
+              "label": "Unit",
+              "group": "Format"
+            },
+            "order": {
+              "label": "Layer order",
+              "group": "Chart"
+            },
+            "colors": {
+              "label": "Layer colours",
+              "group": "Chart"
+            },
+            "annotationX": {
+              "label": "Annotate at",
+              "step": 1,
+              "group": "Annotation"
+            },
+            "annotation": {
+              "label": "Annotation",
+              "group": "Annotation"
+            },
+            "mode": {
+              "label": "Scale",
+              "group": "Chart",
+              "options": [
+                {
+                  "value": "absolute",
+                  "label": "Amounts"
+                },
+                {
+                  "value": "share",
+                  "label": "Shares"
+                },
+                {
+                  "value": "stream",
+                  "label": "Stream"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "x": {
+              "label": "X",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "series": {
+              "label": "Layer",
+              "path": "data.series",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "y": {
+              "label": "Value",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "89db0cca-381a-590d-b2b4-4834589ce103",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "x": {
+              "field": "year",
+              "source": {
+                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "series": {
+              "field": "source",
+              "source": {
+                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "twh",
+              "source": {
+                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Primary energy by source"
+        },
+        "exampleFields": {
+          "x": "year",
+          "series": "source",
+          "y": "twh"
+        }
+      }
+    }
+  }
+}

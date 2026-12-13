@@ -1,0 +1,75 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toggle",
+  "type": "registry:component",
+  "title": "Toggle",
+  "description": "Turn a boolean parameter on or off.",
+  "categories": [
+    "Controls"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/toggle",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 220,
+          "height": 48,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "db6abcd8-c6e3-4cff-976d-cf9a05d14f8d",
+        "initial": {
+          "layout": {
+            "w": 220,
+            "h": 48,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "parameter": {
+              "source": {
+                "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {}
+      }
+    }
+  }
+}

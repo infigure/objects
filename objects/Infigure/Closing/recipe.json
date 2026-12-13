@@ -1,0 +1,285 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "3734a428-7ea7-599f-86ec-190919e75a91",
+  "blocks": [
+    {
+      "id": "3734a428-7ea7-599f-86ec-190919e75a91",
+      "kind": "slide",
+      "name": "Closing",
+      "layout": {
+        "type": "presentation",
+        "w": 1600,
+        "h": 900,
+        "coordinateSpace": "local"
+      },
+      "children": [],
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      },
+      "props": {
+        "itemType": "slide"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "2fa6d6fc-b21f-50b5-8663-eb9b6d21fb50",
+      "kind": "text",
+      "name": "Title",
+      "parentId": "3734a428-7ea7-599f-86ec-190919e75a91",
+      "layout": {
+        "x": 120,
+        "y": 110,
+        "w": 960,
+        "h": 72,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Thank you"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#15191D",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 56,
+        "fontWeight": "700",
+        "fontFamily": "figtree",
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "@typography": {
+            "tokenPath": "typography.display",
+            "syncMode": "linked",
+            "resolvedValue": {
+              "fontSize": 56,
+              "fontWeight": "700",
+              "lineHeight": 1.1,
+              "letterSpacing": 0,
+              "textTransform": "none",
+              "fontFamily": "figtree"
+            },
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "eb95ecd3-2d02-559f-8f83-0280259563d3",
+      "kind": "text",
+      "name": "Body",
+      "parentId": "3734a428-7ea7-599f-86ec-190919e75a91",
+      "layout": {
+        "x": 120,
+        "y": 220,
+        "w": 1080,
+        "h": 64,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "One sharp closing message, plus one optional slot for a logo, CTA, or next step."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#15191D",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 28,
+        "fontWeight": "700",
+        "fontFamily": "figtree",
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "@typography": {
+            "tokenPath": "typography.h2",
+            "syncMode": "linked",
+            "resolvedValue": {
+              "fontSize": 28,
+              "fontWeight": "700",
+              "lineHeight": 1.25,
+              "letterSpacing": 0,
+              "textTransform": "none",
+              "fontFamily": "figtree"
+            },
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "a7f4f59c-2bde-5ae0-96f9-4a168efe883e",
+      "kind": "svg",
+      "name": "Closing Panel",
+      "parentId": "3734a428-7ea7-599f-86ec-190919e75a91",
+      "layout": {
+        "x": 120,
+        "y": 330,
+        "w": 1240,
+        "h": 260,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "shapeType": "rectangle"
+      },
+      "style": {
+        "fill": "#f8fafc",
+        "stroke": "#dbe4f0",
+        "strokeWidth": 1,
+        "borderRadius": 28
+      }
+    },
+    {
+      "id": "9babd130-61c4-5328-9a3b-c5821329639f",
+      "kind": "svg",
+      "name": "Closing Mark",
+      "parentId": "3734a428-7ea7-599f-86ec-190919e75a91",
+      "layout": {
+        "x": 1260,
+        "y": 660,
+        "w": 220,
+        "h": 120,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "shapeType": "rectangle",
+        "templateSlot": {
+          "slotId": "closing_mark",
+          "label": "Closing Mark",
+          "allowedContentTypes": [
+            "image",
+            "shape",
+            "text"
+          ],
+          "visibleWhenEmpty": true,
+          "placeholder": "Logo / sign-off",
+          "layoutBehavior": "fixed"
+        }
+      },
+      "style": {
+        "fill": "rgba(0,0,0,0)",
+        "stroke": "#FFB232",
+        "strokeWidth": 2,
+        "borderRadius": 20,
+        "strokeDasharray": "14 10",
+        "__tokenRefs": {
+          "stroke": {
+            "tokenPath": "color.primary",
+            "syncMode": "linked",
+            "resolvedValue": "#FFB232",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    }
+  ],
+  "host": {
+    "id": "599b6b55-8542-539c-9aa0-7617a85a51c7",
+    "kind": "presentation",
+    "name": "Closing presentation",
+    "layout": {
+      "x": 880,
+      "y": 1840,
+      "w": 760,
+      "h": 520,
+      "zIndex": 7,
+      "coordinateSpace": "local"
+    },
+    "style": {
+      "fill": "#F3F4F6",
+      "stroke": "transparent",
+      "strokeWidth": 0,
+      "borderRadius": 24,
+      "width": 1600,
+      "height": 900,
+      "__tokenRefs": {
+        "fill": {
+          "tokenPath": "color.background",
+          "syncMode": "linked",
+          "resolvedValue": "#F3F4F6",
+          "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+          "designId": "00000000-0000-4000-8000-000000000103"
+        }
+      }
+    },
+    "props": {
+      "aspectRatio": "16:9"
+    }
+  }
+}

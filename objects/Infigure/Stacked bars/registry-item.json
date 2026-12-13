@@ -1,0 +1,178 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stacked-bars",
+  "type": "registry:component",
+  "title": "Stacked bars",
+  "description": "Horizontal bars built from their parts, in amounts.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/stacked-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 360,
+          "minWidth": 280,
+          "minHeight": 180,
+          "controls": {
+            "colors": {
+              "label": "Colours",
+              "group": "Colour"
+            },
+            "order": {
+              "label": "Part order",
+              "group": "Layout"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "sort": {
+              "label": "Order",
+              "group": "Layout"
+            },
+            "barRadius": {
+              "label": "Bar radius",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            },
+            "showTotals": {
+              "label": "Totals",
+              "group": "Labels"
+            }
+          },
+          "bindings": {
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Which bar a row belongs to."
+            },
+            "part": {
+              "label": "Part",
+              "path": "data.part",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The segment's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The segment's size."
+            }
+          }
+        },
+        "catalogBlockId": "9a8a340f-6953-5fcd-834f-b1d18965fdb7",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "group": {
+              "field": "group",
+              "source": {
+                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "part": {
+              "field": "part",
+              "source": {
+                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "group": "North",
+              "part": "Online",
+              "value": 420
+            },
+            {
+              "group": "North",
+              "part": "Retail",
+              "value": 310
+            },
+            {
+              "group": "North",
+              "part": "Wholesale",
+              "value": 120
+            },
+            {
+              "group": "South",
+              "part": "Online",
+              "value": 280
+            },
+            {
+              "group": "South",
+              "part": "Retail",
+              "value": 390
+            },
+            {
+              "group": "South",
+              "part": "Wholesale",
+              "value": 160
+            },
+            {
+              "group": "West",
+              "part": "Online",
+              "value": 510
+            },
+            {
+              "group": "West",
+              "part": "Retail",
+              "value": 220
+            },
+            {
+              "group": "West",
+              "part": "Wholesale",
+              "value": 90
+            }
+          ]
+        }
+      }
+    }
+  }
+}

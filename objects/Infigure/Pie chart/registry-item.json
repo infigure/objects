@@ -1,0 +1,157 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pie-chart",
+  "type": "registry:component",
+  "title": "Pie chart",
+  "description": "Parts of a whole as slices; a hole makes it a donut.",
+  "categories": [
+    "Charts",
+    "Composition"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/pie-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 480,
+          "height": 360,
+          "minWidth": 200,
+          "minHeight": 200,
+          "controls": {
+            "innerRadius": {
+              "label": "Hole",
+              "group": "Shape",
+              "kind": "number",
+              "min": 0,
+              "max": 0.9,
+              "step": 0.05
+            },
+            "padAngle": {
+              "label": "Gap",
+              "group": "Shape",
+              "kind": "number",
+              "min": 0,
+              "max": 0.1,
+              "step": 0.005
+            },
+            "cornerRadius": {
+              "label": "Corner radius",
+              "group": "Shape",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            },
+            "colors": {
+              "label": "Colours",
+              "group": "Colour"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "showLabels": {
+              "label": "Shares",
+              "group": "Labels"
+            },
+            "showLegend": {
+              "label": "Key",
+              "group": "Labels"
+            },
+            "showTotal": {
+              "label": "Total",
+              "group": "Labels"
+            },
+            "totalLabel": {
+              "label": "Total label",
+              "group": "Labels"
+            },
+            "sort": {
+              "label": "Largest first",
+              "group": "Shape"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each part's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each part's size."
+            }
+          }
+        },
+        "catalogBlockId": "5d2e8c57-fbd8-563c-8eca-3535e1297ce5",
+        "initial": {
+          "layout": {
+            "w": 480,
+            "h": 360
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "label": "Credit card",
+              "value": 1245830
+            },
+            {
+              "label": "Cash",
+              "value": 402115
+            },
+            {
+              "label": "No charge",
+              "value": 8320
+            },
+            {
+              "label": "Dispute",
+              "value": 4210
+            }
+          ]
+        }
+      }
+    }
+  }
+}

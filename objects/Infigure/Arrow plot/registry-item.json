@@ -1,0 +1,142 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "arrow-plot",
+  "type": "registry:component",
+  "title": "Arrow plot",
+  "categories": [
+    "Charts",
+    "Relationships"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/arrow-plot",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "minWidth": 420,
+          "minHeight": 320,
+          "controls": {
+            "unit": {
+              "label": "Unit",
+              "group": "Format"
+            },
+            "from": {
+              "label": "From",
+              "step": 1,
+              "group": "Periods"
+            },
+            "to": {
+              "label": "To",
+              "step": 1,
+              "group": "Periods"
+            },
+            "sort": {
+              "label": "Sort by",
+              "group": "Chart",
+              "options": [
+                {
+                  "value": "end",
+                  "label": "Value at the end"
+                },
+                {
+                  "value": "change",
+                  "label": "Change"
+                }
+              ]
+            },
+            "rise": {
+              "label": "Rose",
+              "group": "Colour"
+            },
+            "fall": {
+              "label": "Fell",
+              "group": "Colour"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Row",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "x": {
+              "label": "Period",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "y": {
+              "label": "Value",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "eb824ecb-7d23-5335-9ddb-e31f7183acc6",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "country",
+              "source": {
+                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "year",
+              "source": {
+                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "co2_per_capita",
+              "source": {
+                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/CO₂ per person, 2000 and 2024"
+        },
+        "exampleFields": {
+          "label": "country",
+          "x": "year",
+          "y": "co2_per_capita"
+        }
+      }
+    }
+  }
+}

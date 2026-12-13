@@ -1,0 +1,149 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
+  "blocks": [
+    {
+      "id": "5073244b-741b-5a93-87e5-674a2e6fa31e",
+      "kind": "group",
+      "name": "Three columns",
+      "layout": {
+        "w": 760,
+        "h": 360,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "componentRole": "layout"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    },
+    {
+      "id": "e36e28fa-c619-56d9-8ca0-75cb18f979fd",
+      "kind": "chart",
+      "name": "Column 1",
+      "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
+      "layout": {
+        "w": 908,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "callout",
+      "bindings": {
+        "kicker": {
+          "field": "kicker",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "title": {
+          "field": "title",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "body": {
+          "field": "body",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "63a847ec-d728-52a2-9b99-4f795493e38c",
+      "kind": "chart",
+      "name": "Column 2",
+      "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
+      "layout": {
+        "w": 908,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "callout",
+      "bindings": {
+        "kicker": {
+          "field": "kicker",
+          "source": {
+            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "title": {
+          "field": "title",
+          "source": {
+            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "body": {
+          "field": "body",
+          "source": {
+            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "f51f7074-60b1-59af-9f33-c67de7300317",
+      "kind": "chart",
+      "name": "Column 3",
+      "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
+      "layout": {
+        "w": 908,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "callout",
+      "bindings": {
+        "kicker": {
+          "field": "kicker",
+          "source": {
+            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "title": {
+          "field": "title",
+          "source": {
+            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "body": {
+          "field": "body",
+          "source": {
+            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    }
+  ]
+}

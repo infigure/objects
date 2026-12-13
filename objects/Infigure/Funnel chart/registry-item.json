@@ -1,0 +1,103 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "funnel-chart",
+  "type": "registry:component",
+  "title": "Funnel chart",
+  "description": "Show conversion through an ordered sequence of stages.",
+  "categories": [
+    "Charts",
+    "Flow and ranking"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/funnel-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 24,
+              "min": 8,
+              "max": 64,
+              "step": 1,
+              "group": "Layout"
+            },
+            "bandGap": {
+              "label": "Band gap",
+              "kind": "number",
+              "default": 10,
+              "min": 4,
+              "max": 32,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Stage label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Stage name shown in each funnel band."
+            },
+            "value": {
+              "label": "Stage value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Numeric value used to size each funnel band."
+            }
+          }
+        },
+        "catalogBlockId": "d765567e-881a-505a-8cc1-5d8e53e0e265",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420
+          },
+          "bindings": {
+            "label": {
+              "field": "stage",
+              "source": {
+                "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "users",
+              "source": {
+                "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Product analytics/Sign-up funnel"
+        }
+      }
+    }
+  }
+}

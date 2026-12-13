@@ -1,0 +1,229 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "argument-bars",
+  "type": "registry:component",
+  "title": "Argument bars",
+  "categories": [
+    "Charts",
+    "Comparisons"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/argument-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "padding": {
+              "kind": "number",
+              "label": "Padding",
+              "min": 0,
+              "max": 96,
+              "step": 1,
+              "group": "Layout"
+            },
+            "rowGap": {
+              "label": "Bar Gap",
+              "min": 0,
+              "max": 64,
+              "step": 1,
+              "group": "Bars"
+            },
+            "barHeight": {
+              "label": "Bar Height",
+              "min": 1,
+              "max": 96,
+              "step": 1,
+              "group": "Bars"
+            },
+            "barRadius": {
+              "label": "Corner Radius",
+              "min": 0,
+              "max": 999,
+              "step": 1,
+              "group": "Bars"
+            },
+            "labelWidth": {
+              "label": "Label Column",
+              "min": 48,
+              "max": 480,
+              "step": 1,
+              "group": "Columns"
+            },
+            "valueWidth": {
+              "label": "Value Column",
+              "min": 24,
+              "max": 160,
+              "step": 1,
+              "group": "Columns"
+            },
+            "columnGap": {
+              "label": "Column Gap",
+              "min": 0,
+              "max": 64,
+              "step": 1,
+              "group": "Columns"
+            },
+            "labelFontSize": {
+              "label": "Label Font Size",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Typography"
+            },
+            "labelFontWeight": {
+              "label": "Label Font Weight",
+              "min": 300,
+              "max": 800,
+              "step": 100,
+              "group": "Typography"
+            },
+            "valueFontSize": {
+              "label": "Value Font Size",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Typography"
+            },
+            "valueFontWeight": {
+              "label": "Value Font Weight",
+              "min": 300,
+              "max": 800,
+              "step": 100,
+              "group": "Typography"
+            },
+            "barColor": {
+              "label": "Bar Color",
+              "group": "Colors"
+            },
+            "trackColor": {
+              "label": "Track Color",
+              "group": "Colors"
+            },
+            "labelColor": {
+              "label": "Label Color",
+              "group": "Colors"
+            },
+            "valueColor": {
+              "label": "Value Color",
+              "group": "Colors"
+            },
+            "fontFamily": {
+              "kind": "text",
+              "label": "Font",
+              "group": "Typography"
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Category label."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Value for the bar length."
+            },
+            "max": {
+              "label": "Max Value",
+              "path": "data.value",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Maximum bound for the bar lengths."
+            }
+          }
+        },
+        "catalogBlockId": "2ed3d57e-01d3-5c1b-9bff-f6f56d640ea7",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "category": {
+              "field": "category",
+              "source": {
+                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "max": {
+              "field": "value",
+              "source": {
+                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "params": {
+            "barRadius": 6,
+            "trackColor": "#0000000A"
+          },
+          "style": {
+            "fill": "#F3F4F6",
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              },
+              "borderRadius": {
+                "tokenPath": "radius.md",
+                "syncMode": "linked",
+                "resolvedValue": 4,
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "borderRadius": 4
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Renewable electricity, largest economies"
+        },
+        "exampleFields": {
+          "category": "category",
+          "value": "value",
+          "max": "value"
+        }
+      }
+    }
+  }
+}

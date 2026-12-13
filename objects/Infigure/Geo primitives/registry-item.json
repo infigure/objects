@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "geo-primitives",
+  "type": "registry:component",
+  "title": "Geo primitives",
+  "description": "World geometry and ISO country codes for map components.",
+  "categories": [
+    "Dependencies"
+  ],
+  "files": [
+    {
+      "path": "parts/iso-3166.ts",
+      "type": "registry:lib"
+    },
+    {
+      "path": "parts/world-110m.ts",
+      "type": "registry:lib"
+    },
+    {
+      "path": "parts/world.ts",
+      "type": "registry:lib"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/geo-primitives",
+      "version": "1.0.0"
+    }
+  }
+}

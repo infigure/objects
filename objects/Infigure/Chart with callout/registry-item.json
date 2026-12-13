@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-with-callout",
+  "type": "registry:block",
+  "title": "Chart with callout",
+  "categories": [
+    "Layouts",
+    "Analytics cards"
+  ],
+  "files": [
+    {
+      "path": "recipe.json",
+      "type": "registry:file"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/chart-with-callout",
+      "version": "1.0.0",
+      "recipe": {
+        "entry": "recipe.json",
+        "format": "infigure-recipe/v1"
+      }
+    }
+  }
+}

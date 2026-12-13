@@ -1,0 +1,164 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tornado-chart",
+  "type": "registry:component",
+  "title": "Tornado chart",
+  "description": "Two measures back to back for each label, widest first.",
+  "categories": [
+    "Charts",
+    "Comparisons"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/tornado-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 360,
+          "minWidth": 280,
+          "minHeight": 180,
+          "controls": {
+            "leftLabel": {
+              "label": "Left label",
+              "group": "Labels"
+            },
+            "rightLabel": {
+              "label": "Right label",
+              "group": "Labels"
+            },
+            "leftColor": {
+              "label": "Left colour",
+              "group": "Colour",
+              "kind": "color"
+            },
+            "rightColor": {
+              "label": "Right colour",
+              "group": "Colour",
+              "kind": "color"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "sort": {
+              "label": "Widest first",
+              "group": "Layout"
+            },
+            "barRadius": {
+              "label": "Bar radius",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each row's name."
+            },
+            "left": {
+              "label": "Left",
+              "path": "data.left",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The measure to the left."
+            },
+            "right": {
+              "label": "Right",
+              "path": "data.right",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The measure to the right."
+            }
+          }
+        },
+        "catalogBlockId": "d4ca983e-ffa5-550f-8a5c-6b29f545735f",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "left": {
+              "field": "left",
+              "source": {
+                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "right": {
+              "field": "right",
+              "source": {
+                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "label": "Price",
+              "left": -18,
+              "right": 22
+            },
+            {
+              "label": "Volume",
+              "left": -12,
+              "right": 15
+            },
+            {
+              "label": "Unit cost",
+              "left": -9,
+              "right": 7
+            },
+            {
+              "label": "Discount rate",
+              "left": -6,
+              "right": 5
+            },
+            {
+              "label": "Tax",
+              "left": -3,
+              "right": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "diverging-bars",
+  "type": "registry:component",
+  "title": "Diverging bars",
+  "description": "Show sentiment or survey distributions around a neutral centre.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/diverging-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "responses": {
+              "label": "Answer order",
+              "kind": "text",
+              "default": "",
+              "group": "Chart"
+            },
+            "colors": {
+              "label": "Answer colours",
+              "kind": "text",
+              "default": "",
+              "group": "Chart"
+            },
+            "palette": {
+              "label": "Answer palette",
+              "kind": "palette",
+              "default": {
+                "token": "Infigure/scale.categorical"
+              },
+              "group": "Colour"
+            },
+            "axisColor": {
+              "label": "Axis colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "sort": {
+              "label": "Sort",
+              "kind": "select",
+              "default": "original",
+              "group": "Chart",
+              "options": [
+                {
+                  "value": "original",
+                  "label": "As asked"
+                },
+                {
+                  "value": "agree",
+                  "label": "Most agree"
+                },
+                {
+                  "value": "disagree",
+                  "label": "Most disagree"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "item": {
+              "label": "Question",
+              "path": "data.item",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            },
+            "response": {
+              "label": "Answer",
+              "path": "data.response",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            },
+            "share": {
+              "label": "Share",
+              "path": "data.share",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            }
+          }
+        },
+        "catalogBlockId": "8e1b9311-f33a-5d31-aacb-4ef34733190e",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "item": {
+              "field": "item",
+              "source": {
+                "blockId": "ad257281-323c-5357-a765-0cb377872634",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "response": {
+              "field": "response",
+              "source": {
+                "blockId": "ad257281-323c-5357-a765-0cb377872634",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "share": {
+              "field": "share",
+              "source": {
+                "blockId": "ad257281-323c-5357-a765-0cb377872634",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/survey-responses"
+        }
+      }
+    }
+  }
+}

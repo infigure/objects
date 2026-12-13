@@ -1,0 +1,171 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ranked-bars",
+  "type": "registry:component",
+  "title": "Ranked bars",
+  "categories": [
+    "Charts",
+    "Flow and ranking"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/ranked-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "minWidth": 320,
+          "minHeight": 260,
+          "controls": {
+            "primaryLabel": {
+              "label": "Measure name",
+              "group": "Measures"
+            },
+            "primaryUnit": {
+              "label": "Measure unit",
+              "group": "Measures"
+            },
+            "secondaryLabel": {
+              "label": "Second measure name",
+              "group": "Measures"
+            },
+            "secondaryUnit": {
+              "label": "Second measure unit",
+              "group": "Measures"
+            },
+            "highlight": {
+              "label": "Highlight",
+              "group": "Chart"
+            },
+            "measure": {
+              "label": "Show",
+              "group": "Chart",
+              "options": [
+                {
+                  "value": "primary",
+                  "label": "Measure"
+                },
+                {
+                  "value": "secondary",
+                  "label": "Second measure"
+                }
+              ]
+            },
+            "accent": {
+              "label": "Accent",
+              "group": "Colour"
+            },
+            "rowHeight": {
+              "label": "Row height",
+              "min": 18,
+              "max": 40,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "primary": {
+              "label": "Measure",
+              "path": "data.primary",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "secondary": {
+              "label": "Second measure",
+              "path": "data.secondary",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "4c5cdf19-8e6b-5e24-b1d9-c88a744c61b0",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "country",
+              "source": {
+                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "primary": {
+              "field": "co2_mt",
+              "source": {
+                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "secondary": {
+              "field": "co2_per_capita",
+              "source": {
+                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "style": {
+            "fill": "#F3F4F6",
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              },
+              "borderRadius": {
+                "tokenPath": "radius.md",
+                "syncMode": "linked",
+                "resolvedValue": 4,
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "borderRadius": 4
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Fifteen largest emitters"
+        },
+        "exampleFields": {
+          "label": "country",
+          "primary": "co2_mt",
+          "secondary": "co2_per_capita"
+        }
+      }
+    }
+  }
+}

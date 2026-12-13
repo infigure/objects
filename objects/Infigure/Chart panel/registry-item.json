@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-panel",
+  "type": "registry:block",
+  "title": "Chart panel",
+  "description": "A tabbed chart with room for analytical context.",
+  "categories": ["Layouts", "Charts"],
+  "registryDependencies": ["@infigure/tabs", "@infigure/bar-chart"],
+  "files": [{ "path": "index.tsx", "type": "registry:component" }],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/chart-panel",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "bindings": { "data": { "label": "Data", "kind": "table", "required": true } },
+          "controls": {
+            "title": { "label": "Title", "kind": "text" },
+            "description": { "label": "Description", "kind": "text" }
+          }
+        }
+      }
+    }
+  }
+}

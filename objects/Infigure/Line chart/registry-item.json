@@ -1,0 +1,208 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "line-chart",
+  "type": "registry:component",
+  "title": "Line chart",
+  "description": "Show change over ordered categories with one or more series.",
+  "categories": [
+    "Charts",
+    "Basic charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/line-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "lineColor": {
+              "label": "Primary line",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "secondaryColor": {
+              "label": "Secondary line",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.secondary"
+              },
+              "group": "Colour"
+            },
+            "gridColor": {
+              "label": "Grid colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "axisColor": {
+              "label": "Axis colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "pointColor": {
+              "label": "Point fill",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.background"
+              },
+              "group": "Colour"
+            },
+            "pointStrokeColor": {
+              "label": "Point stroke",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 20,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "lineWidth": {
+              "label": "Line width",
+              "kind": "number",
+              "default": 2.5,
+              "min": 1,
+              "max": 8,
+              "step": 0.1,
+              "group": "Line"
+            },
+            "pointRadius": {
+              "label": "Point radius",
+              "kind": "number",
+              "default": 3.5,
+              "min": 1,
+              "max": 10,
+              "step": 0.1,
+              "group": "Points"
+            },
+            "format": {
+              "label": "Format",
+              "kind": "select",
+              "default": "number",
+              "group": "Values",
+              "options": [
+                {
+                  "value": "number",
+                  "label": "Number"
+                },
+                {
+                  "value": "count",
+                  "label": "Count"
+                },
+                {
+                  "value": "compact",
+                  "label": "Compact"
+                },
+                {
+                  "value": "percent",
+                  "label": "Percent"
+                },
+                {
+                  "value": "usd",
+                  "label": "USD"
+                },
+                {
+                  "value": "compact-usd",
+                  "label": "Compact USD"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "series": {
+              "label": "Series",
+              "path": "data.series",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Optional series label used for grouping lines."
+            },
+            "x": {
+              "label": "X value",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Ordered category or period."
+            },
+            "y": {
+              "label": "Y value",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Numeric value plotted on the y-axis."
+            }
+          }
+        },
+        "catalogBlockId": "0f95dd59-81d1-5d89-b140-9c2b78cf36f8",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "series": {
+              "field": "series",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/quarterly-series"
+        }
+      }
+    }
+  }
+}

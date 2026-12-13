@@ -1,0 +1,154 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "progress-bar",
+  "type": "registry:component",
+  "title": "Progress bar",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/progress-bar",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 320,
+          "height": 140,
+          "controls": {
+            "accent": {
+              "label": "Bar colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "trackColor": {
+              "label": "Track colour",
+              "kind": "color",
+              "group": "Colour"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "barHeight": {
+              "label": "Bar height",
+              "kind": "number",
+              "min": 2,
+              "max": 40,
+              "step": 1,
+              "group": "Bar"
+            },
+            "radius": {
+              "label": "Radius",
+              "kind": "number",
+              "min": 0,
+              "max": 20,
+              "step": 1,
+              "group": "Bar"
+            },
+            "showValues": {
+              "label": "Values",
+              "group": "Values"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The part's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The part's value."
+            },
+            "total": {
+              "label": "Total",
+              "path": "total",
+              "required": false,
+              "kind": "table",
+              "cardinality": "one",
+              "description": "The whole the part measures against. Without it, the sum of every row."
+            }
+          }
+        },
+        "catalogBlockId": "8ab5e011-8082-5c12-b396-6871ad00edd6",
+        "initial": {
+          "layout": {
+            "w": 320,
+            "h": 140,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "total": {
+              "source": {
+                "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "label": "Credit card",
+              "value": 1245830
+            },
+            {
+              "label": "Cash",
+              "value": 402115
+            },
+            {
+              "label": "No charge",
+              "value": 8320
+            },
+            {
+              "label": "Dispute",
+              "value": 4210
+            }
+          ]
+        }
+      }
+    }
+  }
+}

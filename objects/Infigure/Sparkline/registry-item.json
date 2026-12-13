@@ -1,0 +1,97 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sparkline",
+  "type": "registry:component",
+  "title": "Sparkline",
+  "description": "A bare trend line for table cells, cards and dense layouts.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/sparkline",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 160,
+          "height": 48,
+          "controls": {
+            "color": {
+              "label": "Line colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Chart"
+            },
+            "showDots": {
+              "label": "Show end dots",
+              "kind": "toggle",
+              "default": true,
+              "group": "Chart"
+            }
+          },
+          "bindings": {
+            "x": {
+              "label": "X",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "y": {
+              "label": "Y",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "5a392011-1213-54e5-82c5-a564b9d273c8",
+        "initial": {
+          "layout": {
+            "w": 160,
+            "h": 48
+          },
+          "bindings": {
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/xy-points"
+        }
+      }
+    }
+  }
+}

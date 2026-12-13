@@ -1,0 +1,106 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lollipop-ranking",
+  "type": "registry:component",
+  "title": "Lollipop ranking",
+  "description": "Rank categories with a compact dot-and-stem comparison.",
+  "categories": [
+    "Charts",
+    "Flow and ranking"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/lollipop-ranking",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 300,
+          "controls": {
+            "fontFamily": {
+              "label": "Font",
+              "kind": "text",
+              "default": "figtree",
+              "group": "Typography"
+            },
+            "color": {
+              "label": "Dot colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 12,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "df53e353-9c6a-50e8-9e6d-b7c577ee746b",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 300
+          },
+          "bindings": {
+            "category": {
+              "field": "category",
+              "source": {
+                "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/category-values"
+        }
+      }
+    }
+  }
+}

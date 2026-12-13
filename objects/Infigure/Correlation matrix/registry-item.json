@@ -1,0 +1,144 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "correlation-matrix",
+  "type": "registry:component",
+  "title": "Correlation matrix",
+  "description": "How every numeric column moves with every other.",
+  "categories": [
+    "Charts",
+    "Relationships"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/correlation-matrix",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 480,
+          "height": 480,
+          "minWidth": 240,
+          "minHeight": 240,
+          "controls": {
+            "hidden": {
+              "label": "Hidden columns",
+              "group": "Columns"
+            },
+            "showValues": {
+              "label": "Values",
+              "group": "Labels"
+            },
+            "lowerOnly": {
+              "label": "Each pair once",
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "rows": {
+              "label": "Table",
+              "path": "data",
+              "required": true,
+              "kind": "table",
+              "cardinality": "many",
+              "description": "Any table; its numeric columns are compared."
+            }
+          }
+        },
+        "catalogBlockId": "0a7ae4a9-7771-50c9-bf53-ff0362401a3f",
+        "initial": {
+          "layout": {
+            "w": 480,
+            "h": 480
+          },
+          "bindings": {
+            "rows": {
+              "source": {
+                "blockId": "dd26694d-95f7-588d-b105-ced31dc6bdf1",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "bill_length": 39.1,
+              "bill_depth": 18.7,
+              "flipper": 181,
+              "mass": 3750
+            },
+            {
+              "bill_length": 39.5,
+              "bill_depth": 17.4,
+              "flipper": 186,
+              "mass": 3800
+            },
+            {
+              "bill_length": 40.3,
+              "bill_depth": 18,
+              "flipper": 195,
+              "mass": 3250
+            },
+            {
+              "bill_length": 36.7,
+              "bill_depth": 19.3,
+              "flipper": 193,
+              "mass": 3450
+            },
+            {
+              "bill_length": 46.1,
+              "bill_depth": 13.2,
+              "flipper": 211,
+              "mass": 4500
+            },
+            {
+              "bill_length": 50,
+              "bill_depth": 16.3,
+              "flipper": 230,
+              "mass": 5700
+            },
+            {
+              "bill_length": 48.7,
+              "bill_depth": 14.1,
+              "flipper": 210,
+              "mass": 4450
+            },
+            {
+              "bill_length": 46.5,
+              "bill_depth": 17.9,
+              "flipper": 192,
+              "mass": 3500
+            },
+            {
+              "bill_length": 50,
+              "bill_depth": 19.5,
+              "flipper": 196,
+              "mass": 3900
+            },
+            {
+              "bill_length": 51.3,
+              "bill_depth": 19.2,
+              "flipper": 193,
+              "mass": 3650
+            }
+          ]
+        }
+      }
+    }
+  }
+}

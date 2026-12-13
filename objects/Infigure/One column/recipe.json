@@ -1,0 +1,66 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "a6d72fc7-5e3a-5b72-8dea-36bb0d99231b",
+  "blocks": [
+    {
+      "id": "a6d72fc7-5e3a-5b72-8dea-36bb0d99231b",
+      "kind": "slide",
+      "name": "One column",
+      "layout": {
+        "type": "presentation",
+        "w": 1600,
+        "h": 900,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "aspectRatio": "16:9",
+        "itemType": "slide"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    }
+  ],
+  "host": {
+    "id": "217f8eba-fcd2-52c9-a503-63dd317f2d3d",
+    "kind": "presentation",
+    "name": "One column presentation",
+    "layout": {
+      "x": 40,
+      "y": 1240,
+      "w": 760,
+      "h": 520,
+      "zIndex": 4,
+      "coordinateSpace": "local"
+    },
+    "style": {
+      "width": 1600,
+      "height": 900,
+      "__tokenRefs": {
+        "fill": {
+          "tokenPath": "color.background",
+          "syncMode": "linked",
+          "resolvedValue": "#F3F4F6",
+          "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+          "designId": "00000000-0000-4000-8000-000000000103"
+        }
+      },
+      "fill": "#F3F4F6"
+    },
+    "props": {
+      "aspectRatio": "16:9"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scatterplot",
+  "type": "registry:component",
+  "title": "Scatterplot",
+  "description": "Explore numeric relationships with optional labels and trendline.",
+  "categories": [
+    "Charts",
+    "Basic charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/scatterplot",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "pointColor": {
+              "label": "Point colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "trendlineColor": {
+              "label": "Trendline colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "gridColor": {
+              "label": "Grid colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "axisColor": {
+              "label": "Axis colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "pointRadius": {
+              "label": "Point radius",
+              "kind": "number",
+              "default": 6,
+              "min": 2,
+              "max": 12,
+              "step": 0.5,
+              "group": "Points"
+            },
+            "padding": {
+              "label": "Chart padding",
+              "kind": "number",
+              "default": 24,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "showTrendline": {
+              "label": "Show trendline",
+              "kind": "toggle",
+              "default": true,
+              "group": "Line"
+            },
+            "format": {
+              "label": "Y format",
+              "kind": "select",
+              "default": "number",
+              "group": "Values",
+              "options": [
+                {
+                  "value": "number",
+                  "label": "Number"
+                },
+                {
+                  "value": "count",
+                  "label": "Count"
+                },
+                {
+                  "value": "compact",
+                  "label": "Compact"
+                },
+                {
+                  "value": "percent",
+                  "label": "Percent"
+                },
+                {
+                  "value": "usd",
+                  "label": "USD"
+                },
+                {
+                  "value": "compact-usd",
+                  "label": "Compact USD"
+                }
+              ]
+            },
+            "xFormat": {
+              "label": "X format",
+              "kind": "select",
+              "default": "number",
+              "group": "Values",
+              "options": [
+                {
+                  "value": "number",
+                  "label": "Number"
+                },
+                {
+                  "value": "count",
+                  "label": "Count"
+                },
+                {
+                  "value": "compact",
+                  "label": "Compact"
+                },
+                {
+                  "value": "percent",
+                  "label": "Percent"
+                },
+                {
+                  "value": "usd",
+                  "label": "USD"
+                },
+                {
+                  "value": "compact-usd",
+                  "label": "Compact USD"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "kind": "field",
+              "cardinality": "one",
+              "required": false,
+              "description": "Optional point label."
+            },
+            "x": {
+              "label": "X value",
+              "path": "data.x",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true,
+              "description": "X-axis numeric value."
+            },
+            "y": {
+              "label": "Y value",
+              "path": "data.y",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true,
+              "description": "Y-axis numeric value."
+            }
+          }
+        },
+        "catalogBlockId": "d19a35c1-d328-5760-a092-d62d44a0bbc1",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/xy-points"
+        }
+      }
+    }
+  }
+}

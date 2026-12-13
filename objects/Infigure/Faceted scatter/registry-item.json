@@ -1,0 +1,277 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "faceted-scatter",
+  "type": "registry:component",
+  "title": "Faceted scatter",
+  "description": "One scatter panel per facet, on shared scales.",
+  "categories": [
+    "Charts",
+    "Relationships"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/faceted-scatter",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 720,
+          "height": 400,
+          "minWidth": 280,
+          "minHeight": 200,
+          "controls": {
+            "xLabel": {
+              "label": "x label",
+              "group": "Labels"
+            },
+            "yLabel": {
+              "label": "y label",
+              "group": "Labels"
+            },
+            "color": {
+              "label": "Point colour",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "format": {
+              "label": "y format",
+              "group": "Values"
+            },
+            "xFormat": {
+              "label": "x format",
+              "group": "Values"
+            },
+            "minPanelWidth": {
+              "label": "Panel width",
+              "group": "Layout",
+              "kind": "number",
+              "min": 120,
+              "max": 480,
+              "step": 1
+            },
+            "showContext": {
+              "label": "Other facets",
+              "group": "Layout"
+            },
+            "showTrendline": {
+              "label": "Trend line",
+              "group": "Layout"
+            },
+            "pointRadius": {
+              "label": "Point size",
+              "group": "Layout",
+              "kind": "number",
+              "min": 1,
+              "max": 10,
+              "step": 0.5
+            }
+          },
+          "bindings": {
+            "facet": {
+              "label": "Facet",
+              "path": "data.facet",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Which panel a point belongs to."
+            },
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each point's name."
+            },
+            "x": {
+              "label": "x",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Across."
+            },
+            "y": {
+              "label": "y",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Up."
+            }
+          }
+        },
+        "catalogBlockId": "f47515af-0344-513a-909f-aafb8b93ee11",
+        "initial": {
+          "layout": {
+            "w": 720,
+            "h": 400
+          },
+          "bindings": {
+            "facet": {
+              "field": "facet",
+              "source": {
+                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "facet": "Adelie",
+              "label": "Adelie 0",
+              "x": 39.1,
+              "y": 18.7
+            },
+            {
+              "facet": "Adelie",
+              "label": "Adelie 1",
+              "x": 39.5,
+              "y": 17.4
+            },
+            {
+              "facet": "Adelie",
+              "label": "Adelie 2",
+              "x": 40.3,
+              "y": 18
+            },
+            {
+              "facet": "Adelie",
+              "label": "Adelie 3",
+              "x": 36.7,
+              "y": 19.3
+            },
+            {
+              "facet": "Adelie",
+              "label": "Adelie 4",
+              "x": 39.3,
+              "y": 20.6
+            },
+            {
+              "facet": "Adelie",
+              "label": "Adelie 5",
+              "x": 38.9,
+              "y": 17.8
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 0",
+              "x": 46.1,
+              "y": 13.2
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 1",
+              "x": 50,
+              "y": 16.3
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 2",
+              "x": 48.7,
+              "y": 14.1
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 3",
+              "x": 50,
+              "y": 15.2
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 4",
+              "x": 47.6,
+              "y": 14.5
+            },
+            {
+              "facet": "Gentoo",
+              "label": "Gentoo 5",
+              "x": 46.5,
+              "y": 13.5
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 0",
+              "x": 46.5,
+              "y": 17.9
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 1",
+              "x": 50,
+              "y": 19.5
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 2",
+              "x": 51.3,
+              "y": 19.2
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 3",
+              "x": 45.4,
+              "y": 18.7
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 4",
+              "x": 52.7,
+              "y": 19.8
+            },
+            {
+              "facet": "Chinstrap",
+              "label": "Chinstrap 5",
+              "x": 45.2,
+              "y": 17.8
+            }
+          ]
+        }
+      }
+    }
+  }
+}

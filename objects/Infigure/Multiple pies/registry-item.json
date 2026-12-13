@@ -1,0 +1,181 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "multiple-pies",
+  "type": "registry:component",
+  "title": "Multiple pies",
+  "description": "One pie per group, sharing one key.",
+  "categories": [
+    "Charts",
+    "Composition"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/multiple-pies",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 360,
+          "minWidth": 240,
+          "minHeight": 200,
+          "controls": {
+            "innerRadius": {
+              "label": "Hole",
+              "group": "Shape",
+              "kind": "number",
+              "min": 0,
+              "max": 0.9,
+              "step": 0.05
+            },
+            "padAngle": {
+              "label": "Gap",
+              "group": "Shape",
+              "kind": "number",
+              "min": 0,
+              "max": 0.1,
+              "step": 0.005
+            },
+            "colors": {
+              "label": "Colours",
+              "group": "Colour"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "minPanelWidth": {
+              "label": "Panel width",
+              "group": "Layout",
+              "kind": "number",
+              "min": 80,
+              "max": 400,
+              "step": 1
+            },
+            "showLegend": {
+              "label": "Key",
+              "group": "Labels"
+            }
+          },
+          "bindings": {
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Which pie a row belongs to."
+            },
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The part's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The part's size."
+            }
+          }
+        },
+        "catalogBlockId": "3d481f4b-18d8-5f61-bf77-4224bb0e8eeb",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "group": {
+              "field": "group",
+              "source": {
+                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "group": "2015",
+              "label": "Coal",
+              "value": 39
+            },
+            {
+              "group": "2015",
+              "label": "Gas",
+              "value": 23
+            },
+            {
+              "group": "2015",
+              "label": "Renewables",
+              "value": 24
+            },
+            {
+              "group": "2015",
+              "label": "Nuclear",
+              "value": 14
+            },
+            {
+              "group": "2024",
+              "label": "Coal",
+              "value": 34
+            },
+            {
+              "group": "2024",
+              "label": "Gas",
+              "value": 22
+            },
+            {
+              "group": "2024",
+              "label": "Renewables",
+              "value": 32
+            },
+            {
+              "group": "2024",
+              "label": "Nuclear",
+              "value": 12
+            }
+          ]
+        }
+      }
+    }
+  }
+}

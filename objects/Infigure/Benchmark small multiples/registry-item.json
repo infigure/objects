@@ -1,0 +1,229 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "benchmark-small-multiples",
+  "type": "registry:component",
+  "title": "Benchmark small multiples",
+  "categories": [
+    "Charts",
+    "Multi-panel charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/benchmark-small-multiples",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "barColor": {
+              "label": "Bar colour",
+              "group": "Colours"
+            },
+            "benchmarkColor": {
+              "label": "Benchmark colour",
+              "group": "Colours"
+            },
+            "fontFamily": {
+              "kind": "text",
+              "label": "Font",
+              "group": "Typography"
+            },
+            "padding": {
+              "kind": "number",
+              "label": "Padding",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "country": {
+              "label": "Country",
+              "path": "data.country",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_50": {
+              "label": "Value 50",
+              "path": "data.value_50",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_67": {
+              "label": "Value 67",
+              "path": "data.value_67",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_80": {
+              "label": "Value 80",
+              "path": "data.value_80",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_avg": {
+              "label": "Value Avg",
+              "path": "data.value_avg",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_125": {
+              "label": "Value 125",
+              "path": "data.value_125",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value_167": {
+              "label": "Value 167",
+              "path": "data.value_167",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "benchmark": {
+              "label": "Benchmark",
+              "path": "data.benchmark",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "ffe75fa7-7886-5c3c-92f0-cb3329900318",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "country": {
+              "field": "country",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_50": {
+              "field": "value_50",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_67": {
+              "field": "value_67",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_80": {
+              "field": "value_80",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_avg": {
+              "field": "value_avg",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_125": {
+              "field": "value_125",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value_167": {
+              "field": "value_167",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "benchmark": {
+              "field": "benchmark",
+              "source": {
+                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "style": {
+            "fill": "#F3F4F6",
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              },
+              "borderRadius": {
+                "tokenPath": "radius.md",
+                "syncMode": "linked",
+                "resolvedValue": 4,
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "borderRadius": 4
+          },
+          "props": {
+            "width": 1640,
+            "height": 700
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Example benchmark small multiples"
+        },
+        "exampleFields": {
+          "country": "country",
+          "value_50": "value_50",
+          "value_67": "value_67",
+          "value_80": "value_80",
+          "value_avg": "value_avg",
+          "value_125": "value_125",
+          "value_167": "value_167",
+          "benchmark": "benchmark"
+        }
+      }
+    }
+  }
+}

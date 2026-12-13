@@ -1,0 +1,141 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "beeswarm",
+  "type": "registry:component",
+  "title": "Beeswarm",
+  "categories": [
+    "Charts",
+    "Distributions"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/beeswarm",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 760,
+          "height": 520,
+          "minWidth": 420,
+          "minHeight": 300,
+          "controls": {
+            "unit": {
+              "label": "Unit",
+              "group": "Format"
+            },
+            "sizeLabel": {
+              "label": "Size label",
+              "group": "Format"
+            },
+            "maxRadius": {
+              "label": "Largest dot",
+              "min": 4,
+              "max": 40,
+              "step": 1,
+              "group": "Chart"
+            },
+            "find": {
+              "label": "Find",
+              "group": "Chart"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "size": {
+              "label": "Size",
+              "path": "data.size",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "54404a6e-c9f7-593e-ab39-4309b969ae3d",
+        "initial": {
+          "layout": {
+            "w": 760,
+            "h": 520,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "country",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "group": {
+              "field": "continent",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "life_expectancy",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "size": {
+              "field": "population",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Countries"
+        },
+        "exampleFields": {
+          "label": "country",
+          "group": "continent",
+          "value": "life_expectancy",
+          "size": "population"
+        }
+      }
+    }
+  }
+}

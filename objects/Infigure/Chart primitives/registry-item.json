@@ -1,0 +1,58 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-primitives",
+  "type": "registry:component",
+  "title": "Chart primitives",
+  "description": "Shared axes, theme, data, and control helpers for Infigure analytics components.",
+  "categories": [
+    "Dependencies"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "files": [
+    {
+      "path": "parts/axes.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/basic.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/control.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/core.ts",
+      "type": "registry:lib"
+    },
+    {
+      "path": "parts/figure.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/kpi.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/sparkline.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/stats.ts",
+      "type": "registry:lib"
+    },
+    {
+      "path": "parts/theme.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/chart-primitives",
+      "version": "1.0.3"
+    }
+  }
+}

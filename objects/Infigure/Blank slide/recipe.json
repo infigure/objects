@@ -1,0 +1,142 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "ce83401b-3755-55cc-bc8f-594c008fedbc",
+  "blocks": [
+    {
+      "id": "ce83401b-3755-55cc-bc8f-594c008fedbc",
+      "kind": "slide",
+      "name": "Blank slide",
+      "layout": {
+        "type": "presentation",
+        "w": 1600,
+        "h": 900,
+        "coordinateSpace": "local"
+      },
+      "children": [],
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      },
+      "props": {
+        "itemType": "slide"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "8325cb5a-4c0b-543b-a805-3e4c0e76bb7e",
+      "kind": "text",
+      "name": "Title",
+      "parentId": "ce83401b-3755-55cc-bc8f-594c008fedbc",
+      "layout": {
+        "x": 120,
+        "y": 110,
+        "w": 960,
+        "h": 72,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Blank Slide"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#15191D",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 56,
+        "fontWeight": "700",
+        "fontFamily": "figtree",
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "@typography": {
+            "tokenPath": "typography.display",
+            "syncMode": "linked",
+            "resolvedValue": {
+              "fontSize": 56,
+              "fontWeight": "700",
+              "lineHeight": 1.1,
+              "letterSpacing": 0,
+              "textTransform": "none",
+              "fontFamily": "figtree"
+            },
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    }
+  ],
+  "host": {
+    "id": "0487bcf6-932d-5314-b966-06297600ffb0",
+    "kind": "presentation",
+    "name": "Blank slide presentation",
+    "layout": {
+      "x": 40,
+      "y": 40,
+      "w": 760,
+      "h": 520,
+      "coordinateSpace": "local"
+    },
+    "style": {
+      "fill": "#F3F4F6",
+      "stroke": "transparent",
+      "strokeWidth": 0,
+      "borderRadius": 24,
+      "width": 1600,
+      "height": 900,
+      "__tokenRefs": {
+        "fill": {
+          "tokenPath": "color.background",
+          "syncMode": "linked",
+          "resolvedValue": "#F3F4F6",
+          "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+          "designId": "00000000-0000-4000-8000-000000000103"
+        }
+      }
+    },
+    "props": {
+      "aspectRatio": "16:9"
+    }
+  }
+}

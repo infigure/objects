@@ -1,0 +1,163 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bar-chart",
+  "type": "registry:component",
+  "title": "Bar chart",
+  "description": "Compare categories with a responsive column chart.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/bar-chart",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 320,
+          "height": 140,
+          "controls": {
+            "barColor": {
+              "label": "Bar colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "gridColor": {
+              "label": "Grid colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "axisColor": {
+              "label": "Axis colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "pointRadius": {
+              "label": "Bar radius",
+              "kind": "number",
+              "default": {
+                "token": "Infigure/radius.md"
+              },
+              "min": 0,
+              "max": 24,
+              "step": 1,
+              "group": "Bars"
+            },
+            "fontSize": {
+              "label": "Font size",
+              "kind": "number",
+              "default": 12,
+              "min": 8,
+              "max": 24,
+              "step": 1,
+              "group": "Typography"
+            },
+            "padding": {
+              "label": "Chart padding",
+              "kind": "number",
+              "default": 12,
+              "min": 12,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "bottomPadding": {
+              "label": "Bottom padding",
+              "kind": "number",
+              "default": 44,
+              "min": 34,
+              "max": 100,
+              "step": 1,
+              "group": "Layout"
+            },
+            "leftPadding": {
+              "label": "Left padding",
+              "kind": "number",
+              "default": 44,
+              "min": 34,
+              "max": 100,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            }
+          }
+        },
+        "catalogBlockId": "d983976d-1402-5457-be43-e13228dfc436",
+        "initial": {
+          "layout": {
+            "w": 320,
+            "h": 140,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "category": {
+              "field": "category",
+              "source": {
+                "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/category-values"
+        }
+      }
+    }
+  }
+}

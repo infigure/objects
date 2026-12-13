@@ -1,0 +1,225 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+  "blocks": [
+    {
+      "id": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+      "kind": "div",
+      "name": "Chart with callout",
+      "layout": {
+        "w": 760,
+        "h": 360,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "gap": 0,
+        "padding": 24,
+        "alignItems": "stretch",
+        "justifyContent": "start",
+        "width": 760,
+        "height": 360
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    },
+    {
+      "id": "c6258766-22d2-5a1e-a340-5c53bfad7a94",
+      "kind": "text",
+      "name": "Kicker",
+      "parentId": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+      "layout": {
+        "x": 24,
+        "y": 20,
+        "w": 712,
+        "h": 24,
+        "coordinateSpace": "local"
+      },
+      "style": {
+        "fontFamily": "figtree",
+        "fontSize": 11,
+        "fontWeight": "700",
+        "letterSpacing": "0.08em",
+        "fill": "#C2410C"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "REVENUE"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      }
+    },
+    {
+      "id": "80343bb3-86b9-5422-bf6c-e10497b2f05d",
+      "kind": "text",
+      "name": "Headline",
+      "parentId": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+      "layout": {
+        "x": 24,
+        "y": 48,
+        "w": 712,
+        "h": 56,
+        "coordinateSpace": "local"
+      },
+      "style": {
+        "fontFamily": "figtree",
+        "fontSize": 28,
+        "fontWeight": "700",
+        "lineHeight": 1.15,
+        "fill": "#7C2D12"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "North America brings in 35% of revenue"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      }
+    },
+    {
+      "id": "811ef17a-14bf-58ec-ba68-c3168fffd440",
+      "kind": "text",
+      "name": "Supporting copy",
+      "parentId": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+      "layout": {
+        "x": 24,
+        "y": 104,
+        "w": 712,
+        "h": 36,
+        "coordinateSpace": "local"
+      },
+      "style": {
+        "fontFamily": "figtree",
+        "fontSize": 14,
+        "lineHeight": 1.5,
+        "fill": "#9A3412"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Revenue grew 12% on last year across all five regions, led by North America."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      }
+    },
+    {
+      "id": "b7a277d8-a166-5585-a677-a8ca9a04ef0a",
+      "kind": "code",
+      "subtype": "file-output",
+      "name": "Chart",
+      "parentId": "85ccc3e4-4d69-5894-90d1-3488ea2b9b80",
+      "layout": {
+        "x": 24,
+        "y": 140,
+        "w": 712,
+        "h": 196,
+        "coordinateSpace": "local"
+      },
+      "bindings": {
+        "label": {
+          "field": "country",
+          "source": {
+            "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "primary": {
+          "field": "co2_mt",
+          "source": {
+            "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "secondary": {
+          "field": "co2_per_capita",
+          "source": {
+            "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      },
+      "reuse": {
+        "status": "instance",
+        "source": {
+          "blockId": "4c5cdf19-8e6b-5e24-b1d9-c88a744c61b0",
+          "objectId": "b2b74645-bfbb-5a33-81dd-3fa0dd6fa50b",
+          "sourceKind": "object"
+        }
+      },
+      "definition": {
+        "sizing": "responsive",
+        "overflow": {
+          "x": "clip",
+          "y": "auto"
+        }
+      },
+      "props": {
+        "width": "100%",
+        "height": 196,
+        "flexGrow": 0,
+        "flexShrink": 1,
+        "minWidth": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "541938eb-0b86-5db3-abf3-9e1725ba74a9",
+  "blocks": [
+    {
+      "id": "541938eb-0b86-5db3-abf3-9e1725ba74a9",
+      "kind": "slide",
+      "name": "Starter slide",
+      "layout": {
+        "type": "presentation",
+        "w": 1280,
+        "h": 720,
+        "coordinateSpace": "local"
+      },
+      "children": [],
+      "style": {},
+      "props": {
+        "itemType": "slide"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "4663b31c-d77b-5b8c-8c29-2c6d3343b5fb",
+      "kind": "text",
+      "name": "Presentation title",
+      "parentId": "541938eb-0b86-5db3-abf3-9e1725ba74a9",
+      "layout": {
+        "x": 90,
+        "y": 80,
+        "w": 900,
+        "h": 80,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "A decision-ready presentation"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#111827",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 48,
+        "fontWeight": "700",
+        "fontFamily": "figtree",
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "3c51e6b2-6d0f-5ee9-a71d-19222ac9def6",
+      "kind": "text",
+      "name": "Presentation annotation",
+      "parentId": "541938eb-0b86-5db3-abf3-9e1725ba74a9",
+      "layout": {
+        "x": 94,
+        "y": 180,
+        "w": 800,
+        "h": 60,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Slides can combine narrative, live charts, and reusable visual components."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#64748b",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 22,
+        "fontWeight": "500",
+        "fontFamily": "figtree",
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae556b89-cd5a-5d4f-a2b5-cadddee29529",
+      "kind": "text",
+      "name": "Annotation — Northstar insight",
+      "parentId": "541938eb-0b86-5db3-abf3-9e1725ba74a9",
+      "layout": {
+        "x": 480,
+        "y": 40,
+        "w": 720,
+        "h": 72,
+        "zIndex": 18,
+        "coordinateSpace": "local",
+        "rotation": 0
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Annotation: Retail is converting best, while Web is driving the largest volume."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#475569",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 20,
+        "fontWeight": "500",
+        "fontFamily": "figtree",
+        "lineHeight": 1.25,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    }
+  ],
+  "host": {
+    "id": "ffb78b37-6244-5da8-97e4-94bff4915e66",
+    "kind": "presentation",
+    "name": "Starter presentation",
+    "layout": {
+      "x": 1200,
+      "y": 720,
+      "w": 1280,
+      "h": 720,
+      "zIndex": 20
+    },
+    "style": {
+      "fill": "#ffffff",
+      "stroke": "transparent",
+      "strokeWidth": 0,
+      "borderRadius": 24,
+      "width": 1280,
+      "height": 720
+    },
+    "props": {
+      "aspectRatio": "16:9"
+    }
+  }
+}

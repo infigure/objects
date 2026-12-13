@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "comparison-panel",
+  "type": "registry:block",
+  "title": "Comparison panel",
+  "categories": [
+    "Layouts",
+    "Analytics cards"
+  ],
+  "files": [
+    {
+      "path": "recipe.json",
+      "type": "registry:file"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/comparison-panel",
+      "version": "1.0.0",
+      "recipe": {
+        "entry": "recipe.json",
+        "format": "infigure-recipe/v1"
+      }
+    }
+  }
+}

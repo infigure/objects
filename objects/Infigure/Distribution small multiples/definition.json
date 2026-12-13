@@ -1,0 +1,4 @@
+{
+  "group": "Distributions",
+  "description": "One histogram per group, on shared bins and scales."
+}

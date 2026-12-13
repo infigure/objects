@@ -1,0 +1,110 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "forecast-line-chart",
+  "type": "registry:component",
+  "title": "Forecast line chart",
+  "description": "Compare actuals with a forecast and optional confidence range.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/forecast-line-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 420,
+          "bindings": {
+            "period": {
+              "label": "Period",
+              "path": "data.period",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "actual": {
+              "label": "Actual",
+              "path": "data.actual",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "forecast": {
+              "label": "Forecast",
+              "path": "data.forecast",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "lower": {
+              "label": "Lower bound",
+              "path": "data.lower",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "upper": {
+              "label": "Upper bound",
+              "path": "data.upper",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "98b06d4b-3f49-5727-a147-9a62e480bdcd",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420
+          },
+          "bindings": {
+            "period": {
+              "field": "period",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "actual": {
+              "field": "actual",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "forecast": {
+              "field": "forecast",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+        }
+      }
+    }
+  }
+}

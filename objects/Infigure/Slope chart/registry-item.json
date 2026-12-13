@@ -1,0 +1,159 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "slope-chart",
+  "type": "registry:component",
+  "title": "Slope chart",
+  "description": "Two moments joined by a line for each label.",
+  "categories": [
+    "Charts",
+    "Comparisons"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/slope-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 480,
+          "height": 400,
+          "minWidth": 260,
+          "minHeight": 200,
+          "controls": {
+            "startLabel": {
+              "label": "Start label",
+              "group": "Labels"
+            },
+            "endLabel": {
+              "label": "End label",
+              "group": "Labels"
+            },
+            "highlight": {
+              "label": "Highlight",
+              "group": "Labels"
+            },
+            "color": {
+              "label": "Highlight colour",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each line's name."
+            },
+            "start": {
+              "label": "Start",
+              "path": "data.start",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The first value."
+            },
+            "end": {
+              "label": "End",
+              "path": "data.end",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The second value."
+            }
+          }
+        },
+        "catalogBlockId": "8f193fee-a92d-5746-9bd2-00663370344f",
+        "initial": {
+          "layout": {
+            "w": 480,
+            "h": 400
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "start": {
+              "field": "start",
+              "source": {
+                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "end": {
+              "field": "end",
+              "source": {
+                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "label": "Norway",
+              "start": 82.6,
+              "end": 83.4
+            },
+            {
+              "label": "Japan",
+              "start": 84.4,
+              "end": 84.7
+            },
+            {
+              "label": "United States",
+              "start": 78.8,
+              "end": 77.5
+            },
+            {
+              "label": "Brazil",
+              "start": 75.3,
+              "end": 75.9
+            },
+            {
+              "label": "India",
+              "start": 67.2,
+              "end": 70.2
+            },
+            {
+              "label": "Nigeria",
+              "start": 51.4,
+              "end": 53.6
+            }
+          ]
+        }
+      }
+    }
+  }
+}

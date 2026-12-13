@@ -1,0 +1,198 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "box-plot",
+  "type": "registry:component",
+  "title": "Box plot",
+  "description": "Compare distributions from five-number summaries.",
+  "categories": [
+    "Charts",
+    "Distributions"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/box-plot",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "trackColor": {
+              "label": "Track colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "boxFill": {
+              "label": "Box fill",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.background"
+              },
+              "group": "Colour"
+            },
+            "boxStroke": {
+              "label": "Box stroke",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "medianColor": {
+              "label": "Median colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 28,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Optional distribution label."
+            },
+            "min": {
+              "label": "Minimum",
+              "path": "data.min",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Lower whisker value."
+            },
+            "q1": {
+              "label": "Q1",
+              "path": "data.q1",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "First quartile."
+            },
+            "median": {
+              "label": "Median",
+              "path": "data.median",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Median value."
+            },
+            "q3": {
+              "label": "Q3",
+              "path": "data.q3",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Third quartile."
+            },
+            "max": {
+              "label": "Maximum",
+              "path": "data.max",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Upper whisker value."
+            }
+          }
+        },
+        "catalogBlockId": "69c2fe09-b434-580a-a7b9-5f28ac0b19c4",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "min": {
+              "field": "min",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "q1": {
+              "field": "q1",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "median": {
+              "field": "median",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "q3": {
+              "field": "q3",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "max": {
+              "field": "max",
+              "source": {
+                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/distribution-summaries"
+        }
+      }
+    }
+  }
+}

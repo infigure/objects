@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sparkline-grid",
+  "type": "registry:block",
+  "title": "Sparkline grid",
+  "categories": [
+    "Layouts",
+    "Analytics cards"
+  ],
+  "files": [
+    {
+      "path": "recipe.json",
+      "type": "registry:file"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/sparkline-grid",
+      "version": "1.0.0",
+      "recipe": {
+        "entry": "recipe.json",
+        "format": "infigure-recipe/v1"
+      }
+    }
+  }
+}

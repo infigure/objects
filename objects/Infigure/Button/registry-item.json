@@ -1,0 +1,82 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button",
+  "type": "registry:component",
+  "title": "Button",
+  "description": "Set or clear a parameter with one click.",
+  "categories": [
+    "Controls"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/button",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 160,
+          "height": 38,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "default": "",
+              "group": "Control"
+            },
+            "value": {
+              "label": "Value",
+              "kind": "text",
+              "default": "",
+              "group": "Control"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "93fc8908-eeaa-444a-8c61-6fbc21480382",
+        "initial": {
+          "layout": {
+            "w": 160,
+            "h": 38,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "parameter": {
+              "source": {
+                "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {}
+      }
+    }
+  }
+}

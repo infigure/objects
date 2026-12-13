@@ -1,0 +1,4 @@
+{
+  "group": "Composition",
+  "description": "A whole as nested rectangles, each sized by its value."
+}

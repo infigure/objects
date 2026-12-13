@@ -1,0 +1,168 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "treemap",
+  "type": "registry:component",
+  "title": "Treemap",
+  "description": "A whole as nested rectangles, each sized by its value.",
+  "categories": [
+    "Charts",
+    "Composition"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/treemap",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 400,
+          "minWidth": 240,
+          "minHeight": 180,
+          "controls": {
+            "colors": {
+              "label": "Colours",
+              "group": "Colour"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "padding": {
+              "label": "Gap",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            },
+            "radius": {
+              "label": "Radius",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            },
+            "showValues": {
+              "label": "Values",
+              "group": "Labels"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each rectangle's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each rectangle's size."
+            },
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The box each rectangle sits in."
+            }
+          }
+        },
+        "catalogBlockId": "b834fe2b-6393-5e58-a0ce-b2b9e3f5de36",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 400
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "group": {
+              "field": "group",
+              "source": {
+                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "group": "Asia",
+              "label": "China",
+              "value": 11397
+            },
+            {
+              "group": "Asia",
+              "label": "India",
+              "value": 2830
+            },
+            {
+              "group": "Asia",
+              "label": "Japan",
+              "value": 1054
+            },
+            {
+              "group": "Americas",
+              "label": "United States",
+              "value": 5057
+            },
+            {
+              "group": "Americas",
+              "label": "Brazil",
+              "value": 485
+            },
+            {
+              "group": "Europe",
+              "label": "Germany",
+              "value": 674
+            },
+            {
+              "group": "Europe",
+              "label": "Russia",
+              "value": 1816
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "slider",
+  "type": "registry:component",
+  "title": "Slider",
+  "description": "Steps through a numeric parameter's values, All before the first.",
+  "categories": [
+    "Controls"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/slider",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 240,
+          "height": 52,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "b2e59144-cdcb-5cb0-b7e8-cd2d4f14f4aa",
+        "initial": {
+          "layout": {
+            "w": 240,
+            "h": 52,
+            "zIndex": 3,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "parameter": {
+              "source": {
+                "blockId": "514e1700-4a26-5017-b90e-e91b8c01d8c1",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stacked-bars-100",
+  "type": "registry:component",
+  "title": "100% stacked bars",
+  "description": "Compare the composition of groups as normalized 100% stacked bars.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/stacked-bars-100",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 300,
+          "controls": {
+            "segmentAColor": {
+              "label": "First segment",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "segmentBColor": {
+              "label": "Second segment",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.secondary"
+              },
+              "group": "Colour"
+            },
+            "segmentCColor": {
+              "label": "Third segment",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 12,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "bandRadius": {
+              "label": "Band radius",
+              "kind": "number",
+              "default": 8,
+              "min": 0,
+              "max": 20,
+              "step": 1,
+              "group": "Layout"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "gridColor": {
+              "label": "Grid colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            }
+          },
+          "bindings": {
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "part": {
+              "label": "Part",
+              "path": "data.part",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "306a6bb3-8da0-5e27-ab24-6bd500cfdc5c",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 300
+          },
+          "bindings": {
+            "group": {
+              "field": "group",
+              "source": {
+                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "part": {
+              "field": "part",
+              "source": {
+                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Example capital share bars"
+        }
+      }
+    }
+  }
+}

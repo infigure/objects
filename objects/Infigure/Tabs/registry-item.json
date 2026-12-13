@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs",
+  "type": "registry:ui",
+  "title": "Tabs",
+  "description": "Accessible tabbed views for analytical compositions.",
+  "categories": ["UI"],
+  "dependencies": ["@base-ui/react@1.8.0"],
+  "files": [{ "path": "index.tsx", "type": "registry:ui" }],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/tabs",
+      "version": "1.0.0"
+    }
+  }
+}

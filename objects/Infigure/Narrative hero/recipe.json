@@ -1,0 +1,348 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+  "blocks": [
+    {
+      "id": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "kind": "slide",
+      "name": "Narrative hero",
+      "layout": {
+        "type": "presentation",
+        "w": 1600,
+        "h": 900,
+        "coordinateSpace": "local"
+      },
+      "children": [],
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      },
+      "props": {
+        "itemType": "slide"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "574c5a20-ae95-55ed-9565-591b678b1303",
+      "kind": "text",
+      "name": "Title",
+      "parentId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "layout": {
+        "x": 120,
+        "y": 110,
+        "w": 960,
+        "h": 72,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Headline insight goes here"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#15191D",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 56,
+        "fontWeight": "700",
+        "fontFamily": "figtree",
+        "lineHeight": 1.1,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "@typography": {
+            "tokenPath": "typography.display",
+            "syncMode": "linked",
+            "resolvedValue": {
+              "fontSize": 56,
+              "fontWeight": "700",
+              "lineHeight": 1.1,
+              "letterSpacing": 0,
+              "textTransform": "none",
+              "fontFamily": "figtree"
+            },
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "b9c2bd4f-0ece-5e1e-9fae-47909222f088",
+      "kind": "text",
+      "name": "Subtitle",
+      "parentId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "layout": {
+        "x": 120,
+        "y": 188,
+        "w": 640,
+        "h": 72,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "A minimal hero layout with one dominant narrative slot and one supporting evidence slot."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "style": {
+        "fill": "#15191D",
+        "backgroundFill": "rgba(0,0,0,0)",
+        "stroke": "transparent",
+        "strokeWidth": 0,
+        "borderRadius": 0,
+        "fontSize": 20,
+        "fontWeight": "600",
+        "fontFamily": "figtree",
+        "lineHeight": 1.3,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "__tokenRefs": {
+          "@typography": {
+            "tokenPath": "typography.h3",
+            "syncMode": "linked",
+            "resolvedValue": {
+              "fontSize": 20,
+              "fontWeight": "600",
+              "lineHeight": 1.3,
+              "letterSpacing": 0,
+              "textTransform": "none",
+              "fontFamily": "figtree"
+            },
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fontFamily": {
+            "tokenPath": "font.figtree",
+            "syncMode": "linked",
+            "resolvedValue": "figtree",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "0db6041f-8f1f-5bb6-885d-168e629273a6",
+      "kind": "svg",
+      "name": "Accent Rule",
+      "parentId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "layout": {
+        "x": 120,
+        "y": 84,
+        "w": 64,
+        "h": 6,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "shapeType": "rectangle"
+      },
+      "style": {
+        "fill": "#FFB232",
+        "stroke": "#FFB232",
+        "strokeWidth": 0,
+        "borderRadius": 999,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.primary",
+            "syncMode": "linked",
+            "resolvedValue": "#FFB232",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "stroke": {
+            "tokenPath": "color.primary",
+            "syncMode": "linked",
+            "resolvedValue": "#FFB232",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "bb1c54fb-08a9-501a-af65-5b03324ad0ce",
+      "kind": "svg",
+      "name": "Hero Content",
+      "parentId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "layout": {
+        "x": 120,
+        "y": 300,
+        "w": 860,
+        "h": 460,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "shapeType": "rectangle",
+        "templateSlot": {
+          "slotId": "hero_content",
+          "label": "Hero Content",
+          "allowedContentTypes": [
+            "object",
+            "text",
+            "image",
+            "shape"
+          ],
+          "visibleWhenEmpty": true,
+          "placeholder": "Primary story or chart",
+          "layoutBehavior": "fill"
+        }
+      },
+      "style": {
+        "fill": "rgba(0,0,0,0)",
+        "stroke": "#FFB232",
+        "strokeWidth": 2,
+        "borderRadius": 20,
+        "strokeDasharray": "14 10",
+        "__tokenRefs": {
+          "stroke": {
+            "tokenPath": "color.primary",
+            "syncMode": "linked",
+            "resolvedValue": "#FFB232",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "c9be4c6e-e137-55dd-8845-c3a726ec7e70",
+      "kind": "svg",
+      "name": "Supporting Panel",
+      "parentId": "a3ceabce-9ce2-5de7-8d04-8614f7067a33",
+      "layout": {
+        "x": 1040,
+        "y": 300,
+        "w": 440,
+        "h": 460,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "shapeType": "rectangle",
+        "templateSlot": {
+          "slotId": "supporting_panel",
+          "label": "Supporting Panel",
+          "allowedContentTypes": [
+            "text",
+            "object",
+            "image",
+            "shape"
+          ],
+          "visibleWhenEmpty": true,
+          "placeholder": "Key stats, notes, or logo",
+          "layoutBehavior": "stack"
+        }
+      },
+      "style": {
+        "fill": "rgba(0,0,0,0)",
+        "stroke": "#FFB232",
+        "strokeWidth": 2,
+        "borderRadius": 20,
+        "strokeDasharray": "14 10",
+        "__tokenRefs": {
+          "stroke": {
+            "tokenPath": "color.primary",
+            "syncMode": "linked",
+            "resolvedValue": "#FFB232",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    }
+  ],
+  "host": {
+    "id": "418584bb-dc2b-551f-a60b-0a48bbcc6e12",
+    "kind": "presentation",
+    "name": "Narrative hero presentation",
+    "layout": {
+      "x": 40,
+      "y": 640,
+      "w": 760,
+      "h": 520,
+      "zIndex": 2,
+      "coordinateSpace": "local"
+    },
+    "style": {
+      "fill": "#F3F4F6",
+      "stroke": "transparent",
+      "strokeWidth": 0,
+      "borderRadius": 24,
+      "width": 1600,
+      "height": 900,
+      "__tokenRefs": {
+        "fill": {
+          "tokenPath": "color.background",
+          "syncMode": "linked",
+          "resolvedValue": "#F3F4F6",
+          "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+          "designId": "00000000-0000-4000-8000-000000000103"
+        }
+      }
+    },
+    "props": {
+      "aspectRatio": "16:9"
+    }
+  }
+}

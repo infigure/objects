@@ -1,0 +1,152 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "category-line-chart",
+  "type": "registry:component",
+  "title": "Category line chart",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/category-line-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "lineColor": {
+              "label": "Primary Line",
+              "group": "Colors"
+            },
+            "secondaryColor": {
+              "label": "Secondary Line",
+              "group": "Colors"
+            },
+            "gridColor": {
+              "label": "Grid Color",
+              "group": "Colors"
+            },
+            "axisColor": {
+              "label": "Axis Color",
+              "group": "Colors"
+            },
+            "pointColor": {
+              "label": "Point Color",
+              "group": "Colors"
+            },
+            "pointStrokeColor": {
+              "label": "Point Stroke",
+              "group": "Colors"
+            },
+            "padding": {
+              "label": "Padding",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "lineWidth": {
+              "label": "Line Width",
+              "min": 1,
+              "max": 8,
+              "step": 0.1,
+              "group": "Line"
+            },
+            "pointRadius": {
+              "label": "Point Radius",
+              "min": 1,
+              "max": 10,
+              "step": 0.1,
+              "group": "Points"
+            }
+          },
+          "bindings": {
+            "series": {
+              "label": "Series",
+              "path": "data.series",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Series label used for grouping lines."
+            },
+            "x": {
+              "label": "X Value",
+              "path": "data.x",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Discrete x-axis label."
+            },
+            "y": {
+              "label": "Y Value",
+              "path": "data.y",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Numeric value plotted on the y-axis."
+            }
+          }
+        },
+        "catalogBlockId": "a0017d37-3f9a-5b62-8473-6884fe94ae54",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "series": {
+              "field": "series",
+              "source": {
+                "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Revenue & growth/Revenue and target by month"
+        },
+        "exampleFields": {
+          "series": "series",
+          "x": "x",
+          "y": "y"
+        }
+      }
+    }
+  }
+}

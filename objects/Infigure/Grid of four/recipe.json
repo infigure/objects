@@ -1,0 +1,219 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "81173ab9-9833-5226-a51a-c77343b41452",
+  "blocks": [
+    {
+      "id": "81173ab9-9833-5226-a51a-c77343b41452",
+      "kind": "group",
+      "name": "Grid of four",
+      "layout": {
+        "w": 664,
+        "h": 444,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "componentRole": "layout"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    },
+    {
+      "id": "964f6615-521e-5706-aaea-c71913a7e487",
+      "kind": "chart",
+      "name": "Grid Panel 1",
+      "parentId": "81173ab9-9833-5226-a51a-c77343b41452",
+      "layout": {
+        "w": 664,
+        "h": 444,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "2560f7c1-73a0-5d2f-b7eb-f4b9e60483ef",
+      "kind": "chart",
+      "name": "Grid Panel 2",
+      "parentId": "81173ab9-9833-5226-a51a-c77343b41452",
+      "layout": {
+        "w": 664,
+        "h": 444,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "f8651a93-fb23-59ae-965c-8b6eda28397c",
+      "kind": "chart",
+      "name": "Grid Panel 3",
+      "parentId": "81173ab9-9833-5226-a51a-c77343b41452",
+      "layout": {
+        "w": 664,
+        "h": 444,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "e16cae4e-9cd7-58df-91d9-03b3c9bc76eb",
+      "kind": "chart",
+      "name": "Grid Panel 4",
+      "parentId": "81173ab9-9833-5226-a51a-c77343b41452",
+      "layout": {
+        "w": 664,
+        "h": 444,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    }
+  ]
+}

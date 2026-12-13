@@ -1,0 +1,119 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "warming-stripes",
+  "type": "registry:component",
+  "title": "Warming stripes",
+  "description": "Show annual temperature anomalies against a reference-period average.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/warming-stripes",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 260,
+          "controls": {
+            "unit": {
+              "label": "Unit",
+              "kind": "text",
+              "default": "°C",
+              "group": "Format"
+            },
+            "referenceStart": {
+              "label": "Reference from",
+              "kind": "number",
+              "default": 1971,
+              "step": 1,
+              "group": "Colour"
+            },
+            "referenceEnd": {
+              "label": "Reference to",
+              "kind": "number",
+              "default": 2000,
+              "step": 1,
+              "group": "Colour"
+            },
+            "view": {
+              "label": "View",
+              "kind": "select",
+              "default": "stripes",
+              "options": [
+                {
+                  "value": "stripes",
+                  "label": "Stripes"
+                },
+                {
+                  "value": "bars",
+                  "label": "Bars"
+                }
+              ],
+              "group": "Chart"
+            }
+          },
+          "bindings": {
+            "year": {
+              "label": "Year",
+              "path": "data.year",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Anomaly",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "29f68a26-c6a6-5801-812b-837f86f20bab",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 260
+          },
+          "bindings": {
+            "year": {
+              "field": "year",
+              "source": {
+                "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "anomaly",
+              "source": {
+                "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Global temperature anomaly"
+        }
+      }
+    }
+  }
+}

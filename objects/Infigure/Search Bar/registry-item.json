@@ -1,0 +1,86 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "search-bar",
+  "type": "registry:component",
+  "title": "Search Bar",
+  "description": "A text field that sets a parameter to what is typed.",
+  "categories": [
+    "Controls"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/search-bar",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 300,
+          "height": 72,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            },
+            "placeholder": {
+              "label": "Placeholder",
+              "kind": "text",
+              "group": "Control"
+            },
+            "showLabel": {
+              "label": "Show label",
+              "kind": "toggle",
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "accd399e-09de-5790-8d41-50304ce04c79",
+        "initial": {
+          "layout": {
+            "w": 300,
+            "h": 72,
+            "zIndex": 4,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "parameter": {
+              "source": {
+                "blockId": "9973e13a-500b-5e15-a8de-069103a36017",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {}
+      }
+    }
+  }
+}

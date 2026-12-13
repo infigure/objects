@@ -1,0 +1,173 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "c399e8b3-ffdb-5336-aab5-96c22ac3ee97",
+  "blocks": [
+    {
+      "id": "c399e8b3-ffdb-5336-aab5-96c22ac3ee97",
+      "kind": "group",
+      "name": "KPI strip",
+      "layout": {
+        "w": 760,
+        "h": 360,
+        "zIndex": 4,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "componentRole": "layout"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    },
+    {
+      "id": "768671eb-c277-52c8-aadc-5291731a551d",
+      "kind": "chart",
+      "name": "KPI 1",
+      "parentId": "c399e8b3-ffdb-5336-aab5-96c22ac3ee97",
+      "layout": {
+        "w": 788,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "0055706a-a59c-57a7-9a3f-9dfbf850ee09",
+      "kind": "chart",
+      "name": "KPI 2",
+      "parentId": "c399e8b3-ffdb-5336-aab5-96c22ac3ee97",
+      "layout": {
+        "w": 788,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "c96d49fc-5ddf-5202-a0ae-fc49ec49f126",
+      "kind": "chart",
+      "name": "KPI 3",
+      "parentId": "c399e8b3-ffdb-5336-aab5-96c22ac3ee97",
+      "layout": {
+        "w": 788,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "kpi",
+      "bindings": {
+        "label": {
+          "field": "eyebrow",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "caption": {
+          "field": "caption",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "badge": {
+          "field": "badge",
+          "source": {
+            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    }
+  ]
+}

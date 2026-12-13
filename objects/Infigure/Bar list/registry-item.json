@@ -1,0 +1,156 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bar-list",
+  "type": "registry:component",
+  "title": "Bar list",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/bar-list",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "barColor": {
+              "label": "Bar color",
+              "group": "Colors",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "trackColor": {
+              "label": "Track color",
+              "group": "Colors",
+              "kind": "color"
+            },
+            "textColor": {
+              "label": "Label text",
+              "group": "Colors",
+              "kind": "color"
+            },
+            "valueColor": {
+              "label": "Value text",
+              "group": "Colors",
+              "kind": "color"
+            },
+            "padding": {
+              "label": "Padding",
+              "min": 0,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "rowGap": {
+              "label": "Row gap",
+              "min": 2,
+              "max": 32,
+              "step": 1,
+              "group": "Layout"
+            },
+            "fontSize": {
+              "label": "Font size",
+              "min": 10,
+              "max": 20,
+              "step": 1,
+              "group": "Typography"
+            },
+            "showValue": {
+              "label": "Show value labels",
+              "group": "Values"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "barHeight": {
+              "label": "Bar height",
+              "min": 12,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "rows": {
+              "label": "Bar List Data",
+              "path": "data",
+              "required": true,
+              "kind": "table",
+              "cardinality": "many",
+              "description": "Table with 'name' and 'value' columns, one row per bar."
+            }
+          }
+        },
+        "catalogBlockId": "18dd7bb1-e77c-59d4-9384-d922fe674251",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "rows": {
+              "source": {
+                "blockId": "15d5e983-59ed-5a2c-a876-22ce9fbf4ed3",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "params": {
+            "trackColor": "rgba(148, 163, 184, 0.16)",
+            "textColor": "#334155",
+            "valueColor": "#0F172A"
+          },
+          "props": {
+            "width": 640,
+            "height": 360
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "name": "China",
+              "value": 11397
+            },
+            {
+              "name": "United States",
+              "value": 5057
+            },
+            {
+              "name": "India",
+              "value": 2830
+            },
+            {
+              "name": "Russia",
+              "value": 1816
+            },
+            {
+              "name": "Japan",
+              "value": 1054
+            }
+          ]
+        }
+      }
+    }
+  }
+}

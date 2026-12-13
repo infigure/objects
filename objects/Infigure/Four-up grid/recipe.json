@@ -1,0 +1,50 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "cd904aa4-b0f2-5497-a5f4-3fe142c517ed",
+  "blocks": [
+    {
+      "id": "cd904aa4-b0f2-5497-a5f4-3fe142c517ed",
+      "kind": "div",
+      "name": "Four-up grid",
+      "layout": {
+        "w": 960,
+        "h": 600,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "display": "grid",
+        "gridTemplateColumns": [
+          "1fr",
+          "1fr"
+        ],
+        "gridTemplateRows": [
+          "1fr",
+          "1fr"
+        ],
+        "gridTemplateAreas": [
+          "top-left top-right",
+          "bottom-left bottom-right"
+        ],
+        "gap": 16,
+        "padding": 24,
+        "width": 960,
+        "height": 600
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    }
+  ]
+}

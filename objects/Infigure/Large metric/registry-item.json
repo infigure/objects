@@ -1,0 +1,224 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "large-metric",
+  "type": "registry:component",
+  "title": "Large metric",
+  "description": "One figure, with its label, its change and its trend.",
+  "categories": [
+    "Metrics and callouts",
+    "KPIs"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/large-metric",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 320,
+          "height": 190,
+          "minWidth": 160,
+          "minHeight": 96,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "group": "Content"
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "prefix": {
+              "label": "Prefix",
+              "group": "Values"
+            },
+            "suffix": {
+              "label": "Suffix",
+              "group": "Values"
+            },
+            "aggregate": {
+              "label": "Figure",
+              "group": "Values"
+            },
+            "changeFormat": {
+              "label": "Change format",
+              "group": "Change"
+            },
+            "changeLabel": {
+              "label": "Change label",
+              "group": "Change"
+            },
+            "higherIsBetter": {
+              "label": "Higher is better",
+              "group": "Change"
+            },
+            "trend": {
+              "label": "Trend",
+              "group": "Trend"
+            },
+            "accent": {
+              "label": "Trend colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "align": {
+              "label": "Align",
+              "group": "Layout"
+            },
+            "valueSize": {
+              "label": "Value size",
+              "kind": "number",
+              "min": 14,
+              "max": 96,
+              "step": 1,
+              "group": "Typography"
+            },
+            "labelSize": {
+              "label": "Label size",
+              "kind": "number",
+              "min": 9,
+              "max": 24,
+              "step": 1,
+              "group": "Typography"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "min": 0,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The figure's name."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The figure, or one value per period for a trend."
+            },
+            "delta": {
+              "label": "Change",
+              "path": "data.delta",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Its change, as the change format reads it."
+            },
+            "caption": {
+              "label": "Caption",
+              "path": "data.caption",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "A line under the figure."
+            },
+            "badge": {
+              "label": "Badge",
+              "path": "data.badge",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "A short tag beside the label."
+            }
+          }
+        },
+        "catalogBlockId": "d3f1c7fa-e355-5269-be46-b9e8e14ab19c",
+        "initial": {
+          "layout": {
+            "w": 320,
+            "h": 190,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "eyebrow",
+              "source": {
+                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "caption": {
+              "field": "caption",
+              "source": {
+                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "badge": {
+              "field": "badge",
+              "source": {
+                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "params": {
+            "trend": "none",
+            "valueSize": 56
+          },
+          "style": {
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "fill": "#F3F4F6"
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "label": "Revenue",
+              "value": 1284000,
+              "delta": 12.4,
+              "caption": "Year to date"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

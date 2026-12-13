@@ -1,0 +1,169 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "actual-and-projected-bars",
+  "type": "registry:component",
+  "title": "Actual and projected bars",
+  "categories": [
+    "Charts",
+    "Comparisons"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/actual-and-projected-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "actualColor": {
+              "label": "Actual colour",
+              "group": "Colours"
+            },
+            "forecastColor": {
+              "label": "Projected colour",
+              "group": "Colours"
+            },
+            "remainderColor": {
+              "label": "Remaining colour",
+              "group": "Colours"
+            },
+            "fontFamily": {
+              "kind": "text",
+              "label": "Font",
+              "group": "Typography"
+            },
+            "padding": {
+              "kind": "number",
+              "label": "Padding",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "label": {
+              "label": "Label",
+              "path": "data.label",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "actual": {
+              "label": "Actual",
+              "path": "data.actual",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "forecast": {
+              "label": "Forecast",
+              "path": "data.forecast",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "remainder": {
+              "label": "Remainder",
+              "path": "data.remainder",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "0f7ffd56-922a-5f6e-bbfc-8d948b3e1eab",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "label": {
+              "field": "label",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "actual": {
+              "field": "actual",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "forecast": {
+              "field": "forecast",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "remainder": {
+              "field": "remainder",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "style": {
+            "fill": "#F3F4F6",
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              },
+              "borderRadius": {
+                "tokenPath": "radius.md",
+                "syncMode": "linked",
+                "resolvedValue": 4,
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "borderRadius": 4
+          },
+          "props": {
+            "width": 700,
+            "height": 350
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+        },
+        "exampleFields": {
+          "label": "label",
+          "actual": "actual",
+          "forecast": "forecast",
+          "remainder": "remainder"
+        }
+      }
+    }
+  }
+}

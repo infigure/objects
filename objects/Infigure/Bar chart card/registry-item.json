@@ -1,0 +1,117 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bar-chart-card",
+  "type": "registry:component",
+  "title": "Bar chart card",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/bar-chart-card",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "title": {
+              "label": "Title",
+              "group": "Content"
+            },
+            "subtitle": {
+              "label": "Subtitle",
+              "group": "Content"
+            },
+            "desktopLabel": {
+              "label": "Desktop label",
+              "group": "Content"
+            },
+            "mobileLabel": {
+              "label": "Mobile label",
+              "group": "Content"
+            },
+            "seriesKey": {
+              "label": "Chart series key",
+              "group": "Content"
+            },
+            "barColor": {
+              "label": "Bar color",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "radius": {
+              "label": "Corner radius",
+              "min": 0,
+              "max": 48,
+              "step": 1,
+              "group": "Shape"
+            },
+            "tickEvery": {
+              "label": "Tick every n bars",
+              "min": 1,
+              "max": 14,
+              "step": 1,
+              "group": "Axis"
+            }
+          },
+          "bindings": {
+            "rows": {
+              "label": "Rows",
+              "path": "data",
+              "required": true,
+              "kind": "table",
+              "cardinality": "many",
+              "description": "Table data bound into the card."
+            }
+          }
+        },
+        "catalogBlockId": "026fe988-9b02-543c-b7ec-ab0f670fd4db",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420
+          },
+          "bindings": {
+            "rows": {
+              "source": {
+                "blockId": "f6f7412e-8672-5f83-abfa-40d9025e0819",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "params": {
+            "radius": 24,
+            "title": "Bar Chart - Interactive"
+          },
+          "props": {
+            "width": 640,
+            "height": 420
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Product analytics/Sessions by device, last 90 days"
+        }
+      }
+    }
+  }
+}

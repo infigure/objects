@@ -1,0 +1,4 @@
+{
+  "group": "Distributions",
+  "description": "Each group's spread as nested percentile bands around its median."
+}

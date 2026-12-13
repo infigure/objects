@@ -1,0 +1,165 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ranked-table",
+  "type": "registry:component",
+  "title": "Ranked table",
+  "categories": [
+    "Tables",
+    "Data Table"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/ranked-table",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 190,
+          "controls": {
+            "accentColor": {
+              "label": "Accent Color",
+              "group": "Colors"
+            },
+            "trackColor": {
+              "label": "Track Color",
+              "group": "Colors"
+            },
+            "textColor": {
+              "label": "Text Color",
+              "group": "Colors"
+            },
+            "mutedColor": {
+              "label": "Muted Color",
+              "group": "Colors"
+            },
+            "surfaceColor": {
+              "label": "Surface Color",
+              "group": "Colors"
+            },
+            "padding": {
+              "label": "Padding",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "badgeSize": {
+              "label": "Rank Badge Size",
+              "min": 16,
+              "max": 36,
+              "step": 1,
+              "group": "Shape"
+            },
+            "fontSize": {
+              "label": "Body Font Size",
+              "min": 10,
+              "max": 18,
+              "step": 1,
+              "group": "Typography"
+            }
+          },
+          "bindings": {
+            "pipeline": {
+              "label": "Pipeline",
+              "path": "data.pipeline",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Pipeline metric."
+            },
+            "revenue": {
+              "label": "Revenue",
+              "path": "data.revenue",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Revenue metric."
+            },
+            "segment": {
+              "label": "Segment",
+              "path": "data.segment",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Row label."
+            },
+            "win_rate": {
+              "label": "Win Rate",
+              "path": "data.win_rate",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Win rate metric."
+            }
+          }
+        },
+        "catalogBlockId": "26f260ec-9ddb-5949-b127-a35cb4cbdbb5",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 190,
+            "zIndex": 5,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "pipeline": {
+              "field": "region",
+              "source": {
+                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "revenue": {
+              "field": "revenue",
+              "source": {
+                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "segment": {
+              "field": "segment",
+              "source": {
+                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "win_rate": {
+              "field": "win_rate",
+              "source": {
+                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Regions ranked"
+        },
+        "exampleFields": {
+          "pipeline": "region",
+          "revenue": "revenue",
+          "segment": "segment",
+          "win_rate": "win_rate"
+        }
+      }
+    }
+  }
+}

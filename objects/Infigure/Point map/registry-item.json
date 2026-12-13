@@ -1,0 +1,112 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "point-map",
+  "type": "registry:component",
+  "title": "Point map",
+  "description": "Show country-level values by ISO code or country name, or plot individual rows using latitude and longitude.",
+  "categories": [
+    "Maps"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives",
+    "@infigure/geo-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/point-map",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 760,
+          "height": 520,
+          "minWidth": 420,
+          "minHeight": 300,
+          "controls": {
+            "accent": {
+              "label": "Mark colour",
+              "group": "Marks"
+            }
+          },
+          "bindings": {
+            "code": {
+              "label": "ISO code",
+              "path": "data.code",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "name": {
+              "label": "Country",
+              "path": "data.name",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "cc2bb0e3-375d-51ae-b642-48846d94cc23",
+        "initial": {
+          "layout": {
+            "w": 760,
+            "h": 520,
+            "zIndex": 1,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "code": {
+              "field": "code",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "name": {
+              "field": "country",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "co2_per_capita",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Countries"
+        },
+        "exampleFields": {
+          "code": "code",
+          "name": "country",
+          "value": "co2_per_capita"
+        }
+      }
+    }
+  }
+}

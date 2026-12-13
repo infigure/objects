@@ -1,0 +1,175 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dual-axis-combination-chart",
+  "type": "registry:component",
+  "title": "Dual-axis combination chart",
+  "description": "Columns and a line over the same categories, each on its own axis.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/dual-axis-combination-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 640,
+          "height": 360,
+          "minWidth": 280,
+          "minHeight": 200,
+          "controls": {
+            "barLabel": {
+              "label": "Column label",
+              "group": "Labels"
+            },
+            "lineLabel": {
+              "label": "Line label",
+              "group": "Labels"
+            },
+            "barColor": {
+              "label": "Column colour",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "lineColor": {
+              "label": "Line colour",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              }
+            },
+            "barFormat": {
+              "label": "Column format",
+              "group": "Values"
+            },
+            "lineFormat": {
+              "label": "Line format",
+              "group": "Values"
+            },
+            "barRadius": {
+              "label": "Bar radius",
+              "group": "Layout",
+              "kind": "number",
+              "min": 0,
+              "max": 12,
+              "step": 1
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Each column's category."
+            },
+            "value": {
+              "label": "Columns",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The amount the columns show."
+            },
+            "secondary": {
+              "label": "Line",
+              "path": "data.secondary",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "The rate the line shows."
+            }
+          }
+        },
+        "catalogBlockId": "a4b14900-8462-5869-bcec-42cfbbc573cc",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "category": {
+              "field": "category",
+              "source": {
+                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "secondary": {
+              "field": "secondary",
+              "source": {
+                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "category": "Jan",
+              "value": 420,
+              "secondary": 3.1
+            },
+            {
+              "category": "Feb",
+              "value": 460,
+              "secondary": 3.4
+            },
+            {
+              "category": "Mar",
+              "value": 510,
+              "secondary": 3.2
+            },
+            {
+              "category": "Apr",
+              "value": 480,
+              "secondary": 3.8
+            },
+            {
+              "category": "May",
+              "value": 560,
+              "secondary": 4.1
+            },
+            {
+              "category": "Jun",
+              "value": 610,
+              "secondary": 4.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

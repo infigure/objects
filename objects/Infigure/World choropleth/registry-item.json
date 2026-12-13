@@ -1,0 +1,145 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "world-choropleth",
+  "type": "registry:component",
+  "title": "World choropleth",
+  "categories": [
+    "Maps"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives",
+    "@infigure/geo-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/world-choropleth",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 760,
+          "height": 520,
+          "minWidth": 420,
+          "minHeight": 320,
+          "controls": {
+            "valueLabel": {
+              "label": "Value label",
+              "group": "Key"
+            },
+            "unit": {
+              "label": "Unit",
+              "group": "Key"
+            },
+            "breaks": {
+              "label": "Class breaks",
+              "group": "Key"
+            },
+            "scheme": {
+              "label": "Colours",
+              "kind": "select",
+              "group": "Key",
+              "options": [
+                {
+                  "value": "OrRd",
+                  "label": "Orange–red"
+                },
+                {
+                  "value": "YlGnBu",
+                  "label": "Yellow–blue"
+                },
+                {
+                  "value": "Blues",
+                  "label": "Blues"
+                },
+                {
+                  "value": "Viridis",
+                  "label": "Viridis"
+                },
+                {
+                  "value": "Magma",
+                  "label": "Magma"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "code": {
+              "label": "ISO code",
+              "path": "data.code",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "name": {
+              "label": "Country",
+              "path": "data.name",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "6a3b4d32-5bce-5348-8248-fb38d6a4e43e",
+        "initial": {
+          "layout": {
+            "w": 760,
+            "h": 520,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "code": {
+              "field": "code",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "name": {
+              "field": "country",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "co2_per_capita",
+              "source": {
+                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/World & climate/Countries"
+        },
+        "exampleFields": {
+          "code": "code",
+          "name": "country",
+          "value": "co2_per_capita"
+        }
+      }
+    }
+  }
+}

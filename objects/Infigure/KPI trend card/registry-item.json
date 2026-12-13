@@ -1,0 +1,159 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kpi-trend-card",
+  "type": "registry:component",
+  "title": "KPI trend card",
+  "categories": [
+    "Metrics and callouts",
+    "KPIs"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/kpi-trend-card",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 480,
+          "height": 320,
+          "minWidth": 300,
+          "minHeight": 240,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "group": "Text"
+            },
+            "unit": {
+              "label": "Unit",
+              "group": "Format"
+            },
+            "aggregate": {
+              "label": "Headline",
+              "group": "Format",
+              "options": [
+                {
+                  "value": "sum",
+                  "label": "Total"
+                },
+                {
+                  "value": "average",
+                  "label": "Daily average"
+                },
+                {
+                  "value": "latest",
+                  "label": "Latest"
+                }
+              ]
+            },
+            "range": {
+              "label": "Range",
+              "group": "Chart",
+              "options": [
+                {
+                  "value": "7",
+                  "label": "7 days"
+                },
+                {
+                  "value": "30",
+                  "label": "30 days"
+                },
+                {
+                  "value": "90",
+                  "label": "90 days"
+                }
+              ]
+            },
+            "higherIsBetter": {
+              "label": "Higher is better",
+              "group": "Format"
+            },
+            "accent": {
+              "label": "Accent",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            }
+          },
+          "bindings": {
+            "date": {
+              "label": "Date",
+              "path": "data.date",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "8e3a7fa0-fc0a-5598-aa37-6f2e34b75389",
+        "initial": {
+          "layout": {
+            "w": 480,
+            "h": 320,
+            "zIndex": 7,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "date": {
+              "field": "date",
+              "source": {
+                "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "sessions",
+              "source": {
+                "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "style": {
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "fill": "#F3F4F6"
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Product analytics/Daily sessions"
+        },
+        "exampleFields": {
+          "date": "date",
+          "value": "sessions"
+        }
+      }
+    }
+  }
+}

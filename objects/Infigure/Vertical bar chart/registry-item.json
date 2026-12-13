@@ -1,0 +1,201 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "vertical-bar-chart",
+  "type": "registry:component",
+  "title": "Vertical bar chart",
+  "categories": [
+    "Charts",
+    "Basic charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/vertical-bar-chart",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 420,
+          "controls": {
+            "barColor": {
+              "label": "Bar Color",
+              "group": "Colors"
+            },
+            "gridColor": {
+              "label": "Grid Lines",
+              "group": "Colors"
+            },
+            "axisColor": {
+              "label": "Axis Color",
+              "group": "Colors"
+            },
+            "labelColor": {
+              "label": "Labels",
+              "group": "Colors"
+            },
+            "padding": {
+              "kind": "number",
+              "label": "Padding",
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            },
+            "barRadius": {
+              "label": "Bar Radius",
+              "min": 0,
+              "max": 24,
+              "step": 1,
+              "group": "Bars"
+            },
+            "bottomPadding": {
+              "label": "Bottom Padding",
+              "min": 24,
+              "max": 80,
+              "step": 1,
+              "group": "Layout"
+            },
+            "leftPadding": {
+              "label": "Left Padding",
+              "min": 24,
+              "max": 80,
+              "step": 1,
+              "group": "Layout"
+            },
+            "fontSize": {
+              "label": "Font Size",
+              "min": 9,
+              "max": 20,
+              "step": 1,
+              "group": "Typography"
+            },
+            "fontFamily": {
+              "kind": "text",
+              "label": "Font",
+              "group": "Typography"
+            },
+            "format": {
+              "label": "Format",
+              "kind": "select",
+              "default": "number",
+              "group": "Values",
+              "options": [
+                {
+                  "value": "number",
+                  "label": "Number"
+                },
+                {
+                  "value": "count",
+                  "label": "Count"
+                },
+                {
+                  "value": "compact",
+                  "label": "Compact"
+                },
+                {
+                  "value": "percent",
+                  "label": "Percent"
+                },
+                {
+                  "value": "usd",
+                  "label": "USD"
+                },
+                {
+                  "value": "compact-usd",
+                  "label": "Compact USD"
+                }
+              ]
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Discrete category displayed on the x axis."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Numeric value used to determine bar height."
+            }
+          }
+        },
+        "catalogBlockId": "b02864d9-b354-5fda-8bd0-a5913efa1b83",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 420,
+            "coordinateSpace": "local"
+          },
+          "bindings": {
+            "category": {
+              "field": "category",
+              "source": {
+                "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          },
+          "params": {
+            "gridColor": "#E5E7EB"
+          },
+          "style": {
+            "fill": "#F3F4F6",
+            "__tokenRefs": {
+              "fill": {
+                "tokenPath": "color.background",
+                "syncMode": "linked",
+                "resolvedValue": "#F3F4F6",
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              },
+              "borderRadius": {
+                "tokenPath": "radius.md",
+                "syncMode": "linked",
+                "resolvedValue": 4,
+                "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+                "designId": "00000000-0000-4000-8000-000000000103"
+              }
+            },
+            "borderRadius": 4
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Revenue & growth/Revenue by region, total"
+        },
+        "exampleFields": {
+          "category": "category",
+          "value": "value"
+        }
+      }
+    }
+  }
+}

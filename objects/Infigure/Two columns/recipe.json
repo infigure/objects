@@ -1,0 +1,111 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "71db7c3d-f26d-5bc5-a6db-44d49c803441",
+  "blocks": [
+    {
+      "id": "71db7c3d-f26d-5bc5-a6db-44d49c803441",
+      "kind": "group",
+      "name": "Two columns",
+      "layout": {
+        "w": 760,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "componentRole": "layout"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        },
+        "fill": "#F3F4F6"
+      }
+    },
+    {
+      "id": "0e8500c1-38d5-5e68-b792-5abd320a9e64",
+      "kind": "chart",
+      "name": "Left Column",
+      "parentId": "71db7c3d-f26d-5bc5-a6db-44d49c803441",
+      "layout": {
+        "w": 924,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "chartType": "callout",
+      "bindings": {
+        "kicker": {
+          "field": "kicker",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "title": {
+          "field": "title",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "body": {
+          "field": "body",
+          "source": {
+            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      }
+    },
+    {
+      "id": "df189d74-415d-5bee-aa04-243d8081788c",
+      "kind": "code",
+      "subtype": "file-output",
+      "name": "Right Column",
+      "parentId": "71db7c3d-f26d-5bc5-a6db-44d49c803441",
+      "layout": {
+        "w": 924,
+        "h": 360,
+        "coordinateSpace": "local"
+      },
+      "bindings": {
+        "category": {
+          "field": "category",
+          "source": {
+            "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        },
+        "value": {
+          "field": "value",
+          "source": {
+            "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
+            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+            "sourceKind": "object"
+          }
+        }
+      },
+      "params": {},
+      "reuse": {
+        "status": "instance",
+        "source": {
+          "blockId": "2c68dbb6-9a12-5df0-a962-fabc03067f5d",
+          "objectId": "467791e4-2f58-5064-9785-4f149a30de35",
+          "sourceKind": "object"
+        }
+      }
+    }
+  ]
+}

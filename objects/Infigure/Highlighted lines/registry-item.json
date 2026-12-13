@@ -1,0 +1,140 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "highlighted-lines",
+  "type": "registry:component",
+  "title": "Highlighted lines",
+  "description": "Compare multiple series with hover and focus inspection.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/highlighted-lines",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 360,
+          "controls": {
+            "highlight": {
+              "label": "Highlight",
+              "kind": "text",
+              "default": "",
+              "group": "Chart"
+            },
+            "unit": {
+              "label": "Unit",
+              "kind": "text",
+              "default": "",
+              "group": "Format"
+            },
+            "accent": {
+              "label": "First highlight",
+              "kind": "color",
+              "default": "#d6336c",
+              "group": "Colour"
+            },
+            "palette": {
+              "label": "Series colours",
+              "kind": "palette",
+              "default": {
+                "token": "Infigure/scale.categorical"
+              },
+              "group": "Colour"
+            },
+            "axisColor": {
+              "label": "Axis colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.muted"
+              },
+              "group": "Colour"
+            },
+            "labelColor": {
+              "label": "Label colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            }
+          },
+          "bindings": {
+            "series": {
+              "label": "Series",
+              "path": "data.series",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            },
+            "x": {
+              "label": "X",
+              "path": "data.x",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            },
+            "y": {
+              "label": "Y",
+              "path": "data.y",
+              "kind": "field",
+              "cardinality": "one",
+              "required": true
+            }
+          }
+        },
+        "catalogBlockId": "31cf76a9-49ce-51d5-aaf1-9ecf62e1b6dc",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 360
+          },
+          "bindings": {
+            "series": {
+              "field": "series",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "x": {
+              "field": "x",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "y": {
+              "field": "y",
+              "source": {
+                "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/quarterly-series"
+        }
+      }
+    }
+  }
+}

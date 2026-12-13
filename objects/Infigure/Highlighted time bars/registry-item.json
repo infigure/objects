@@ -1,0 +1,129 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "highlighted-time-bars",
+  "type": "registry:component",
+  "title": "Highlighted time bars",
+  "description": "Show a time series as bars with selected periods called out.",
+  "categories": [
+    "Charts",
+    "Line charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/highlighted-time-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 760,
+          "height": 300,
+          "controls": {
+            "baseColor": {
+              "label": "Base colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.secondary"
+              },
+              "group": "Colour"
+            },
+            "highlightColor": {
+              "label": "Highlight colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "fontFamily": {
+              "label": "Font",
+              "kind": "text",
+              "default": "figtree",
+              "group": "Typography"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 12,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "year": {
+              "label": "Year",
+              "path": "data.year",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "highlight": {
+              "label": "Highlight",
+              "path": "data.highlight",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "caaf5626-3f52-53d6-a7da-2d6833909dfd",
+        "initial": {
+          "layout": {
+            "w": 760,
+            "h": 300
+          },
+          "bindings": {
+            "year": {
+              "field": "year",
+              "source": {
+                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "highlight": {
+              "field": "highlight",
+              "source": {
+                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Example highlighted time bars"
+        }
+      }
+    }
+  }
+}

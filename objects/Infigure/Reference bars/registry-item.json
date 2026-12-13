@@ -1,0 +1,129 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reference-bars",
+  "type": "registry:component",
+  "title": "Reference bars",
+  "description": "Compare an actual value with a target marker for each category.",
+  "categories": [
+    "Charts",
+    "Bar charts"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/reference-bars",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 640,
+          "height": 300,
+          "controls": {
+            "barColor": {
+              "label": "Actual colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Colour"
+            },
+            "targetColor": {
+              "label": "Target colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.foreground"
+              },
+              "group": "Colour"
+            },
+            "fontFamily": {
+              "label": "Font",
+              "kind": "text",
+              "default": "figtree",
+              "group": "Typography"
+            },
+            "padding": {
+              "label": "Padding",
+              "kind": "number",
+              "default": 12,
+              "min": 8,
+              "max": 48,
+              "step": 1,
+              "group": "Layout"
+            }
+          },
+          "bindings": {
+            "category": {
+              "label": "Category",
+              "path": "data.category",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "actual": {
+              "label": "Actual",
+              "path": "data.actual",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            },
+            "target": {
+              "label": "Target",
+              "path": "data.target",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "58bdfe1b-f6b6-5a28-a0b4-298f2c8f06ab",
+        "initial": {
+          "layout": {
+            "w": 640,
+            "h": 300
+          },
+          "bindings": {
+            "category": {
+              "field": "label",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "actual": {
+              "field": "actual",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "target": {
+              "field": "target",
+              "source": {
+                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "distribution-small-multiples",
+  "type": "registry:component",
+  "title": "Distribution small multiples",
+  "description": "One histogram per group, on shared bins and scales.",
+  "categories": [
+    "Charts",
+    "Distributions"
+  ],
+  "dependencies": [
+    "d3@7.9.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/distribution-small-multiples",
+      "version": "1.0.0",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "sizing": "responsive",
+          "width": 720,
+          "height": 360,
+          "minWidth": 280,
+          "minHeight": 200,
+          "controls": {
+            "binCount": {
+              "label": "Bins",
+              "group": "Shape",
+              "kind": "number",
+              "min": 2,
+              "max": 60,
+              "step": 1
+            },
+            "color": {
+              "label": "Colour",
+              "group": "Colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              }
+            },
+            "format": {
+              "label": "Number format",
+              "group": "Values"
+            },
+            "minPanelWidth": {
+              "label": "Panel width",
+              "group": "Layout",
+              "kind": "number",
+              "min": 100,
+              "max": 480,
+              "step": 1
+            },
+            "showMedian": {
+              "label": "Median",
+              "group": "Labels"
+            }
+          },
+          "bindings": {
+            "group": {
+              "label": "Group",
+              "path": "data.group",
+              "required": false,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "Which distribution a value belongs to."
+            },
+            "value": {
+              "label": "Value",
+              "path": "data.value",
+              "required": true,
+              "kind": "field",
+              "cardinality": "one",
+              "description": "One observation."
+            }
+          }
+        },
+        "catalogBlockId": "0a00e87d-f320-5b04-8cf3-5c7145e5adff",
+        "initial": {
+          "layout": {
+            "w": 720,
+            "h": 360
+          },
+          "bindings": {
+            "group": {
+              "field": "group",
+              "source": {
+                "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            },
+            "value": {
+              "field": "value",
+              "source": {
+                "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
+                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
+                "sourceKind": "object"
+              }
+            }
+          }
+        },
+        "example": {
+          "data": [
+            {
+              "group": "Adelie",
+              "value": 3.7
+            },
+            {
+              "group": "Adelie",
+              "value": 3.8
+            },
+            {
+              "group": "Adelie",
+              "value": 3.25
+            },
+            {
+              "group": "Adelie",
+              "value": 3.45
+            },
+            {
+              "group": "Adelie",
+              "value": 3.65
+            },
+            {
+              "group": "Adelie",
+              "value": 3.625
+            },
+            {
+              "group": "Adelie",
+              "value": 4.675
+            },
+            {
+              "group": "Adelie",
+              "value": 3.475
+            },
+            {
+              "group": "Adelie",
+              "value": 4.25
+            },
+            {
+              "group": "Adelie",
+              "value": 3.3
+            },
+            {
+              "group": "Adelie",
+              "value": 3.7
+            },
+            {
+              "group": "Adelie",
+              "value": 3.2
+            },
+            {
+              "group": "Adelie",
+              "value": 3.8
+            },
+            {
+              "group": "Adelie",
+              "value": 4.4
+            },
+            {
+              "group": "Adelie",
+              "value": 3.7
+            },
+            {
+              "group": "Adelie",
+              "value": 3.45
+            },
+            {
+              "group": "Adelie",
+              "value": 4.5
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.5
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.9
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.65
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.525
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.725
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.95
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.25
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.75
+            },
+            {
+              "group": "Chinstrap",
+              "value": 4.15
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.7
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.8
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.775
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.7
+            },
+            {
+              "group": "Chinstrap",
+              "value": 4.05
+            },
+            {
+              "group": "Chinstrap",
+              "value": 3.575
+            },
+            {
+              "group": "Chinstrap",
+              "value": 4.05
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.5
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.7
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.45
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.7
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.4
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.55
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.8
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.2
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.4
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.15
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.65
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.55
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.65
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.85
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.2
+            },
+            {
+              "group": "Gentoo",
+              "value": 5.85
+            },
+            {
+              "group": "Gentoo",
+              "value": 4.15
+            }
+          ]
+        }
+      }
+    }
+  }
+}
