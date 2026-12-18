@@ -33,7 +33,7 @@
     },
     {
       "id": "39908c9e-5621-5d3f-88b7-37ddf5a58c71",
-      "kind": "chart",
+      "kind": "code",
       "name": "Summary Metric 1",
       "parentId": "006a6379-4c05-5973-a0ab-6805e7af2628",
       "layout": {
@@ -41,45 +41,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "5e8a4875-5865-58ee-a1c2-3a19f1da5c62",
-      "kind": "chart",
+      "kind": "code",
       "name": "Summary Metric 2",
       "parentId": "006a6379-4c05-5973-a0ab-6805e7af2628",
       "layout": {
@@ -87,45 +83,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "5987d240-0f95-57bc-84e7-8bef0913844c"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "5987d240-0f95-57bc-84e7-8bef0913844c"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "5987d240-0f95-57bc-84e7-8bef0913844c"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "4705d1b1-14b4-5705-9aa6-27b2902e95b1",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "5987d240-0f95-57bc-84e7-8bef0913844c"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "ae5fdfec-2756-5809-a7c2-46f4f44193d6",
-      "kind": "chart",
+      "kind": "code",
       "name": "Summary Metric 3",
       "parentId": "006a6379-4c05-5973-a0ab-6805e7af2628",
       "layout": {
@@ -133,45 +125,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "268c7e77-4c4e-5efa-8298-c33660860568"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "268c7e77-4c4e-5efa-8298-c33660860568"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "268c7e77-4c4e-5efa-8298-c33660860568"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "2919f19b-b77e-546d-b488-ffe4fe38f3c6",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "268c7e77-4c4e-5efa-8298-c33660860568"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "1d303e70-a791-5d2c-aa52-d52a0eabbc8a",
-      "kind": "chart",
+      "kind": "code",
       "name": "Summary Metric 4",
       "parentId": "006a6379-4c05-5973-a0ab-6805e7af2628",
       "layout": {
@@ -179,41 +167,37 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         }
-      }
+      },
+      "props": {}
     }
   ]
 }

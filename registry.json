@@ -29,7 +29,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/stacked-bars-100",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -128,36 +128,55 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
                 },
                 "part": {
                   "field": "part",
-                  "source": {
-                    "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Example capital share bars"
+              "data": "workspace-data/45e99d05-48f9-5aae-bfc1-cd4771c0c97c"
             }
           },
           "publicSlugs": [
             "100-stacked-bars"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "accordion",
+      "type": "registry:block",
+      "title": "Accordion",
+      "description": "Expandable sections with editable content.",
+      "categories": [
+        "Layouts",
+        "Layout primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Accordion/recipe.json",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/accordion",
+          "version": "1.0.0",
+          "recipe": {
+            "entry": "recipe.json",
+            "format": "infigure-recipe/v1"
+          },
+          "publicSlugs": [
+            "accordion"
           ]
         }
       }
@@ -187,7 +206,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/actual-and-projected-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -262,35 +281,19 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "actual": {
                   "field": "actual",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "forecast": {
                   "field": "forecast",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "remainder": {
                   "field": "remainder",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               },
               "style": {
@@ -319,7 +322,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             },
             "exampleFields": {
               "label": "label",
@@ -330,6 +333,88 @@
           },
           "publicSlugs": [
             "actual-and-projected-bars"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "alert",
+      "type": "registry:component",
+      "title": "Alert",
+      "description": "A compact notice with an editable title and message.",
+      "categories": [
+        "Elements"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Alert/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/alert",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 320,
+              "height": 100,
+              "controls": {
+                "label": {
+                  "label": "Title",
+                  "kind": "text",
+                  "default": "Notice",
+                  "group": "Content"
+                },
+                "message": {
+                  "label": "Message",
+                  "kind": "text",
+                  "default": "",
+                  "group": "Content"
+                },
+                "tone": {
+                  "label": "Tone",
+                  "kind": "select",
+                  "default": "neutral",
+                  "options": [
+                    {
+                      "value": "neutral",
+                      "label": "Neutral"
+                    },
+                    {
+                      "value": "success",
+                      "label": "Success"
+                    },
+                    {
+                      "value": "danger",
+                      "label": "Danger"
+                    },
+                    {
+                      "value": "accent",
+                      "label": "Accent"
+                    }
+                  ],
+                  "group": "Content"
+                }
+              }
+            },
+            "catalogBlockId": "767297af-5742-533a-a01d-fd00f00dd473",
+            "initial": {
+              "layout": {
+                "w": 320,
+                "h": 100,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "alert"
           ]
         }
       }
@@ -360,7 +445,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/area-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -489,32 +574,20 @@
               "bindings": {
                 "series": {
                   "field": "series",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/quarterly-series"
+              "data": "workspace-data/7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
             }
           },
           "publicSlugs": [
@@ -548,7 +621,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/argument-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -692,27 +765,15 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
                 },
                 "max": {
                   "field": "value",
-                  "source": {
-                    "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
                 }
               },
               "params": {
@@ -741,7 +802,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Renewable electricity, largest economies"
+              "data": "workspace-data/766a48cc-e21e-5682-8b3a-ed735b73f9e8"
             },
             "exampleFields": {
               "category": "category",
@@ -780,7 +841,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/arrow-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -861,32 +922,20 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
                 },
                 "x": {
                   "field": "year",
-                  "source": {
-                    "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
                 },
                 "y": {
                   "field": "co2_per_capita",
-                  "source": {
-                    "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/CO₂ per person, 2000 and 2024"
+              "data": "workspace-data/54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
             },
             "exampleFields": {
               "label": "country",
@@ -896,6 +945,91 @@
           },
           "publicSlugs": [
             "arrow-plot"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "badge",
+      "type": "registry:component",
+      "title": "Badge",
+      "description": "A compact label with semantic colour and an optional bound value.",
+      "categories": [
+        "Elements"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Badge/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/badge",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 100,
+              "height": 28,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "default": "Label",
+                  "group": "Content"
+                },
+                "tone": {
+                  "label": "Tone",
+                  "kind": "select",
+                  "default": "neutral",
+                  "options": [
+                    {
+                      "value": "neutral",
+                      "label": "Neutral"
+                    },
+                    {
+                      "value": "success",
+                      "label": "Success"
+                    },
+                    {
+                      "value": "danger",
+                      "label": "Danger"
+                    },
+                    {
+                      "value": "accent",
+                      "label": "Accent"
+                    }
+                  ],
+                  "group": "Content"
+                }
+              },
+              "bindings": {
+                "value": {
+                  "label": "Value",
+                  "path": "value",
+                  "kind": "cell",
+                  "cardinality": "one",
+                  "required": false
+                }
+              }
+            },
+            "catalogBlockId": "489dfb89-02c1-52ac-8338-68c2bd22cbf8",
+            "initial": {
+              "layout": {
+                "w": 100,
+                "h": 28,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "badge"
           ]
         }
       }
@@ -926,7 +1060,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/bar-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1040,24 +1174,16 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "cd6a788a-9115-5636-9dac-5e397b801257"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "cd6a788a-9115-5636-9dac-5e397b801257"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/category-values"
+              "data": "workspace-data/9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
             }
           },
           "publicSlugs": [
@@ -1091,7 +1217,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/bar-chart-card",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1160,11 +1286,7 @@
               },
               "bindings": {
                 "rows": {
-                  "source": {
-                    "blockId": "f6f7412e-8672-5f83-abfa-40d9025e0819",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "c0e1492c-4505-50c7-aed0-0cdd479ed164"
                 }
               },
               "params": {
@@ -1177,7 +1299,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Product analytics/Sessions by device, last 90 days"
+              "data": "workspace-data/c0e1492c-4505-50c7-aed0-0cdd479ed164"
             }
           },
           "publicSlugs": [
@@ -1211,7 +1333,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/bar-list",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1297,11 +1419,7 @@
               },
               "bindings": {
                 "rows": {
-                  "source": {
-                    "blockId": "15d5e983-59ed-5a2c-a876-22ce9fbf4ed3",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "477bf3ec-54f1-5fdc-a2ba-95fe721d5487"
                 }
               },
               "params": {
@@ -1370,7 +1488,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/beeswarm",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1441,40 +1559,24 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "group": {
                   "field": "continent",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "value": {
                   "field": "life_expectancy",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "size": {
                   "field": "population",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Countries"
+              "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             },
             "exampleFields": {
               "label": "country",
@@ -1514,7 +1616,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/benchmark-small-multiples",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1613,67 +1715,35 @@
               "bindings": {
                 "country": {
                   "field": "country",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_50": {
                   "field": "value_50",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_67": {
                   "field": "value_67",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_80": {
                   "field": "value_80",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_avg": {
                   "field": "value_avg",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_125": {
                   "field": "value_125",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "value_167": {
                   "field": "value_167",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 },
                 "benchmark": {
                   "field": "benchmark",
-                  "source": {
-                    "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
                 }
               },
               "style": {
@@ -1702,7 +1772,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Example benchmark small multiples"
+              "data": "workspace-data/421bef80-28e4-52e3-abda-b4939432360e"
             },
             "exampleFields": {
               "country": "country",
@@ -1777,7 +1847,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/box-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -1894,56 +1964,32 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 },
                 "min": {
                   "field": "min",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 },
                 "q1": {
                   "field": "q1",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 },
                 "median": {
                   "field": "median",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 },
                 "q3": {
                   "field": "q3",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 },
                 "max": {
                   "field": "max",
-                  "source": {
-                    "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/distribution-summaries"
+              "data": "workspace-data/82ef7f42-46c4-5c29-a919-97c072a34ae2"
             }
           },
           "publicSlugs": [
@@ -1977,7 +2023,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/bubble-scatter",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2084,43 +2130,23 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "x": {
                   "field": "gdp_per_capita",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "y": {
                   "field": "life_expectancy",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "size": {
                   "field": "population",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "group": {
                   "field": "continent",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 }
               },
               "style": {
@@ -2137,7 +2163,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Countries"
+              "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             },
             "exampleFields": {
               "label": "country",
@@ -2178,7 +2204,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/bullet-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2256,27 +2282,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
                 },
                 "actual": {
                   "field": "actual",
-                  "source": {
-                    "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
                 },
                 "target": {
                   "field": "target",
-                  "source": {
-                    "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
                 }
               },
               "style": {
@@ -2301,7 +2315,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Revenue & growth/Revenue against target"
+              "data": "workspace-data/42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
             },
             "exampleFields": {
               "label": "label",
@@ -2337,7 +2351,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/button",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2384,11 +2398,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -2426,7 +2436,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/callout-pin",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2542,27 +2552,15 @@
               "bindings": {
                 "kicker": {
                   "field": "kicker",
-                  "source": {
-                    "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
                 },
                 "title": {
                   "field": "title",
-                  "source": {
-                    "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
                 },
                 "body": {
                   "field": "body",
-                  "source": {
-                    "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
                 }
               },
               "style": {
@@ -2597,6 +2595,68 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "card",
+      "type": "registry:block",
+      "title": "Card",
+      "description": "An editable card with a title, description and content area.",
+      "categories": [
+        "Layouts",
+        "Layout primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Card/recipe.json",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/card",
+          "version": "1.0.0",
+          "recipe": {
+            "entry": "recipe.json",
+            "format": "infigure-recipe/v1"
+          },
+          "publicSlugs": [
+            "card"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "carousel",
+      "type": "registry:block",
+      "title": "Carousel",
+      "description": "A scrolling row of editable slides with navigation.",
+      "categories": [
+        "Layouts",
+        "Layout primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Carousel/recipe.json",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/carousel",
+          "version": "1.0.0",
+          "recipe": {
+            "entry": "recipe.json",
+            "format": "infigure-recipe/v1"
+          },
+          "publicSlugs": [
+            "carousel"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "category-line-chart",
       "type": "registry:component",
       "title": "Category line chart",
@@ -2620,7 +2680,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/category-line-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2711,32 +2771,20 @@
               "bindings": {
                 "series": {
                   "field": "series",
-                  "source": {
-                    "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "4e4511cd-ef35-5091-96e5-6ef4990f6944"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "4e4511cd-ef35-5091-96e5-6ef4990f6944"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "252de9ed-482f-5d84-8b93-6533c130e069",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "4e4511cd-ef35-5091-96e5-6ef4990f6944"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Revenue & growth/Revenue and target by month"
+              "data": "workspace-data/4e4511cd-ef35-5091-96e5-6ef4990f6944"
             },
             "exampleFields": {
               "series": "series",
@@ -2774,7 +2822,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/chart-panel",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -2815,7 +2863,8 @@
         "Dependencies"
       ],
       "dependencies": [
-        "d3@7.9.0"
+        "d3@7.9.0",
+        "@base-ui/react@1.8.0"
       ],
       "files": [
         {
@@ -2843,6 +2892,14 @@
           "type": "registry:component"
         },
         {
+          "path": "objects/Infigure/Chart primitives/parts/parameter-controls.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "objects/Infigure/Chart primitives/parts/portable-ui.tsx",
+          "type": "registry:component"
+        },
+        {
           "path": "objects/Infigure/Chart primitives/parts/sparkline.tsx",
           "type": "registry:component"
         },
@@ -2859,7 +2916,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/chart-primitives",
-          "version": "1.0.3"
+          "version": "1.0.4"
         }
       }
     },
@@ -2889,6 +2946,150 @@
           },
           "publicSlugs": [
             "chart-with-callout"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "checkbox",
+      "type": "registry:component",
+      "title": "Checkbox",
+      "description": "Toggle a boolean parameter with a checkbox.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Checkbox/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/checkbox",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 220,
+              "height": 32,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                },
+                "accentColor": {
+                  "label": "Accent colour",
+                  "kind": "color",
+                  "default": {
+                    "token": "Infigure/color.primary"
+                  },
+                  "group": "Control"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "efd737b7-944d-55ee-9b80-4e350827cf99",
+            "initial": {
+              "layout": {
+                "w": 220,
+                "h": 32,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "checkbox"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "checkbox-group",
+      "type": "registry:component",
+      "title": "Checkbox group",
+      "description": "Select multiple values from a parameter using a visible checkbox list.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Checkbox group/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/checkbox-group",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 240,
+              "height": 180,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                },
+                "accentColor": {
+                  "label": "Accent colour",
+                  "kind": "color",
+                  "default": {
+                    "token": "Infigure/color.primary"
+                  },
+                  "group": "Control"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "95541405-0d4f-5594-baaa-44c80855d0fa",
+            "initial": {
+              "layout": {
+                "w": 240,
+                "h": 180,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "checkbox-group"
           ]
         }
       }
@@ -2949,7 +3150,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/column-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3062,24 +3263,16 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/category-values"
+              "data": "workspace-data/9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
             }
           },
           "publicSlugs": [
@@ -3097,6 +3290,9 @@
       "categories": [
         "Controls"
       ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
       "registryDependencies": [
         "@infigure/chart-primitives"
       ],
@@ -3110,7 +3306,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/combobox",
-          "version": "1.0.1",
+          "version": "1.0.3",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3151,11 +3347,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -3223,7 +3415,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/correlation-matrix",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3265,11 +3457,7 @@
               },
               "bindings": {
                 "rows": {
-                  "source": {
-                    "blockId": "dd26694d-95f7-588d-b105-ced31dc6bdf1",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e586889b-4e59-5584-9746-223631bace16"
                 }
               }
             },
@@ -3370,7 +3558,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/data-table",
-          "version": "1.0.2",
+          "version": "1.0.3",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3427,11 +3615,7 @@
               },
               "bindings": {
                 "rows": {
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 }
               },
               "style": {
@@ -3448,7 +3632,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Countries"
+              "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             }
           },
           "publicSlugs": [
@@ -3479,7 +3663,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/date-range",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3519,11 +3703,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -3561,7 +3741,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/density-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3624,19 +3804,11 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "01fd7d6b-0189-5ddf-9a81-e94878eb1103",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f6fb0211-525f-5de7-b657-267d8be6c911"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "01fd7d6b-0189-5ddf-9a81-e94878eb1103",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f6fb0211-525f-5de7-b657-267d8be6c911"
                 }
               }
             },
@@ -3877,7 +4049,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/distribution-small-multiples",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -3948,19 +4120,11 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9692ad59-977a-5d2a-94d0-38e5bf65c471"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9692ad59-977a-5d2a-94d0-38e5bf65c471"
                 }
               }
             },
@@ -4201,7 +4365,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/diverging-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -4298,32 +4462,20 @@
               "bindings": {
                 "item": {
                   "field": "item",
-                  "source": {
-                    "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
                 },
                 "response": {
                   "field": "response",
-                  "source": {
-                    "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
                 },
                 "share": {
                   "field": "share",
-                  "source": {
-                    "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/survey-responses"
+              "data": "workspace-data/96015666-955f-5eb6-9cfd-7388dc543f0e"
             }
           },
           "publicSlugs": [
@@ -4358,7 +4510,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/dot-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -4449,27 +4601,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
                 },
                 "secondary": {
                   "field": "secondary",
-                  "source": {
-                    "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
                 }
               }
             },
@@ -4540,7 +4680,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/dual-axis-combination-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -4627,27 +4767,15 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
                 },
                 "secondary": {
                   "field": "secondary",
-                  "source": {
-                    "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
                 }
               }
             },
@@ -4718,7 +4846,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/faceted-scatter",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -4821,35 +4949,19 @@
               "bindings": {
                 "facet": {
                   "field": "facet",
-                  "source": {
-                    "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
                 },
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
                 }
               }
             },
@@ -4974,6 +5086,70 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "filter-menu",
+      "type": "registry:component",
+      "title": "Filter menu",
+      "description": "Choose a parameter value from a keyboard-accessible popup menu.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Filter menu/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/filter-menu",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 240,
+              "height": 64,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "0b4a2076-d357-5c56-8f54-ed79669ee169",
+            "initial": {
+              "layout": {
+                "w": 240,
+                "h": 64,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "filter-menu"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "forecast-line-chart",
       "type": "registry:component",
       "title": "Forecast line chart",
@@ -4998,7 +5174,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/forecast-line-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5051,32 +5227,20 @@
               "bindings": {
                 "period": {
                   "field": "period",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "actual": {
                   "field": "actual",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "forecast": {
                   "field": "forecast",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             }
           },
           "publicSlugs": [
@@ -5141,7 +5305,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/funnel-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5195,24 +5359,16 @@
               "bindings": {
                 "label": {
                   "field": "stage",
-                  "source": {
-                    "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
                 },
                 "value": {
                   "field": "users",
-                  "source": {
-                    "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Product analytics/Sign-up funnel"
+              "data": "workspace-data/6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
             }
           },
           "publicSlugs": [
@@ -5307,7 +5463,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/grouped-bar-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5410,27 +5566,15 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "31a2dbd2-56a9-52bd-9ea8-a371f783b1dd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "d77c7674-52fc-5b72-a0d4-9540f189268c"
                 },
                 "segment": {
                   "field": "segment",
-                  "source": {
-                    "blockId": "31a2dbd2-56a9-52bd-9ea8-a371f783b1dd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "d77c7674-52fc-5b72-a0d4-9540f189268c"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "31a2dbd2-56a9-52bd-9ea8-a371f783b1dd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "d77c7674-52fc-5b72-a0d4-9540f189268c"
                 }
               },
               "params": {
@@ -5459,7 +5603,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Revenue & growth/Revenue by region and segment"
+              "data": "workspace-data/d77c7674-52fc-5b72-a0d4-9540f189268c"
             },
             "exampleFields": {
               "category": "category",
@@ -5498,7 +5642,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/grouped-comparison-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5562,27 +5706,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "a": {
                   "field": "a",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "b": {
                   "field": "b",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               },
               "style": {
@@ -5611,7 +5743,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             },
             "exampleFields": {
               "label": "label",
@@ -5710,7 +5842,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/heatmap-table",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5768,32 +5900,20 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 },
                 "x": {
                   "field": "year",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 },
                 "y": {
                   "field": "renewables_share",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Renewable share of electricity"
+              "data": "workspace-data/a89d8a7f-8e70-5574-948f-cf7d7eb10645"
             },
             "exampleFields": {
               "label": "country",
@@ -5863,7 +5983,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/highlighted-lines",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -5946,32 +6066,20 @@
               "bindings": {
                 "series": {
                   "field": "series",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/quarterly-series"
+              "data": "workspace-data/7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
             }
           },
           "publicSlugs": [
@@ -6006,7 +6114,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/highlighted-time-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -6078,32 +6186,20 @@
               "bindings": {
                 "year": {
                   "field": "year",
-                  "source": {
-                    "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
                 },
                 "highlight": {
                   "field": "highlight",
-                  "source": {
-                    "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Example highlighted time bars"
+              "data": "workspace-data/e411a202-0da6-53ff-a081-4a9c61525367"
             }
           },
           "publicSlugs": [
@@ -6138,7 +6234,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/histogram",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -6208,16 +6304,12 @@
               "bindings": {
                 "value": {
                   "field": "life_expectancy",
-                  "source": {
-                    "blockId": "0c8e2e83-650c-5e73-92d2-0041245580f5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "07f29dbe-47ac-579c-9576-b26485143a9d"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Life expectancy by country"
+              "data": "workspace-data/07f29dbe-47ac-579c-9576-b26485143a9d"
             }
           },
           "publicSlugs": [
@@ -6251,7 +6343,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/horizontal-100-stacked-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -6322,27 +6414,15 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
                 },
                 "part": {
                   "field": "part",
-                  "source": {
-                    "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
                 }
               },
               "style": {
@@ -6371,7 +6451,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Energy mix, 1975 to 2024"
+              "data": "workspace-data/36e1274c-a05a-5e83-afbc-20ac06beddbf"
             },
             "exampleFields": {
               "group": "group",
@@ -6411,7 +6491,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/horizontal-bar-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -6671,24 +6751,16 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/category-values"
+              "data": "workspace-data/9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
             }
           },
           "publicSlugs": [
@@ -6782,7 +6854,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/kpi-trend-card",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -6877,19 +6949,11 @@
               "bindings": {
                 "date": {
                   "field": "date",
-                  "source": {
-                    "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "5ac91083-bdd4-5bc7-b4c8-0783813704cc"
                 },
                 "value": {
                   "field": "sessions",
-                  "source": {
-                    "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "5ac91083-bdd4-5bc7-b4c8-0783813704cc"
                 }
               },
               "style": {
@@ -6906,7 +6970,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Product analytics/Daily sessions"
+              "data": "workspace-data/5ac91083-bdd4-5bc7-b4c8-0783813704cc"
             },
             "exampleFields": {
               "date": "date",
@@ -6945,7 +7009,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/large-metric",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7081,35 +7145,19 @@
               "bindings": {
                 "label": {
                   "field": "eyebrow",
-                  "source": {
-                    "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
                 },
                 "caption": {
                   "field": "caption",
-                  "source": {
-                    "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
                 },
                 "badge": {
                   "field": "badge",
-                  "source": {
-                    "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
                 }
               },
               "params": {
@@ -7176,7 +7224,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/line-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7327,32 +7375,20 @@
               "bindings": {
                 "series": {
                   "field": "series",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "604fc30d-4512-593e-92fb-96273eb2525f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/quarterly-series"
+              "data": "workspace-data/7d49e53b-dc8d-52f1-bdaa-7855f0ed7851"
             }
           },
           "publicSlugs": [
@@ -7387,7 +7423,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/lollipop-ranking",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7444,24 +7480,16 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "d2e1648c-d6a6-5f50-9f94-e24be4c5a90a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/category-values"
+              "data": "workspace-data/9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
             }
           },
           "publicSlugs": [
@@ -7496,7 +7524,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/mini-line-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7544,24 +7572,16 @@
               "bindings": {
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/xy-points"
+              "data": "workspace-data/98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             }
           },
           "publicSlugs": [
@@ -7592,7 +7612,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/multi-select",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7632,11 +7652,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -7674,7 +7690,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/multiple-pies",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7757,27 +7773,15 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
                 },
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
                 }
               }
             },
@@ -7864,6 +7868,87 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "number-input",
+      "type": "registry:component",
+      "title": "Number input",
+      "description": "Edit a numeric parameter with keyboard entry and step controls.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Number input/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/number-input",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 240,
+              "height": 64,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                },
+                "min": {
+                  "label": "Minimum",
+                  "kind": "number",
+                  "group": "Range"
+                },
+                "max": {
+                  "label": "Maximum",
+                  "kind": "number",
+                  "group": "Range"
+                },
+                "step": {
+                  "label": "Step",
+                  "kind": "number",
+                  "default": 1,
+                  "min": 0.000001,
+                  "group": "Range"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "2cd62857-5a2a-58a6-b110-efb5753753a6",
+            "initial": {
+              "layout": {
+                "w": 240,
+                "h": 64,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "number-input"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "one-column",
       "type": "registry:block",
       "title": "One column",
@@ -7918,7 +8003,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/percentile-range",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -7981,19 +8066,11 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "6f15dfde-012b-59c1-b0a4-044299775370",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "15c7b539-1097-56fc-9116-0f675fd0269f"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "6f15dfde-012b-59c1-b0a4-044299775370",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "15c7b539-1097-56fc-9116-0f675fd0269f"
                 }
               }
             },
@@ -8234,7 +8311,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/pie-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -8325,19 +8402,11 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "117d669f-b4ea-5f02-ac4a-ff7383eefaa9"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "117d669f-b4ea-5f02-ac4a-ff7383eefaa9"
                 }
               }
             },
@@ -8394,7 +8463,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/point-map",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -8444,32 +8513,20 @@
               "bindings": {
                 "code": {
                   "field": "code",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "name": {
                   "field": "country",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "value": {
                   "field": "co2_per_capita",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Countries"
+              "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             },
             "exampleFields": {
               "code": "code",
@@ -8479,6 +8536,73 @@
           },
           "publicSlugs": [
             "point-map"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "popover",
+      "type": "registry:component",
+      "title": "Popover",
+      "description": "Open an anchored panel with a title and message.",
+      "categories": [
+        "Elements"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Popover/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/popover",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 120,
+              "height": 36,
+              "controls": {
+                "label": {
+                  "label": "Trigger label",
+                  "kind": "text",
+                  "default": "Details",
+                  "group": "Content"
+                },
+                "message": {
+                  "label": "Message",
+                  "kind": "text",
+                  "default": "",
+                  "group": "Content"
+                },
+                "title": {
+                  "label": "Title",
+                  "kind": "text",
+                  "default": "Details",
+                  "group": "Content"
+                }
+              }
+            },
+            "catalogBlockId": "4e724de3-c892-52ea-ad86-292da20f34df",
+            "initial": {
+              "layout": {
+                "w": 120,
+                "h": 36,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "popover"
           ]
         }
       }
@@ -8508,7 +8632,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/population-pyramid",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -8572,27 +8696,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
                 },
                 "male": {
                   "field": "male",
-                  "source": {
-                    "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
                 },
                 "female": {
                   "field": "female",
-                  "source": {
-                    "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
                 }
               },
               "style": {
@@ -8621,7 +8733,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Population profile"
+              "data": "workspace-data/50252f2d-fd6c-597e-a369-cd8dd019ad0d"
             },
             "exampleFields": {
               "label": "label",
@@ -8660,7 +8772,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/progress-bar",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -8742,26 +8854,14 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ac887f41-ef30-54cb-a837-73ebfae26738"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ac887f41-ef30-54cb-a837-73ebfae26738"
                 },
                 "total": {
-                  "source": {
-                    "blockId": "d5382d17-5c1f-552b-8997-de8130c65c6e",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ac887f41-ef30-54cb-a837-73ebfae26738"
                 }
               }
             },
@@ -8794,6 +8894,154 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "progress-indicator",
+      "type": "registry:component",
+      "title": "Progress indicator",
+      "description": "A progress indicator bound to a numeric metric.",
+      "categories": [
+        "Elements"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Progress indicator/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/progress-indicator",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 280,
+              "height": 48,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "default": "Progress",
+                  "group": "Content"
+                },
+                "max": {
+                  "label": "Maximum",
+                  "kind": "number",
+                  "default": 100,
+                  "min": 0.000001,
+                  "group": "Content"
+                },
+                "accentColor": {
+                  "label": "Accent colour",
+                  "kind": "color",
+                  "default": {
+                    "token": "Infigure/color.primary"
+                  },
+                  "group": "Content"
+                }
+              },
+              "bindings": {
+                "value": {
+                  "label": "Value",
+                  "path": "value",
+                  "kind": "cell",
+                  "cardinality": "one",
+                  "required": true
+                }
+              }
+            },
+            "catalogBlockId": "39a3420c-3e90-581a-b99e-5d984ff41aec",
+            "initial": {
+              "layout": {
+                "w": 280,
+                "h": 48,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "progress-indicator"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "radio-group",
+      "type": "registry:component",
+      "title": "Radio group",
+      "description": "Choose one value from a parameter with a keyboard-accessible radio group.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Radio group/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/radio-group",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 240,
+              "height": 180,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                },
+                "accentColor": {
+                  "label": "Accent colour",
+                  "kind": "color",
+                  "default": {
+                    "token": "Infigure/color.primary"
+                  },
+                  "group": "Control"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "54f190ef-f500-5398-a5d0-cc200c0380a8",
+            "initial": {
+              "layout": {
+                "w": 240,
+                "h": 180,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "radio-group"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "range-plot",
       "type": "registry:component",
       "title": "Range plot",
@@ -8818,7 +9066,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/range-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -8902,27 +9150,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
                 },
                 "start": {
                   "field": "start",
-                  "source": {
-                    "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
                 },
                 "end": {
                   "field": "end",
-                  "source": {
-                    "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
                 }
               }
             },
@@ -8969,6 +9205,97 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "range-slider",
+      "type": "registry:component",
+      "title": "Range slider",
+      "description": "Select a numeric interval in a parameter without a fixed domain.",
+      "categories": [
+        "Controls",
+        "Inputs"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Range slider/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/range-slider",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 280,
+              "height": 90,
+              "controls": {
+                "label": {
+                  "label": "Label",
+                  "kind": "text",
+                  "group": "Control"
+                },
+                "min": {
+                  "label": "Minimum",
+                  "kind": "number",
+                  "default": 0,
+                  "group": "Range"
+                },
+                "max": {
+                  "label": "Maximum",
+                  "kind": "number",
+                  "default": 100,
+                  "group": "Range"
+                },
+                "step": {
+                  "label": "Step",
+                  "kind": "number",
+                  "default": 1,
+                  "min": 0.000001,
+                  "group": "Range"
+                },
+                "accentColor": {
+                  "label": "Accent colour",
+                  "kind": "color",
+                  "default": {
+                    "token": "Infigure/color.primary"
+                  },
+                  "group": "Control"
+                }
+              },
+              "bindings": {
+                "parameter": {
+                  "label": "Parameter",
+                  "path": "parameter",
+                  "required": true,
+                  "kind": "parameter",
+                  "cardinality": "one"
+                }
+              }
+            },
+            "catalogBlockId": "7112ea08-1842-56b6-a197-4cfeb195d8ec",
+            "initial": {
+              "layout": {
+                "w": 280,
+                "h": 90,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "range-slider"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "ranked-bars",
       "type": "registry:component",
       "title": "Ranked bars",
@@ -8992,7 +9319,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/ranked-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9082,27 +9409,15 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
                 },
                 "primary": {
                   "field": "co2_mt",
-                  "source": {
-                    "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
                 },
                 "secondary": {
                   "field": "co2_per_capita",
-                  "source": {
-                    "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
                 }
               },
               "style": {
@@ -9127,7 +9442,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Fifteen largest emitters"
+              "data": "workspace-data/8e468889-c463-5de8-ac3b-777bacf65860"
             },
             "exampleFields": {
               "label": "country",
@@ -9166,7 +9481,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/ranked-bars-with-grid",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9219,19 +9534,11 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               },
               "style": {
@@ -9260,7 +9567,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             },
             "exampleFields": {
               "label": "label",
@@ -9298,7 +9605,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/ranked-table",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9393,40 +9700,24 @@
               "bindings": {
                 "pipeline": {
                   "field": "region",
-                  "source": {
-                    "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
                 },
                 "revenue": {
                   "field": "revenue",
-                  "source": {
-                    "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
                 },
                 "segment": {
                   "field": "segment",
-                  "source": {
-                    "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
                 },
                 "win_rate": {
                   "field": "win_rate",
-                  "source": {
-                    "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Regions ranked"
+              "data": "workspace-data/e03a193b-443a-526f-b74e-00108a0b8aed"
             },
             "exampleFields": {
               "pipeline": "region",
@@ -9467,7 +9758,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/reference-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9539,36 +9830,55 @@
               "bindings": {
                 "category": {
                   "field": "label",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "actual": {
                   "field": "actual",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "target": {
                   "field": "target",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             }
           },
           "publicSlugs": [
             "reference-bars"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "responsive-grid",
+      "type": "registry:block",
+      "title": "Responsive grid",
+      "description": "An editable grid that changes from one to three columns at breakpoints.",
+      "categories": [
+        "Layouts",
+        "Layout primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Responsive grid/recipe.json",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/responsive-grid",
+          "version": "1.0.0",
+          "recipe": {
+            "entry": "recipe.json",
+            "format": "infigure-recipe/v1"
+          },
+          "publicSlugs": [
+            "responsive-grid"
           ]
         }
       }
@@ -9599,7 +9909,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/ridgeline-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9666,19 +9976,11 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "8b907b5c-39c6-563e-b69e-f05cb9421140",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f499f468-b6e1-51f2-8f64-18eabc9b9d6f"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "8b907b5c-39c6-563e-b69e-f05cb9421140",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "f499f468-b6e1-51f2-8f64-18eabc9b9d6f"
                 }
               }
             },
@@ -9919,7 +10221,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/sankey-diagram",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -9998,27 +10300,15 @@
               "bindings": {
                 "source": {
                   "field": "source",
-                  "source": {
-                    "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
                 },
                 "target": {
                   "field": "target",
-                  "source": {
-                    "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
                 }
               }
             },
@@ -10089,7 +10379,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/scatterplot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10261,32 +10551,20 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 },
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/xy-points"
+              "data": "workspace-data/98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             }
           },
           "publicSlugs": [
@@ -10317,7 +10595,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/search-bar",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10368,11 +10646,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "9973e13a-500b-5e15-a8de-069103a36017",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "059eafd9-c0c4-5dfb-87ff-ef1b681bd9f5"
                 }
               }
             },
@@ -10436,7 +10710,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/segmented",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10477,11 +10751,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -10502,6 +10772,9 @@
       "categories": [
         "Controls"
       ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
       "registryDependencies": [
         "@infigure/chart-primitives"
       ],
@@ -10515,7 +10788,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/select",
-          "version": "1.0.1",
+          "version": "1.0.3",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10555,11 +10828,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -10593,7 +10862,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/slider",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10634,11 +10903,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "514e1700-4a26-5017-b90e-e91b8c01d8c1",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "3e7ffaa5-1a19-584b-9691-395ec7595083"
                 }
               }
             },
@@ -10676,7 +10941,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/slope-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10747,27 +11012,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
                 },
                 "start": {
                   "field": "start",
-                  "source": {
-                    "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
                 },
                 "end": {
                   "field": "end",
-                  "source": {
-                    "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
                 }
               }
             },
@@ -10841,7 +11094,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/small-multiples",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -10915,32 +11168,20 @@
               "bindings": {
                 "group": {
                   "field": "continent",
-                  "source": {
-                    "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
                 },
                 "x": {
                   "field": "year",
-                  "source": {
-                    "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
                 },
                 "y": {
                   "field": "co2_bt",
-                  "source": {
-                    "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/CO₂ emissions by continent"
+              "data": "workspace-data/75a09c3f-f50a-5d6e-b45a-441223bf4236"
             },
             "exampleFields": {
               "group": "continent",
@@ -10980,7 +11221,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/sparkline",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11028,24 +11269,16 @@
               "bindings": {
                 "x": {
                   "field": "x",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 },
                 "y": {
                   "field": "y",
-                  "source": {
-                    "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/xy-points"
+              "data": "workspace-data/98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             }
           },
           "publicSlugs": [
@@ -11116,6 +11349,37 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "stack",
+      "type": "registry:block",
+      "title": "Stack",
+      "description": "An unstyled vertical stack of editable blocks.",
+      "categories": [
+        "Layouts",
+        "Layout primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Stack/recipe.json",
+          "type": "registry:file"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/stack",
+          "version": "1.0.0",
+          "recipe": {
+            "entry": "recipe.json",
+            "format": "infigure-recipe/v1"
+          },
+          "publicSlugs": [
+            "stack"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "stacked-area",
       "type": "registry:component",
       "title": "Stacked area",
@@ -11139,7 +11403,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/stacked-area",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11223,32 +11487,20 @@
               "bindings": {
                 "x": {
                   "field": "year",
-                  "source": {
-                    "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
                 },
                 "series": {
                   "field": "source",
-                  "source": {
-                    "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
                 },
                 "y": {
                   "field": "twh",
-                  "source": {
-                    "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Primary energy by source"
+              "data": "workspace-data/ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
             },
             "exampleFields": {
               "x": "year",
@@ -11288,7 +11540,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/stacked-bars",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11363,27 +11615,15 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
                 },
                 "part": {
                   "field": "part",
-                  "source": {
-                    "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
                 }
               }
             },
@@ -11469,7 +11709,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/stacked-columns",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11526,32 +11766,20 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 },
                 "secondary": {
                   "field": "secondary",
-                  "source": {
-                    "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+              "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
             }
           },
           "publicSlugs": [
@@ -11649,7 +11877,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/table-with-sparklines",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11716,32 +11944,20 @@
               "bindings": {
                 "label": {
                   "field": "country",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 },
                 "x": {
                   "field": "year",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 },
                 "y": {
                   "field": "renewables_share",
-                  "source": {
-                    "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Renewable share of electricity"
+              "data": "workspace-data/a89d8a7f-8e70-5574-948f-cf7d7eb10645"
             },
             "exampleFields": {
               "label": "country",
@@ -11893,7 +12109,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/toggle",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -11933,11 +12149,7 @@
               },
               "bindings": {
                 "parameter": {
-                  "source": {
-                    "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
                 }
               }
             },
@@ -11945,6 +12157,67 @@
           },
           "publicSlugs": [
             "toggle"
+          ]
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "tooltip",
+      "type": "registry:component",
+      "title": "Tooltip",
+      "description": "Show a short explanation on hover or keyboard focus.",
+      "categories": [
+        "Elements"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/ui-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/Tooltip/index.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/tooltip",
+          "version": "1.0.1",
+          "canvas": {
+            "entry": "index.tsx",
+            "definition": {
+              "width": 120,
+              "height": 36,
+              "controls": {
+                "label": {
+                  "label": "Trigger label",
+                  "kind": "text",
+                  "default": "Help",
+                  "group": "Content"
+                },
+                "message": {
+                  "label": "Message",
+                  "kind": "text",
+                  "default": "More information.",
+                  "group": "Content"
+                }
+              }
+            },
+            "catalogBlockId": "46dcdd64-2f22-5ee7-a4f1-4e007ecd9b32",
+            "initial": {
+              "layout": {
+                "w": 120,
+                "h": 36,
+                "coordinateSpace": "local"
+              }
+            }
+          },
+          "publicSlugs": [
+            "tooltip"
           ]
         }
       }
@@ -11974,7 +12247,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/top-and-bottom-ranking",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -12072,19 +12345,11 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "281928b2-6c10-585c-9514-fa56b40140a1",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9521efd6-f959-5183-bcd3-d44be4f6f943"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "281928b2-6c10-585c-9514-fa56b40140a1",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "9521efd6-f959-5183-bcd3-d44be4f6f943"
                 }
               },
               "params": {
@@ -12112,7 +12377,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Life expectancy, highest and lowest"
+              "data": "workspace-data/9521efd6-f959-5183-bcd3-d44be4f6f943"
             },
             "exampleFields": {
               "category": "category",
@@ -12151,7 +12416,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/tornado-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -12232,27 +12497,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
                 },
                 "left": {
                   "field": "left",
-                  "source": {
-                    "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
                 },
                 "right": {
                   "field": "right",
-                  "source": {
-                    "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
                 }
               }
             },
@@ -12318,7 +12571,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/treemap",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -12393,27 +12646,15 @@
               "bindings": {
                 "label": {
                   "field": "label",
-                  "source": {
-                    "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
                 },
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
                 }
               }
             },
@@ -12495,6 +12736,67 @@
     },
     {
       "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "ui-primitives",
+      "type": "registry:component",
+      "title": "UI primitives",
+      "description": "Composable Base UI fields and theme-aware styles for Infigure Objects.",
+      "categories": [
+        "Dependencies"
+      ],
+      "dependencies": [
+        "@base-ui/react@1.8.0"
+      ],
+      "registryDependencies": [
+        "@infigure/chart-primitives"
+      ],
+      "files": [
+        {
+          "path": "objects/Infigure/UI primitives/parts/checkbox-group.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/checkbox.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/display.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/filter-menu.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/number-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/overlays.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/radio-group.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "objects/Infigure/UI primitives/parts/range-slider.tsx",
+          "type": "registry:component"
+        }
+      ],
+      "meta": {
+        "infigure": {
+          "format": "infigure-registry/v1",
+          "id": "infigure/ui-primitives",
+          "version": "1.0.1"
+        }
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
       "name": "vertical-bar-chart",
       "type": "registry:component",
       "title": "Vertical bar chart",
@@ -12518,7 +12820,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/vertical-bar-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -12644,19 +12946,11 @@
               "bindings": {
                 "category": {
                   "field": "category",
-                  "source": {
-                    "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
                 }
               },
               "params": {
@@ -12684,7 +12978,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Revenue & growth/Revenue by region, total"
+              "data": "workspace-data/29c374a0-b22d-5235-bdcf-a0a929f471b8"
             },
             "exampleFields": {
               "category": "category",
@@ -12723,7 +13017,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/violin-plot",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -12782,19 +13076,11 @@
               "bindings": {
                 "group": {
                   "field": "group",
-                  "source": {
-                    "blockId": "772673b5-b852-50ca-9ecb-3bd0de418115",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82fb7c5d-0c1e-5357-b9aa-ce7fa0e1cecf"
                 },
                 "value": {
                   "field": "value",
-                  "source": {
-                    "blockId": "772673b5-b852-50ca-9ecb-3bd0de418115",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "82fb7c5d-0c1e-5357-b9aa-ce7fa0e1cecf"
                 }
               }
             },
@@ -13035,7 +13321,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/warming-stripes",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -13105,24 +13391,16 @@
               "bindings": {
                 "year": {
                   "field": "year",
-                  "source": {
-                    "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "530868a0-e935-537e-825a-ff41cf0e1a22"
                 },
                 "value": {
                   "field": "anomaly",
-                  "source": {
-                    "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "530868a0-e935-537e-825a-ff41cf0e1a22"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Global temperature anomaly"
+              "data": "workspace-data/530868a0-e935-537e-825a-ff41cf0e1a22"
             }
           },
           "publicSlugs": [
@@ -13156,7 +13434,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/waterfall-chart",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -13230,19 +13508,11 @@
               "bindings": {
                 "step": {
                   "field": "step",
-                  "source": {
-                    "blockId": "0b8134f4-02af-5c5f-8412-90256aca0e1a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
                 },
                 "delta": {
                   "field": "delta",
-                  "source": {
-                    "blockId": "0b8134f4-02af-5c5f-8412-90256aca0e1a",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
                 }
               },
               "style": {
@@ -13267,7 +13537,7 @@
               }
             },
             "example": {
-              "data": "data/Infigure/Revenue & growth/Revenue growth by region"
+              "data": "workspace-data/679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
             },
             "exampleFields": {
               "step": "step",
@@ -13305,7 +13575,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/world-choropleth",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "canvas": {
             "entry": "index.tsx",
             "definition": {
@@ -13389,32 +13659,20 @@
               "bindings": {
                 "code": {
                   "field": "code",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "name": {
                   "field": "country",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 },
                 "value": {
                   "field": "co2_per_capita",
-                  "source": {
-                    "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                    "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                    "sourceKind": "object"
-                  }
+                  "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
                 }
               }
             },
             "example": {
-              "data": "data/Infigure/World & climate/Countries"
+              "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             },
             "exampleFields": {
               "code": "code",

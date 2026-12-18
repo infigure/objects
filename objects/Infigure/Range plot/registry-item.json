@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/range-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -108,27 +108,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
             },
             "start": {
               "field": "start",
-              "source": {
-                "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
             },
             "end": {
               "field": "end",
-              "source": {
-                "blockId": "0f7a484d-8219-559b-810a-c783b48d36cd",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1da3767a-1d3d-52f4-8956-1a3909ab3fe9"
             }
           }
         },

@@ -1,0 +1,199 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "3b854c9d-95c6-58be-8813-1d083aee48b7",
+  "blocks": [
+    {
+      "id": "3b854c9d-95c6-58be-8813-1d083aee48b7",
+      "kind": "div",
+      "name": "Card",
+      "layout": {
+        "w": 360,
+        "h": 160,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "alignItems": "stretch",
+        "gap": 8,
+        "padding": 16,
+        "width": 360,
+        "height": "fit"
+      },
+      "reuse": {
+        "status": "object"
+      },
+      "style": {
+        "fill": "#F3F4F6",
+        "stroke": "#64748B",
+        "strokeWidth": 1,
+        "borderRadius": 12,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.background",
+            "syncMode": "linked",
+            "resolvedValue": "#F3F4F6",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          },
+          "stroke": {
+            "tokenPath": "color.muted",
+            "syncMode": "linked",
+            "resolvedValue": "#64748B",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      }
+    },
+    {
+      "id": "c5d675e8-af96-50c9-bf4a-9e25745b8674",
+      "kind": "text",
+      "name": "Title",
+      "parentId": "3b854c9d-95c6-58be-8813-1d083aee48b7",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 20,
+        "fontWeight": "600",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Card title"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bea7d137-3c80-5937-87c5-a23c9f94d3bc",
+      "kind": "text",
+      "name": "Description",
+      "parentId": "3b854c9d-95c6-58be-8813-1d083aee48b7",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add a short description."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4b1c7f57-f0d5-5fb9-b3f1-264821d97a24",
+      "kind": "text",
+      "name": "Content",
+      "parentId": "3b854c9d-95c6-58be-8813-1d083aee48b7",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 3,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add content here."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

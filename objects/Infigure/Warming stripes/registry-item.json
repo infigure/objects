@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/warming-stripes",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -94,24 +94,16 @@
           "bindings": {
             "year": {
               "field": "year",
-              "source": {
-                "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "530868a0-e935-537e-825a-ff41cf0e1a22"
             },
             "value": {
               "field": "anomaly",
-              "source": {
-                "blockId": "a6385408-1e0f-53a0-b936-fded3b303974",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "530868a0-e935-537e-825a-ff41cf0e1a22"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Global temperature anomaly"
+          "data": "workspace-data/530868a0-e935-537e-825a-ff41cf0e1a22"
         }
       }
     }

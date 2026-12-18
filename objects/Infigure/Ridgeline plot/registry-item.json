@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/ridgeline-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -91,19 +91,11 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "8b907b5c-39c6-563e-b69e-f05cb9421140",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f499f468-b6e1-51f2-8f64-18eabc9b9d6f"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "8b907b5c-39c6-563e-b69e-f05cb9421140",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f499f468-b6e1-51f2-8f64-18eabc9b9d6f"
             }
           }
         },

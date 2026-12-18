@@ -1,0 +1,79 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alert",
+  "type": "registry:component",
+  "title": "Alert",
+  "description": "A compact notice with an editable title and message.",
+  "categories": [
+    "Elements"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/alert",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 320,
+          "height": 100,
+          "controls": {
+            "label": {
+              "label": "Title",
+              "kind": "text",
+              "default": "Notice",
+              "group": "Content"
+            },
+            "message": {
+              "label": "Message",
+              "kind": "text",
+              "default": "",
+              "group": "Content"
+            },
+            "tone": {
+              "label": "Tone",
+              "kind": "select",
+              "default": "neutral",
+              "options": [
+                {
+                  "value": "neutral",
+                  "label": "Neutral"
+                },
+                {
+                  "value": "success",
+                  "label": "Success"
+                },
+                {
+                  "value": "danger",
+                  "label": "Danger"
+                },
+                {
+                  "value": "accent",
+                  "label": "Accent"
+                }
+              ],
+              "group": "Content"
+            }
+          }
+        },
+        "catalogBlockId": "767297af-5742-533a-a01d-fd00f00dd473",
+        "initial": {
+          "layout": {
+            "w": 320,
+            "h": 100,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

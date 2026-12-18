@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/sankey-diagram",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -103,27 +103,15 @@
           "bindings": {
             "source": {
               "field": "source",
-              "source": {
-                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
             },
             "target": {
               "field": "target",
-              "source": {
-                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "96e9409f-d973-5fca-848c-416311d616c4",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e9c4dfe2-2dfe-5a56-bf39-b8c6e4493c0b"
             }
           }
         },

@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/data-table",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -81,11 +81,7 @@
           },
           "bindings": {
             "rows": {
-              "source": {
-                "blockId": "7a70b766-a9db-5944-aa6e-b634851700ec",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
             }
           },
           "style": {
@@ -102,7 +98,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Countries"
+          "data": "workspace-data/6c85d2c2-6e14-5da1-b846-c6d262ee2f71"
         }
       }
     }

@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/dot-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -115,27 +115,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
             },
             "secondary": {
               "field": "secondary",
-              "source": {
-                "blockId": "6f60854b-e193-53f7-9846-6704cc29e330",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3a9c2fb-07c6-5317-9a33-adc788346dd6"
             }
           }
         },

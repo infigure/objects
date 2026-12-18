@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/correlation-matrix",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -66,11 +66,7 @@
           },
           "bindings": {
             "rows": {
-              "source": {
-                "blockId": "dd26694d-95f7-588d-b105-ced31dc6bdf1",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e586889b-4e59-5584-9746-223631bace16"
             }
           }
         },

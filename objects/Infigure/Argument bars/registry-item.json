@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/argument-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -167,27 +167,15 @@
           "bindings": {
             "category": {
               "field": "category",
-              "source": {
-                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
             },
             "max": {
               "field": "value",
-              "source": {
-                "blockId": "8c953d3b-33a9-5bb2-8fda-34bd4b4e7123",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "766a48cc-e21e-5682-8b3a-ed735b73f9e8"
             }
           },
           "params": {
@@ -216,7 +204,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Renewable electricity, largest economies"
+          "data": "workspace-data/766a48cc-e21e-5682-8b3a-ed735b73f9e8"
         },
         "exampleFields": {
           "category": "category",

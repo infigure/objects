@@ -1,0 +1,61 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "ui-primitives",
+  "type": "registry:component",
+  "title": "UI primitives",
+  "description": "Composable Base UI fields and theme-aware styles for Infigure Objects.",
+  "categories": [
+    "Dependencies"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/chart-primitives"
+  ],
+  "files": [
+    {
+      "path": "parts/checkbox-group.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/checkbox.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/display.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/field.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/filter-menu.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/number-field.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/overlays.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/radio-group.tsx",
+      "type": "registry:component"
+    },
+    {
+      "path": "parts/range-slider.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/ui-primitives",
+      "version": "1.0.1"
+    }
+  }
+}

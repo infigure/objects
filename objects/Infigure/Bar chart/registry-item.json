@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/bar-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -138,24 +138,16 @@
           "bindings": {
             "category": {
               "field": "category",
-              "source": {
-                "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "cd6a788a-9115-5636-9dac-5e397b801257"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "0090e00e-8544-52b0-a7e8-4efb555f87ff",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "cd6a788a-9115-5636-9dac-5e397b801257"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/category-values"
+          "data": "workspace-data/9b89ac0e-d07e-5ba9-bb84-3b194be0caf9"
         }
       }
     }

@@ -45,19 +45,11 @@
       "bindings": {
         "x": {
           "field": "month",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         },
         "y": {
           "field": "revenue",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         }
       },
       "params": {},
@@ -84,19 +76,11 @@
       "bindings": {
         "x": {
           "field": "month",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         },
         "y": {
           "field": "units_sold",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         }
       },
       "params": {},
@@ -123,19 +107,11 @@
       "bindings": {
         "x": {
           "field": "month",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         },
         "y": {
           "field": "new_customers",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         }
       },
       "params": {},
@@ -162,19 +138,11 @@
       "bindings": {
         "x": {
           "field": "month",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         },
         "y": {
           "field": "profit_margin",
-          "source": {
-            "blockId": "2c916c1c-d6b0-536d-b1c7-6a8054ebfecf",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "ae1cdd80-0c69-569a-a314-6174674f791f"
         }
       },
       "params": {},

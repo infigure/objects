@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/highlighted-time-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -96,32 +96,20 @@
           "bindings": {
             "year": {
               "field": "year",
-              "source": {
-                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
             },
             "highlight": {
               "field": "highlight",
-              "source": {
-                "blockId": "7c14b82f-4029-50ed-a042-96044d0ce266",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e411a202-0da6-53ff-a081-4a9c61525367"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Example highlighted time bars"
+          "data": "workspace-data/e411a202-0da6-53ff-a081-4a9c61525367"
         }
       }
     }

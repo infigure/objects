@@ -7,6 +7,9 @@
   "categories": [
     "Controls"
   ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
   "registryDependencies": [
     "@infigure/chart-primitives"
   ],
@@ -20,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/select",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -60,11 +63,7 @@
           },
           "bindings": {
             "parameter": {
-              "source": {
-                "blockId": "034ea616-e2a2-5482-9e6a-dcd5c8f54a10",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "a67fd050-b6fa-5c85-b4a1-5f78f915c3aa"
             }
           }
         },

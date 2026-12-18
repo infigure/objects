@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/scatterplot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -196,32 +196,20 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             },
             "x": {
               "field": "x",
-              "source": {
-                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             },
             "y": {
               "field": "y",
-              "source": {
-                "blockId": "abb37060-a3b6-5c7e-bead-bdade8caaf6b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "98e6b2cb-5058-5913-b7ce-d2fbc613b052"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/xy-points"
+          "data": "workspace-data/98e6b2cb-5058-5913-b7ce-d2fbc613b052"
         }
       }
     }

@@ -27,7 +27,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/small-multiples",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -101,32 +101,20 @@
           "bindings": {
             "group": {
               "field": "continent",
-              "source": {
-                "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
             },
             "x": {
               "field": "year",
-              "source": {
-                "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
             },
             "y": {
               "field": "co2_bt",
-              "source": {
-                "blockId": "3fbb15b4-bbec-5cee-932a-eddcef086ef8",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "75a09c3f-f50a-5d6e-b45a-441223bf4236"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/CO₂ emissions by continent"
+          "data": "workspace-data/75a09c3f-f50a-5d6e-b45a-441223bf4236"
         },
         "exampleFields": {
           "group": "continent",

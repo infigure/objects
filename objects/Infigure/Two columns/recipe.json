@@ -32,7 +32,7 @@
     },
     {
       "id": "0e8500c1-38d5-5e68-b792-5abd320a9e64",
-      "kind": "chart",
+      "kind": "code",
       "name": "Left Column",
       "parentId": "71db7c3d-f26d-5bc5-a6db-44d49c803441",
       "layout": {
@@ -40,33 +40,33 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "df189d74-415d-5bee-aa04-243d8081788c",
@@ -82,19 +82,11 @@
       "bindings": {
         "category": {
           "field": "category",
-          "source": {
-            "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
         }
       },
       "params": {},

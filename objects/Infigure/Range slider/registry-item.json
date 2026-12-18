@@ -1,0 +1,88 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "range-slider",
+  "type": "registry:component",
+  "title": "Range slider",
+  "description": "Select a numeric interval in a parameter without a fixed domain.",
+  "categories": [
+    "Controls",
+    "Inputs"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/range-slider",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 280,
+          "height": 90,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "min": {
+              "label": "Minimum",
+              "kind": "number",
+              "default": 0,
+              "group": "Range"
+            },
+            "max": {
+              "label": "Maximum",
+              "kind": "number",
+              "default": 100,
+              "group": "Range"
+            },
+            "step": {
+              "label": "Step",
+              "kind": "number",
+              "default": 1,
+              "min": 0.000001,
+              "group": "Range"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "7112ea08-1842-56b6-a197-4cfeb195d8ec",
+        "initial": {
+          "layout": {
+            "w": 280,
+            "h": 90,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

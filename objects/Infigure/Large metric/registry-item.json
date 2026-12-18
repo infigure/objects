@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/large-metric",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -160,35 +160,19 @@
           "bindings": {
             "label": {
               "field": "eyebrow",
-              "source": {
-                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
             },
             "caption": {
               "field": "caption",
-              "source": {
-                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
             },
             "badge": {
               "field": "badge",
-              "source": {
-                "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
             }
           },
           "params": {

@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/funnel-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -78,24 +78,16 @@
           "bindings": {
             "label": {
               "field": "stage",
-              "source": {
-                "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
             },
             "value": {
               "field": "users",
-              "source": {
-                "blockId": "c4e5b26b-2b1b-54fe-a36e-70dd88c56e2e",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/Product analytics/Sign-up funnel"
+          "data": "workspace-data/6ebf05ad-9b3b-5dae-b2bf-3c781d0e82bc"
         }
       }
     }

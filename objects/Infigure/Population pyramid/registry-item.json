@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/population-pyramid",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -87,27 +87,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
             },
             "male": {
               "field": "male",
-              "source": {
-                "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
             },
             "female": {
               "field": "female",
-              "source": {
-                "blockId": "9eb07516-66e5-58eb-ae2b-97b72de2928f",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "50252f2d-fd6c-597e-a369-cd8dd019ad0d"
             }
           },
           "style": {
@@ -136,7 +124,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Population profile"
+          "data": "workspace-data/50252f2d-fd6c-597e-a369-cd8dd019ad0d"
         },
         "exampleFields": {
           "label": "label",

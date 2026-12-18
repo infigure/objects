@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/kpi-trend-card",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -118,19 +118,11 @@
           "bindings": {
             "date": {
               "field": "date",
-              "source": {
-                "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "5ac91083-bdd4-5bc7-b4c8-0783813704cc"
             },
             "value": {
               "field": "sessions",
-              "source": {
-                "blockId": "4537becf-3b0b-5813-8e25-224c94884cc2",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "5ac91083-bdd4-5bc7-b4c8-0783813704cc"
             }
           },
           "style": {
@@ -147,7 +139,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Product analytics/Daily sessions"
+          "data": "workspace-data/5ac91083-bdd4-5bc7-b4c8-0783813704cc"
         },
         "exampleFields": {
           "date": "date",

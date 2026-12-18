@@ -33,7 +33,7 @@
     },
     {
       "id": "58501c85-45cc-5266-93da-96dd38d6b994",
-      "kind": "chart",
+      "kind": "code",
       "name": "Comparison Card 1",
       "parentId": "6dadcf79-47c2-5205-a44b-6bbd7a5baae6",
       "layout": {
@@ -41,45 +41,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "76aa9967-8942-538a-aa6b-d683fcaeef49",
-      "kind": "chart",
+      "kind": "code",
       "name": "Comparison Card 2",
       "parentId": "6dadcf79-47c2-5205-a44b-6bbd7a5baae6",
       "layout": {
@@ -87,41 +83,37 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         }
-      }
+      },
+      "props": {}
     }
   ]
 }

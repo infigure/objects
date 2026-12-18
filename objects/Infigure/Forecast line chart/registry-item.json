@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/forecast-line-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -77,32 +77,20 @@
           "bindings": {
             "period": {
               "field": "period",
-              "source": {
-                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
             },
             "actual": {
               "field": "actual",
-              "source": {
-                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
             },
             "forecast": {
               "field": "forecast",
-              "source": {
-                "blockId": "43e78170-6224-59ea-9174-d50696c843da",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "65d4cb0a-747b-588b-ac5c-b60099717166"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Comparison scenarios"
+          "data": "workspace-data/65d4cb0a-747b-588b-ac5c-b60099717166"
         }
       }
     }

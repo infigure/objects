@@ -27,7 +27,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/table-with-sparklines",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -94,32 +94,20 @@
           "bindings": {
             "label": {
               "field": "country",
-              "source": {
-                "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
             },
             "x": {
               "field": "year",
-              "source": {
-                "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
             },
             "y": {
               "field": "renewables_share",
-              "source": {
-                "blockId": "41593aae-47d1-5080-9201-0cdd61cf1715",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "a89d8a7f-8e70-5574-948f-cf7d7eb10645"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Renewable share of electricity"
+          "data": "workspace-data/a89d8a7f-8e70-5574-948f-cf7d7eb10645"
         },
         "exampleFields": {
           "label": "country",

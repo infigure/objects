@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/benchmark-small-multiples",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -122,67 +122,35 @@
           "bindings": {
             "country": {
               "field": "country",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_50": {
               "field": "value_50",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_67": {
               "field": "value_67",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_80": {
               "field": "value_80",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_avg": {
               "field": "value_avg",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_125": {
               "field": "value_125",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "value_167": {
               "field": "value_167",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             },
             "benchmark": {
               "field": "benchmark",
-              "source": {
-                "blockId": "ca367289-0369-50a9-9dba-448ae79aec0d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "421bef80-28e4-52e3-abda-b4939432360e"
             }
           },
           "style": {
@@ -211,7 +179,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Example benchmark small multiples"
+          "data": "workspace-data/421bef80-28e4-52e3-abda-b4939432360e"
         },
         "exampleFields": {
           "country": "country",

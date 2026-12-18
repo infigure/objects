@@ -1,0 +1,82 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge",
+  "type": "registry:component",
+  "title": "Badge",
+  "description": "A compact label with semantic colour and an optional bound value.",
+  "categories": [
+    "Elements"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/badge",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 100,
+          "height": 28,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "default": "Label",
+              "group": "Content"
+            },
+            "tone": {
+              "label": "Tone",
+              "kind": "select",
+              "default": "neutral",
+              "options": [
+                {
+                  "value": "neutral",
+                  "label": "Neutral"
+                },
+                {
+                  "value": "success",
+                  "label": "Success"
+                },
+                {
+                  "value": "danger",
+                  "label": "Danger"
+                },
+                {
+                  "value": "accent",
+                  "label": "Accent"
+                }
+              ],
+              "group": "Content"
+            }
+          },
+          "bindings": {
+            "value": {
+              "label": "Value",
+              "path": "value",
+              "kind": "cell",
+              "cardinality": "one",
+              "required": false
+            }
+          }
+        },
+        "catalogBlockId": "489dfb89-02c1-52ac-8338-68c2bd22cbf8",
+        "initial": {
+          "layout": {
+            "w": 100,
+            "h": 28,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/tornado-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -105,27 +105,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
             },
             "left": {
               "field": "left",
-              "source": {
-                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
             },
             "right": {
               "field": "right",
-              "source": {
-                "blockId": "9efbcbc5-62f4-5b51-8ad7-4f39cf6226f5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "1f3b247a-0b70-5385-b2c0-7dade4154478"
             }
           }
         },

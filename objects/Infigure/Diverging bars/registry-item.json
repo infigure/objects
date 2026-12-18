@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/diverging-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -121,32 +121,20 @@
           "bindings": {
             "item": {
               "field": "item",
-              "source": {
-                "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
             },
             "response": {
               "field": "response",
-              "source": {
-                "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
             },
             "share": {
               "field": "share",
-              "source": {
-                "blockId": "ad257281-323c-5357-a765-0cb377872634",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "96015666-955f-5eb6-9cfd-7388dc543f0e"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/survey-responses"
+          "data": "workspace-data/96015666-955f-5eb6-9cfd-7388dc543f0e"
         }
       }
     }

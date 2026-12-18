@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/vertical-bar-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -149,19 +149,11 @@
           "bindings": {
             "category": {
               "field": "category",
-              "source": {
-                "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "113f9709-8353-56d7-89f6-36997ecb7bf8",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "29c374a0-b22d-5235-bdcf-a0a929f471b8"
             }
           },
           "params": {
@@ -189,7 +181,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Revenue & growth/Revenue by region, total"
+          "data": "workspace-data/29c374a0-b22d-5235-bdcf-a0a929f471b8"
         },
         "exampleFields": {
           "category": "category",

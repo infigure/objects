@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card",
+  "type": "registry:block",
+  "title": "Card",
+  "description": "An editable card with a title, description and content area.",
+  "categories": [
+    "Layouts",
+    "Layout primitives"
+  ],
+  "files": [
+    {
+      "path": "recipe.json",
+      "type": "registry:file"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/card",
+      "version": "1.0.0",
+      "recipe": {
+        "entry": "recipe.json",
+        "format": "infigure-recipe/v1"
+      }
+    }
+  }
+}

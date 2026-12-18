@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/distribution-small-multiples",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -95,19 +95,11 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "9692ad59-977a-5d2a-94d0-38e5bf65c471"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "21f4aeb6-0fcb-5227-af83-10e236871370",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "9692ad59-977a-5d2a-94d0-38e5bf65c471"
             }
           }
         },

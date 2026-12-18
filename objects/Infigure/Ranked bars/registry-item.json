@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/ranked-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -113,27 +113,15 @@
           "bindings": {
             "label": {
               "field": "country",
-              "source": {
-                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
             },
             "primary": {
               "field": "co2_mt",
-              "source": {
-                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
             },
             "secondary": {
               "field": "co2_per_capita",
-              "source": {
-                "blockId": "ada26716-3008-5c39-bd73-24029faa57ed",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8e468889-c463-5de8-ac3b-777bacf65860"
             }
           },
           "style": {
@@ -158,7 +146,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Fifteen largest emitters"
+          "data": "workspace-data/8e468889-c463-5de8-ac3b-777bacf65860"
         },
         "exampleFields": {
           "label": "country",

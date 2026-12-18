@@ -1,0 +1,240 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "cf1abaec-4176-4cb6-8666-d4b3cb0032ca",
+  "blocks": [
+    {
+      "id": "cf1abaec-4176-4cb6-8666-d4b3cb0032ca",
+      "kind": "accordion",
+      "name": "Accordion",
+      "layout": {
+        "w": 480,
+        "h": 160,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "multiple": false,
+        "defaultOpen": [
+          0
+        ],
+        "width": 480,
+        "height": "fit"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "9817b675-cad9-47de-93ee-90f64f66d4f3",
+      "kind": "div",
+      "name": "Overview",
+      "parentId": "cf1abaec-4176-4cb6-8666-d4b3cb0032ca",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "68a9667c-e4e5-4e85-bb29-68e126d0d695",
+      "kind": "text",
+      "name": "Overview content",
+      "parentId": "9817b675-cad9-47de-93ee-90f64f66d4f3",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add overview content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4464e16a-c32a-4cc9-a160-57bd77f11169",
+      "kind": "div",
+      "name": "Details",
+      "parentId": "cf1abaec-4176-4cb6-8666-d4b3cb0032ca",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "9936f917-7904-4f0f-9741-5abb50958159",
+      "kind": "text",
+      "name": "Details content",
+      "parentId": "4464e16a-c32a-4cc9-a160-57bd77f11169",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add details content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "470f8720-e984-4960-be7b-502d487fe8a7",
+      "kind": "div",
+      "name": "Next steps",
+      "parentId": "cf1abaec-4176-4cb6-8666-d4b3cb0032ca",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 3,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "887eba74-e808-4d50-aafc-60b9dd58db97",
+      "kind": "text",
+      "name": "Next steps content",
+      "parentId": "470f8720-e984-4960-be7b-502d487fe8a7",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add next steps content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

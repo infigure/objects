@@ -1,0 +1,176 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "54b2fcd4-b365-546b-b5a0-7e0ae3b44834",
+  "blocks": [
+    {
+      "id": "54b2fcd4-b365-546b-b5a0-7e0ae3b44834",
+      "kind": "div",
+      "name": "Stack",
+      "layout": {
+        "w": 360,
+        "h": 160,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "alignItems": "stretch",
+        "gap": 12,
+        "width": 360,
+        "height": "fit"
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "555f1f73-4aa3-5d6f-8222-da420e695712",
+      "kind": "text",
+      "name": "First item",
+      "parentId": "54b2fcd4-b365-546b-b5a0-7e0ae3b44834",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "First item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "954ca91b-9f21-5fbb-8bf3-66543e0a6b4c",
+      "kind": "text",
+      "name": "Second item",
+      "parentId": "54b2fcd4-b365-546b-b5a0-7e0ae3b44834",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Second item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d97e9790-4f2b-533a-8741-c303dcb4907a",
+      "kind": "text",
+      "name": "Third item",
+      "parentId": "54b2fcd4-b365-546b-b5a0-7e0ae3b44834",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 3,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Third item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -22,7 +22,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/chart-panel",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {

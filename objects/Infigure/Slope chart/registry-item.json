@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/slope-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -95,27 +95,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
             },
             "start": {
               "field": "start",
-              "source": {
-                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
             },
             "end": {
               "field": "end",
-              "source": {
-                "blockId": "fa23251c-f947-5761-a773-f361e2796dde",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "edcb4f2b-a963-5a86-8c51-c10c3afec6ab"
             }
           }
         },

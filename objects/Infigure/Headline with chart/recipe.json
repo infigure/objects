@@ -33,7 +33,7 @@
     },
     {
       "id": "42c99b02-771c-5eef-b484-d0bb3fba1988",
-      "kind": "chart",
+      "kind": "code",
       "name": "Headline",
       "parentId": "9ab2d375-032d-58dd-ad51-508d95c242d8",
       "layout": {
@@ -41,33 +41,33 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "d419af4f-d55f-5ca0-9837-b795608606bd",
@@ -83,27 +83,15 @@
       "bindings": {
         "series": {
           "field": "series",
-          "source": {
-            "blockId": "d8e20154-d7c8-52e5-99a1-b45da44dbc10",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "f4b1f303-c8aa-5b96-8aa7-4a48e62fec7b"
         },
         "x": {
           "field": "x",
-          "source": {
-            "blockId": "d8e20154-d7c8-52e5-99a1-b45da44dbc10",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "f4b1f303-c8aa-5b96-8aa7-4a48e62fec7b"
         },
         "y": {
           "field": "y",
-          "source": {
-            "blockId": "d8e20154-d7c8-52e5-99a1-b45da44dbc10",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "f4b1f303-c8aa-5b96-8aa7-4a48e62fec7b"
         }
       },
       "params": {},

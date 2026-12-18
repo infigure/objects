@@ -1,0 +1,69 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "radio-group",
+  "type": "registry:component",
+  "title": "Radio group",
+  "description": "Choose one value from a parameter with a keyboard-accessible radio group.",
+  "categories": [
+    "Controls",
+    "Inputs"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/radio-group",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 240,
+          "height": 180,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "54f190ef-f500-5398-a5d0-cc200c0380a8",
+        "initial": {
+          "layout": {
+            "w": 240,
+            "h": 180,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

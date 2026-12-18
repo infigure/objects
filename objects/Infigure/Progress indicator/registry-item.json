@@ -1,0 +1,73 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "progress-indicator",
+  "type": "registry:component",
+  "title": "Progress indicator",
+  "description": "A progress indicator bound to a numeric metric.",
+  "categories": [
+    "Elements"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/progress-indicator",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 280,
+          "height": 48,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "default": "Progress",
+              "group": "Content"
+            },
+            "max": {
+              "label": "Maximum",
+              "kind": "number",
+              "default": 100,
+              "min": 0.000001,
+              "group": "Content"
+            },
+            "accentColor": {
+              "label": "Accent colour",
+              "kind": "color",
+              "default": {
+                "token": "Infigure/color.primary"
+              },
+              "group": "Content"
+            }
+          },
+          "bindings": {
+            "value": {
+              "label": "Value",
+              "path": "value",
+              "kind": "cell",
+              "cardinality": "one",
+              "required": true
+            }
+          }
+        },
+        "catalogBlockId": "39a3420c-3e90-581a-b99e-5d984ff41aec",
+        "initial": {
+          "layout": {
+            "w": 280,
+            "h": 48,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tooltip",
+  "type": "registry:component",
+  "title": "Tooltip",
+  "description": "Show a short explanation on hover or keyboard focus.",
+  "categories": [
+    "Elements"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/tooltip",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 120,
+          "height": 36,
+          "controls": {
+            "label": {
+              "label": "Trigger label",
+              "kind": "text",
+              "default": "Help",
+              "group": "Content"
+            },
+            "message": {
+              "label": "Message",
+              "kind": "text",
+              "default": "More information.",
+              "group": "Content"
+            }
+          }
+        },
+        "catalogBlockId": "46dcdd64-2f22-5ee7-a4f1-4e007ecd9b32",
+        "initial": {
+          "layout": {
+            "w": 120,
+            "h": 36,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

@@ -33,7 +33,7 @@
     },
     {
       "id": "7e78bcd1-6438-5484-8183-6d4ff98d2996",
-      "kind": "chart",
+      "kind": "code",
       "name": "KPI 1",
       "parentId": "c9d52253-fb91-5c24-b69c-6aa34f879c00",
       "layout": {
@@ -41,45 +41,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "7f061cd3-fbdc-550c-9860-e93967c87a33",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "bb6dd09e-a6f4-568b-bba8-6ffb8cb7ee72"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "70ab1078-2c85-510d-a3ca-c70a84b7dc86",
-      "kind": "chart",
+      "kind": "code",
       "name": "KPI 2",
       "parentId": "c9d52253-fb91-5c24-b69c-6aa34f879c00",
       "layout": {
@@ -87,45 +83,41 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "kpi",
+      "package": {
+        "id": "infigure/large-metric",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "blockId": "5cce5aed-8421-5ece-a797-ac81dea8745a",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "label": {
           "field": "eyebrow",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "value": {
           "field": "value",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "caption": {
           "field": "caption",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         },
         "badge": {
           "field": "badge",
-          "source": {
-            "blockId": "62ea9d46-a57a-52ad-b258-5bcb7b20c6c7",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "221b7ba5-f48d-52bd-ad39-77f89f6010cf"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "b7675711-d14c-57fd-9187-d2018e601abc",
-      "kind": "chart",
+      "kind": "code",
       "name": "Detail",
       "parentId": "c9d52253-fb91-5c24-b69c-6aa34f879c00",
       "layout": {
@@ -133,33 +125,33 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         }
-      }
+      },
+      "props": {}
     }
   ]
 }

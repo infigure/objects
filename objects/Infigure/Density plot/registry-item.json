@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/density-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -87,19 +87,11 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "01fd7d6b-0189-5ddf-9a81-e94878eb1103",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f6fb0211-525f-5de7-b657-267d8be6c911"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "01fd7d6b-0189-5ddf-9a81-e94878eb1103",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f6fb0211-525f-5de7-b657-267d8be6c911"
             }
           }
         },

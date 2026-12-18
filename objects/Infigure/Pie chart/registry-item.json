@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/pie-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -115,19 +115,11 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "117d669f-b4ea-5f02-ac4a-ff7383eefaa9"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "9163e535-50a9-5375-95ec-fe0e62e515a5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "117d669f-b4ea-5f02-ac4a-ff7383eefaa9"
             }
           }
         },

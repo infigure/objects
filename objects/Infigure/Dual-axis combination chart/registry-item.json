@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/dual-axis-combination-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -111,27 +111,15 @@
           "bindings": {
             "category": {
               "field": "category",
-              "source": {
-                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
             },
             "secondary": {
               "field": "secondary",
-              "source": {
-                "blockId": "9cf466d7-8cd6-5fa3-8964-102a1a61894b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "beff23d7-963a-5993-9ad2-061abe2245b8"
             }
           }
         },

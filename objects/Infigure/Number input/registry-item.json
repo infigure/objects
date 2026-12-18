@@ -1,0 +1,78 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "number-input",
+  "type": "registry:component",
+  "title": "Number input",
+  "description": "Edit a numeric parameter with keyboard entry and step controls.",
+  "categories": [
+    "Controls",
+    "Inputs"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/number-input",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 240,
+          "height": 64,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            },
+            "min": {
+              "label": "Minimum",
+              "kind": "number",
+              "group": "Range"
+            },
+            "max": {
+              "label": "Maximum",
+              "kind": "number",
+              "group": "Range"
+            },
+            "step": {
+              "label": "Step",
+              "kind": "number",
+              "default": 1,
+              "min": 0.000001,
+              "group": "Range"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "2cd62857-5a2a-58a6-b110-efb5753753a6",
+        "initial": {
+          "layout": {
+            "w": 240,
+            "h": 64,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/bullet-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -101,27 +101,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
             },
             "actual": {
               "field": "actual",
-              "source": {
-                "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
             },
             "target": {
               "field": "target",
-              "source": {
-                "blockId": "828e5c42-6058-5630-a9ca-1bb98241ada0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
             }
           },
           "style": {
@@ -146,7 +134,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Revenue & growth/Revenue against target"
+          "data": "workspace-data/42c12cfb-6bac-5b58-af74-c6354b4a9fe3"
         },
         "exampleFields": {
           "label": "label",

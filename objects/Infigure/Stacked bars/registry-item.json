@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/stacked-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -99,27 +99,15 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
             },
             "part": {
               "field": "part",
-              "source": {
-                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "19fdad59-d1f5-59bc-be92-ced3522e93f0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ca06fce8-1c57-5dec-9fe7-e9e2b0970a25"
             }
           }
         },

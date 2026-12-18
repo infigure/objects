@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/bar-chart-card",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -92,11 +92,7 @@
           },
           "bindings": {
             "rows": {
-              "source": {
-                "blockId": "f6f7412e-8672-5f83-abfa-40d9025e0819",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "c0e1492c-4505-50c7-aed0-0cdd479ed164"
             }
           },
           "params": {
@@ -109,7 +105,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Product analytics/Sessions by device, last 90 days"
+          "data": "workspace-data/c0e1492c-4505-50c7-aed0-0cdd479ed164"
         }
       }
     }

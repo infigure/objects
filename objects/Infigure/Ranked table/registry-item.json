@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/ranked-table",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -118,40 +118,24 @@
           "bindings": {
             "pipeline": {
               "field": "region",
-              "source": {
-                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
             },
             "revenue": {
               "field": "revenue",
-              "source": {
-                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
             },
             "segment": {
               "field": "segment",
-              "source": {
-                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
             },
             "win_rate": {
               "field": "win_rate",
-              "source": {
-                "blockId": "044773c0-2d7b-5fd7-820c-2a219fdd9da0",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "e03a193b-443a-526f-b74e-00108a0b8aed"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Regions ranked"
+          "data": "workspace-data/e03a193b-443a-526f-b74e-00108a0b8aed"
         },
         "exampleFields": {
           "pipeline": "region",

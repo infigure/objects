@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/multiple-pies",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -107,27 +107,15 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
             },
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "37a3c1af-80a3-56d0-8bc4-95b56d76ab64",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "8359385e-ee78-54e0-aabb-cc8b19e760e2"
             }
           }
         },

@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/arrow-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -104,32 +104,20 @@
           "bindings": {
             "label": {
               "field": "country",
-              "source": {
-                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
             },
             "x": {
               "field": "year",
-              "source": {
-                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
             },
             "y": {
               "field": "co2_per_capita",
-              "source": {
-                "blockId": "ce4bfda0-7c2c-5f24-93de-a551c6331415",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/CO₂ per person, 2000 and 2024"
+          "data": "workspace-data/54ecb36f-08a1-55d2-b3b5-a1b36642dbd2"
         },
         "exampleFields": {
           "label": "country",

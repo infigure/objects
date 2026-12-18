@@ -20,7 +20,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/search-bar",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -71,11 +71,7 @@
           },
           "bindings": {
             "parameter": {
-              "source": {
-                "blockId": "9973e13a-500b-5e15-a8de-069103a36017",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "059eafd9-c0c4-5dfb-87ff-ef1b681bd9f5"
             }
           }
         },

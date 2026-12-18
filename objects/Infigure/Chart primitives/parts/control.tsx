@@ -1,16 +1,12 @@
 import React from "react";
 
 import { useInk, type Ink } from "./theme";
+import { Button, Switch } from "./portable-ui";
+import { readParameterButton, readParameterToggle, type ParameterScalar, type ParameterValue } from "./parameter-controls";
 
-/**
- * A parameter as a control receives it (`docs/parameters.md`): its value
- * (null is All), the values it may take, and a setter that ignores a value
- * not among them. A parameter with no values takes any value.
- */
-export type ParameterScalar = string | number | boolean;
-export type ParameterValue = ParameterScalar | ParameterScalar[] | null;
+export type { ParameterScalar, ParameterValue } from "./parameter-controls";
 export type DateRangeValue = [string, string];
-export type Parameter = {
+export type Parameter = import("./parameter-controls").Parameter & {
   name: string;
   value: ParameterValue;
   options: ReadonlyArray<ParameterScalar>;
@@ -79,24 +75,20 @@ export function BooleanToggleControl({ parameter, width, label = "", accentColor
   const ink = useInk();
   const accent = accentColor || ink.accent;
   const id = React.useId();
-  const hasDomain = parameter?.hasDomain ?? Boolean(parameter?.options.length);
-  const booleanDomain = parameter?.options.filter((option) => typeof option === "boolean") ?? [];
-  const validDomain = !hasDomain || (booleanDomain.includes(true) && booleanDomain.includes(false));
-  const enabled = Boolean(parameter && validDomain);
-  const checked = parameter?.value === true;
+  const { checked, enabled, validDomain, setChecked } = readParameterToggle(parameter);
   return (
     <div style={controlColumn(ink, width, 4)}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
         <label id={id} htmlFor={id + "-switch"} style={labelStyle}>{controlLabel(label, parameter)}</label>
-        <button id={id + "-switch"} type="button" role="switch" aria-checked={checked} aria-labelledby={id}
-          disabled={!enabled} onClick={() => writeParameterValue(parameter, !checked)}
+        <Switch.Root id={id + "-switch"} aria-labelledby={id} checked={checked}
+          disabled={!enabled} onCheckedChange={setChecked}
           style={{ width: 36, height: 21, padding: 2, border: 0, borderRadius: 999,
             background: checked ? accent : `color-mix(in srgb, ${ink.text} 24%, ${ink.surface})`,
             display: "flex", alignItems: "center", justifyContent: checked ? "flex-end" : "flex-start",
             cursor: enabled ? "pointer" : "default", opacity: enabled ? 1 : 0.55, transition: "background 120ms ease" }}>
-          <span aria-hidden="true" style={{ width: 17, height: 17, borderRadius: "50%",
+          <Switch.Thumb aria-hidden="true" style={{ width: 17, height: 17, borderRadius: "50%",
             background: readableOn(checked ? accent : ink.surface), boxShadow: "0 1px 2px rgba(0,0,0,.18)" }} />
-        </button>
+        </Switch.Root>
       </div>
       {!validDomain ? <div style={{ color: ink.muted, fontSize: 11 }}>Use a boolean parameter with both values.</div> : null}
     </div>
@@ -107,20 +99,16 @@ export function ButtonParameterControl({ parameter, width, height, label = "", v
   const ink = useInk();
   const accent = accentColor || ink.accent;
   const [focused, setFocused] = React.useState(false);
-  const hasDomain = parameter?.hasDomain ?? Boolean(parameter?.options.length);
-  const option = parameter?.options.find((candidate) => String(candidate) === value);
-  const valid = Boolean(parameter && (value === "" || !hasDomain || option !== undefined));
-  const nextValue: ParameterValue = value === "" ? null : hasDomain ? option ?? null : value;
-  const buttonLabel = label.trim() || (value === "" ? "Clear" : `Set ${value}`);
+  const { enabled: valid, label: buttonLabel, activate } = readParameterButton(parameter, value, label);
   return (
     <div style={{ ...controlColumn(ink, width, 4), position: "relative" }}>
-      <button type="button" disabled={!valid} onClick={() => writeParameterValue(parameter, nextValue)}
+      <Button type="button" disabled={!valid} onClick={activate}
         onFocus={() => setFocused(true)} onBlur={() => setFocused(false)}
         style={{ ...controlFieldStyle(ink, accent, focused), minHeight: Number(height) > 0 ? Number(height) : 36,
           padding: "0 12px", background: accent, color: readableOn(accent), fontWeight: 550,
           cursor: valid ? "pointer" : "default", opacity: valid ? 1 : 0.55 }}>
         {buttonLabel}
-      </button>
+      </Button>
       {parameter && !valid ? <div style={{ color: ink.muted, fontSize: 11 }}>Choose a value in this parameter’s domain.</div> : null}
     </div>
   );

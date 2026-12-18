@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/treemap",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -99,27 +99,15 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
             },
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "17ebedca-f749-503b-9d45-76f19b43f57a",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "6047e66e-4953-59ad-8f05-18d44965c66b"
             }
           }
         },

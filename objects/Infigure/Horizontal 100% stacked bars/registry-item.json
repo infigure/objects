@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/horizontal-100-stacked-bars",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -94,27 +94,15 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
             },
             "part": {
               "field": "part",
-              "source": {
-                "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "c953c0b8-b359-54f4-bd35-f146378f59fe",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "36e1274c-a05a-5e83-afbc-20ac06beddbf"
             }
           },
           "style": {
@@ -143,7 +131,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Energy mix, 1975 to 2024"
+          "data": "workspace-data/36e1274c-a05a-5e83-afbc-20ac06beddbf"
         },
         "exampleFields": {
           "group": "group",

@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/stacked-bars-100",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -123,32 +123,20 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
             },
             "part": {
               "field": "part",
-              "source": {
-                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "b8ed77a4-dbf8-59a5-bf07-c02d1c1d893d",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f8642fba-b20b-511f-817c-64738b5b27de"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/Chart scenarios/Example capital share bars"
+          "data": "workspace-data/45e99d05-48f9-5aae-bfc1-cd4771c0c97c"
         }
       }
     }

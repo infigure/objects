@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/callout-pin",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -140,27 +140,15 @@
           "bindings": {
             "kicker": {
               "field": "kicker",
-              "source": {
-                "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
             },
             "title": {
               "field": "title",
-              "source": {
-                "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
             },
             "body": {
               "field": "body",
-              "source": {
-                "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
             }
           },
           "style": {

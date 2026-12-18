@@ -8,7 +8,8 @@
     "Dependencies"
   ],
   "dependencies": [
-    "d3@7.9.0"
+    "d3@7.9.0",
+    "@base-ui/react@1.8.0"
   ],
   "files": [
     {
@@ -36,6 +37,14 @@
       "type": "registry:component"
     },
     {
+      "path": "parts/parameter-controls.ts",
+      "type": "registry:lib"
+    },
+    {
+      "path": "parts/portable-ui.tsx",
+      "type": "registry:component"
+    },
+    {
       "path": "parts/sparkline.tsx",
       "type": "registry:component"
     },
@@ -52,7 +61,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/chart-primitives",
-      "version": "1.0.3"
+      "version": "1.0.4"
     }
   }
 }

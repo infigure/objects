@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/bar-list",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -109,11 +109,7 @@
           },
           "bindings": {
             "rows": {
-              "source": {
-                "blockId": "15d5e983-59ed-5a2c-a876-22ce9fbf4ed3",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "477bf3ec-54f1-5fdc-a2ba-95fe721d5487"
             }
           },
           "params": {

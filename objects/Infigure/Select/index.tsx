@@ -1,86 +1,53 @@
 "use client";
 
 import React from "react";
-import { controlColumn, controlLabel, fieldLine, labelStyle, type Parameter, writeParameterValue } from "../Chart primitives/parts/control";
+import { Select as UISelect } from "@base-ui/react/select";
+import { controlColumn, controlLabel, fieldLine, labelStyle, type Parameter } from "../Chart primitives/parts/control";
 import { useInk, withChartTheme } from "../Chart primitives/parts/theme";
 
-/** The All option's value; no column value is spelled like this. */
-const ALL = "\u0000all";
+type SelectProps = { parameter?: Parameter; width?: number; height?: number; label?: string; accentColor?: string };
 
-type SelectProps = {
-  parameter?: Parameter;
-  width?: number;
-  height?: number;
-  label?: string;
-  accentColor?: string;
-};
-
-/** A native select of the parameter's values, All first. */
-function Select({ parameter, width, label = "", accentColor }: SelectProps) {
+function Select({ parameter, width, label, accentColor }: SelectProps) {
   const ink = useInk();
-  const accent = accentColor || ink.accent;
   const id = React.useId();
-  const [focused, setFocused] = React.useState(false);
   const options = parameter?.options ?? [];
-  const value = parameter?.value;
-
-  return (
-    <div style={controlColumn(ink, width)}>
-      <label htmlFor={id} style={labelStyle}>
-        {controlLabel(label, parameter)}
-      </label>
-      <div style={{ position: "relative" }}>
-        <select
-          id={id}
-          disabled={!parameter}
-          value={value === null || value === undefined ? ALL : String(value)}
-          onChange={(event) => {
-            const chosen = event.target.value;
-            writeParameterValue(parameter, chosen === ALL ? null : (options.find((option) => String(option) === chosen) ?? chosen));
-          }}
-          onFocus={() => setFocused(true)}
-          onBlur={() => setFocused(false)}
-          style={{
-            appearance: "none",
-            WebkitAppearance: "none",
-            width: "100%",
-            height: 36,
-            padding: "0 32px 0 12px",
-            borderRadius: 6,
-            border: `1px solid ${focused ? accent : fieldLine(ink)}`,
-            background: "transparent",
-            color: "inherit",
-            font: "inherit",
-            fontSize: 14,
-            outline: "none",
-            cursor: parameter ? "pointer" : "default",
-            opacity: parameter ? 1 : 0.5,
-          }}
-        >
-          <option value={ALL}>All</option>
-          {options.map((option) => (
-            <option key={String(option)} value={String(option)}>
-              {String(option)}
-            </option>
-          ))}
-        </select>
-        <svg
-          aria-hidden='true'
-          width='16'
-          height='16'
-          viewBox='0 0 24 24'
-          fill='none'
-          stroke={ink.muted}
-          strokeWidth='2'
-          strokeLinecap='round'
-          strokeLinejoin='round'
-          style={{ position: "absolute", right: 10, top: 10, pointerEvents: "none" }}
-        >
-          <path d='m6 9 6 6 6-6' />
-        </svg>
-      </div>
-    </div>
-  );
+  const index = options.findIndex((value) => Object.is(value, parameter?.value));
+  const selected = parameter?.value == null ? "all" : index < 0 ? "unmatched" : String(index);
+  const choices = [{ key: "all", label: "All" }, ...options.map((value, index) => ({ key: String(index), label: String(value) })),
+    ...(selected === "unmatched" ? [{ key: "unmatched", label: "Current value" }] : [])];
+  return <div style={controlColumn(ink, width)}>
+    <span id={id} style={labelStyle}>{controlLabel(label, parameter)}</span>
+    <UISelect.Root items={choices.map(({ key, label: text }) => ({ value: key, label: text }))}
+      value={selected} disabled={!parameter} modal={false}
+      onValueChange={(key) => { if (key !== "unmatched") parameter?.setValue(key === "all" ? null : options[Number(key)] ?? null); }}>
+      <UISelect.Trigger aria-labelledby={id} style={(state) => ({
+        display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8,
+        minHeight: 36, width: "100%", padding: "0 10px", borderRadius: 7,
+        border: `1px solid ${state.focused ? accentColor || ink.accent : fieldLine(ink)}`,
+        background: ink.surface, color: ink.text, font: "inherit", fontSize: 14,
+        cursor: parameter ? "pointer" : "default", opacity: parameter ? 1 : 0.55,
+      })}>
+        <UISelect.Value />
+        <UISelect.Icon aria-hidden="true" style={{ color: ink.muted }}>⌄</UISelect.Icon>
+      </UISelect.Trigger>
+      <UISelect.Portal>
+        <UISelect.Positioner sideOffset={5} align="start" alignItemWithTrigger={false} style={{ zIndex: 10000 }}>
+          <UISelect.Popup style={{ minWidth: "var(--anchor-width)", maxHeight: 300, overflowY: "auto", padding: 4,
+            background: ink.surface, color: ink.text, border: `1px solid ${ink.rule}`, borderRadius: 8,
+            fontFamily: ink.font, boxShadow: "0 8px 24px #0002" }}>
+            <UISelect.List>
+              {choices.map((choice) => <UISelect.Item key={choice.key} value={choice.key} disabled={choice.key === "unmatched"} style={(state) => ({
+                display: "flex", alignItems: "center", gap: 8, padding: "7px 9px", borderRadius: 4, fontSize: 14,
+                cursor: "pointer", background: state.highlighted ? ink.accentSoft : "transparent",
+              })}>
+                <span style={{ width: 14, flexShrink: 0, color: accentColor || ink.accent }}><UISelect.ItemIndicator>✓</UISelect.ItemIndicator></span>
+                <UISelect.ItemText>{choice.label}</UISelect.ItemText>
+              </UISelect.Item>)}
+            </UISelect.List>
+          </UISelect.Popup>
+        </UISelect.Positioner>
+      </UISelect.Portal>
+    </UISelect.Root>
+  </div>;
 }
-
 export default withChartTheme(Select);

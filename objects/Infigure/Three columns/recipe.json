@@ -33,7 +33,7 @@
     },
     {
       "id": "e36e28fa-c619-56d9-8ca0-75cb18f979fd",
-      "kind": "chart",
+      "kind": "code",
       "name": "Column 1",
       "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
       "layout": {
@@ -41,37 +41,37 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "668bc3b3-2dda-5b04-acb7-15bcf278cf3d",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "67f49147-3a7c-531a-9652-a4fd1963019f"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "63a847ec-d728-52a2-9b99-4f795493e38c",
-      "kind": "chart",
+      "kind": "code",
       "name": "Column 2",
       "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
       "layout": {
@@ -79,37 +79,37 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "65dc7834-e422-5e6b-9b09-77bee78ea3dc",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "3c4a86e7-2e56-548e-98d3-fdf5f8f055ce"
         }
-      }
+      },
+      "props": {}
     },
     {
       "id": "f51f7074-60b1-59af-9f33-c67de7300317",
-      "kind": "chart",
+      "kind": "code",
       "name": "Column 3",
       "parentId": "5073244b-741b-5a93-87e5-674a2e6fa31e",
       "layout": {
@@ -117,33 +117,33 @@
         "h": 360,
         "coordinateSpace": "local"
       },
-      "chartType": "callout",
+      "package": {
+        "id": "infigure/callout-pin",
+        "version": "1.0.2"
+      },
+      "source": {
+        "file": {
+          "fileId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "blockId": "5666f8e6-026d-5f5d-8718-6119eee2f516",
+          "path": "./index.tsx",
+          "sourceKind": "object"
+        }
+      },
       "bindings": {
         "kicker": {
           "field": "kicker",
-          "source": {
-            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "a68fd1b3-e6d6-5de4-96f8-ffcb10f6b083"
         },
         "title": {
           "field": "title",
-          "source": {
-            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "a68fd1b3-e6d6-5de4-96f8-ffcb10f6b083"
         },
         "body": {
           "field": "body",
-          "source": {
-            "blockId": "0cfd1264-f936-5ef4-99de-24e7915d585b",
-            "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-            "sourceKind": "object"
-          }
+          "dataId": "a68fd1b3-e6d6-5de4-96f8-ffcb10f6b083"
         }
-      }
+      },
+      "props": {}
     }
   ]
 }

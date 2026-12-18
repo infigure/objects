@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/waterfall-chart",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -97,19 +97,11 @@
           "bindings": {
             "step": {
               "field": "step",
-              "source": {
-                "blockId": "0b8134f4-02af-5c5f-8412-90256aca0e1a",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
             },
             "delta": {
               "field": "delta",
-              "source": {
-                "blockId": "0b8134f4-02af-5c5f-8412-90256aca0e1a",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
             }
           },
           "style": {
@@ -134,7 +126,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/Revenue & growth/Revenue growth by region"
+          "data": "workspace-data/679bc8d4-f3ae-5f90-9b25-4fa4743e5063"
         },
         "exampleFields": {
           "step": "step",

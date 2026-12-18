@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/top-and-bottom-ranking",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -121,19 +121,11 @@
           "bindings": {
             "category": {
               "field": "category",
-              "source": {
-                "blockId": "281928b2-6c10-585c-9514-fa56b40140a1",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "9521efd6-f959-5183-bcd3-d44be4f6f943"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "281928b2-6c10-585c-9514-fa56b40140a1",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "9521efd6-f959-5183-bcd3-d44be4f6f943"
             }
           },
           "params": {
@@ -161,7 +153,7 @@
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Life expectancy, highest and lowest"
+          "data": "workspace-data/9521efd6-f959-5183-bcd3-d44be4f6f943"
         },
         "exampleFields": {
           "category": "category",

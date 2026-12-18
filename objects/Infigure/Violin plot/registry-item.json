@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/violin-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -83,19 +83,11 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "772673b5-b852-50ca-9ecb-3bd0de418115",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82fb7c5d-0c1e-5357-b9aa-ce7fa0e1cecf"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "772673b5-b852-50ca-9ecb-3bd0de418115",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82fb7c5d-0c1e-5357-b9aa-ce7fa0e1cecf"
             }
           }
         },

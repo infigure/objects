@@ -1,0 +1,245 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "16c3efc7-afee-47e3-9624-0b4aec80041d",
+  "blocks": [
+    {
+      "id": "16c3efc7-afee-47e3-9624-0b4aec80041d",
+      "kind": "carousel",
+      "name": "Carousel",
+      "layout": {
+        "w": 560,
+        "h": 160,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "slidesPerView": 1,
+        "defaultSlide": 0,
+        "controls": true,
+        "gap": 16,
+        "width": 560,
+        "height": "fit",
+        "breakpoints": {
+          "md": {
+            "slidesPerView": 2
+          }
+        }
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "1066c45d-7aea-419f-99af-39dc7b7f861f",
+      "kind": "div",
+      "name": "First slide",
+      "parentId": "16c3efc7-afee-47e3-9624-0b4aec80041d",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "d4317ba7-f81e-4e7b-aa79-2a3c2ccfa158",
+      "kind": "text",
+      "name": "First slide content",
+      "parentId": "1066c45d-7aea-419f-99af-39dc7b7f861f",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add first slide content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fc1b66b8-24c3-4c13-9c12-cc5a90c6f67f",
+      "kind": "div",
+      "name": "Second slide",
+      "parentId": "16c3efc7-afee-47e3-9624-0b4aec80041d",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "f961332f-5be9-4ce4-b464-174673ba70c7",
+      "kind": "text",
+      "name": "Second slide content",
+      "parentId": "fc1b66b8-24c3-4c13-9c12-cc5a90c6f67f",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add second slide content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "71b5bd7a-880c-4d2b-826b-7ef3a53caa83",
+      "kind": "div",
+      "name": "Third slide",
+      "parentId": "16c3efc7-afee-47e3-9624-0b4aec80041d",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 48,
+        "zIndex": 3,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "flexDirection": "column",
+        "width": "100%",
+        "height": "fit",
+        "padding": 12,
+        "gap": 8
+      }
+    },
+    {
+      "id": "2a7dc322-d080-4a7a-9505-3343dca26189",
+      "kind": "text",
+      "name": "Third slide content",
+      "parentId": "71b5bd7a-880c-4d2b-826b-7ef3a53caa83",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 0,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Add third slide content."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

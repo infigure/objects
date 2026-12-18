@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/histogram",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -94,16 +94,12 @@
           "bindings": {
             "value": {
               "field": "life_expectancy",
-              "source": {
-                "blockId": "0c8e2e83-650c-5e73-92d2-0041245580f5",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "07f29dbe-47ac-579c-9576-b26485143a9d"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Life expectancy by country"
+          "data": "workspace-data/07f29dbe-47ac-579c-9576-b26485143a9d"
         }
       }
     }

@@ -23,7 +23,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/stacked-area",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -107,32 +107,20 @@
           "bindings": {
             "x": {
               "field": "year",
-              "source": {
-                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
             },
             "series": {
               "field": "source",
-              "source": {
-                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
             },
             "y": {
               "field": "twh",
-              "source": {
-                "blockId": "c5aca241-5b15-5242-a3af-5a8ff3a31865",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/World & climate/Primary energy by source"
+          "data": "workspace-data/ba91b5d1-8fa6-5e00-95c9-451e5daf547a"
         },
         "exampleFields": {
           "x": "year",

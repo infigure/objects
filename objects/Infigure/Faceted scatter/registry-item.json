@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/faceted-scatter",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -127,35 +127,19 @@
           "bindings": {
             "facet": {
               "field": "facet",
-              "source": {
-                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
             },
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
             },
             "x": {
               "field": "x",
-              "source": {
-                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
             },
             "y": {
               "field": "y",
-              "source": {
-                "blockId": "3fb290e9-d0c6-593c-b8e1-0a3839aa796b",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "f3cc14c0-90a5-5d41-98aa-d33a67d2f963"
             }
           }
         },

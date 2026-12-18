@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/percentile-range",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -87,19 +87,11 @@
           "bindings": {
             "group": {
               "field": "group",
-              "source": {
-                "blockId": "6f15dfde-012b-59c1-b0a4-044299775370",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "15c7b539-1097-56fc-9116-0f675fd0269f"
             },
             "value": {
               "field": "value",
-              "source": {
-                "blockId": "6f15dfde-012b-59c1-b0a4-044299775370",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "15c7b539-1097-56fc-9116-0f675fd0269f"
             }
           }
         },

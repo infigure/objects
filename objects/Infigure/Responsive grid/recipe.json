@@ -1,0 +1,196 @@
+{
+  "format": "infigure-recipe/v1",
+  "rootId": "2cc7b27e-5a2f-5118-8f5f-909b4a6e3b08",
+  "blocks": [
+    {
+      "id": "2cc7b27e-5a2f-5118-8f5f-909b4a6e3b08",
+      "kind": "div",
+      "name": "Responsive grid",
+      "layout": {
+        "w": 1120,
+        "h": 240,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "display": "grid",
+        "gridTemplateColumns": [
+          "1fr"
+        ],
+        "gridTemplateRows": [
+          "auto"
+        ],
+        "gap": 16,
+        "width": 1120,
+        "height": "fit",
+        "breakpoints": {
+          "md": {
+            "gridTemplateColumns": [
+              "1fr",
+              "1fr"
+            ]
+          },
+          "lg": {
+            "gridTemplateColumns": [
+              "1fr",
+              "1fr",
+              "1fr"
+            ]
+          }
+        }
+      },
+      "reuse": {
+        "status": "object"
+      }
+    },
+    {
+      "id": "e7acdf66-d2fd-5ad3-8cb3-23a0ff26db7e",
+      "kind": "text",
+      "name": "First item",
+      "parentId": "2cc7b27e-5a2f-5118-8f5f-909b4a6e3b08",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 1,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "First item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8f17d87d-2aa5-5714-b24a-7d55a435cf35",
+      "kind": "text",
+      "name": "Second item",
+      "parentId": "2cc7b27e-5a2f-5118-8f5f-909b4a6e3b08",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 2,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Second item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "895818bc-5185-5cb7-98be-f9a172340172",
+      "kind": "text",
+      "name": "Third item",
+      "parentId": "2cc7b27e-5a2f-5118-8f5f-909b4a6e3b08",
+      "layout": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 24,
+        "zIndex": 3,
+        "coordinateSpace": "local"
+      },
+      "props": {
+        "width": "100%",
+        "height": "fit"
+      },
+      "style": {
+        "fill": "#15191D",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 1.35,
+        "__tokenRefs": {
+          "fill": {
+            "tokenPath": "color.foreground",
+            "syncMode": "linked",
+            "resolvedValue": "#15191D",
+            "resolvedAtRevision": "1970-01-01T00:00:00.000Z",
+            "designId": "00000000-0000-4000-8000-000000000103"
+          }
+        }
+      },
+      "content": {
+        "model": "prosemirror",
+        "document": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Third item"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

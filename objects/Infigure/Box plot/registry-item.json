@@ -24,7 +24,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/box-plot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "canvas": {
         "entry": "index.tsx",
         "definition": {
@@ -141,56 +141,32 @@
           "bindings": {
             "label": {
               "field": "label",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             },
             "min": {
               "field": "min",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             },
             "q1": {
               "field": "q1",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             },
             "median": {
               "field": "median",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             },
             "q3": {
               "field": "q3",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             },
             "max": {
               "field": "max",
-              "source": {
-                "blockId": "f038c501-1802-5141-8a44-60d2870efe4c",
-                "objectId": "d8c5e0b8-657e-50bf-8ed9-fb4c08dd9185",
-                "sourceKind": "object"
-              }
+              "dataId": "82ef7f42-46c4-5c29-a919-97c072a34ae2"
             }
           }
         },
         "example": {
-          "data": "data/Infigure/distribution-summaries"
+          "data": "workspace-data/82ef7f42-46c4-5c29-a919-97c072a34ae2"
         }
       }
     }

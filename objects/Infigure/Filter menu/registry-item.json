@@ -1,0 +1,61 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "filter-menu",
+  "type": "registry:component",
+  "title": "Filter menu",
+  "description": "Choose a parameter value from a keyboard-accessible popup menu.",
+  "categories": [
+    "Controls",
+    "Inputs"
+  ],
+  "dependencies": [
+    "@base-ui/react@1.8.0"
+  ],
+  "registryDependencies": [
+    "@infigure/ui-primitives"
+  ],
+  "files": [
+    {
+      "path": "index.tsx",
+      "type": "registry:component"
+    }
+  ],
+  "meta": {
+    "infigure": {
+      "format": "infigure-registry/v1",
+      "id": "infigure/filter-menu",
+      "version": "1.0.1",
+      "canvas": {
+        "entry": "index.tsx",
+        "definition": {
+          "width": 240,
+          "height": 64,
+          "controls": {
+            "label": {
+              "label": "Label",
+              "kind": "text",
+              "group": "Control"
+            }
+          },
+          "bindings": {
+            "parameter": {
+              "label": "Parameter",
+              "path": "parameter",
+              "required": true,
+              "kind": "parameter",
+              "cardinality": "one"
+            }
+          }
+        },
+        "catalogBlockId": "0b4a2076-d357-5c56-8f54-ed79669ee169",
+        "initial": {
+          "layout": {
+            "w": 240,
+            "h": 64,
+            "coordinateSpace": "local"
+          }
+        }
+      }
+    }
+  }
+}
