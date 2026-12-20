@@ -2939,7 +2939,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/chart-with-callout",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -3378,7 +3378,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/comparison-panel",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -5427,7 +5427,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/grid-of-four",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -5806,7 +5806,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/headline-with-chart",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -6788,7 +6788,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/kpi-strip",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -6818,7 +6818,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/kpi-strip-with-note",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -11306,7 +11306,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/sparkline-grid",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -11837,7 +11837,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/summary-band",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -12016,7 +12016,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/three-columns",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"
@@ -12723,7 +12723,7 @@
         "infigure": {
           "format": "infigure-registry/v1",
           "id": "infigure/two-columns",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "recipe": {
             "entry": "recipe.json",
             "format": "infigure-recipe/v1"

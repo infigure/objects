@@ -17,7 +17,7 @@
     "infigure": {
       "format": "infigure-registry/v1",
       "id": "infigure/grid-of-four",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "recipe": {
         "entry": "recipe.json",
         "format": "infigure-recipe/v1"
